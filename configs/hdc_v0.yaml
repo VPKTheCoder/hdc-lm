@@ -1,0 +1,31 @@
+# HDC-LM v0 smoke config: intentionally tiny, finishes in ~1-2 min on CPU.
+model:
+  type: hdc
+  dimension: 256
+  context_length: 64
+  num_layers: 2
+  memory_size: 512
+  reasoning_steps: 1
+  binding: elementwise
+  bundling: sum
+  positional_encoding: permutation
+  dropout: 0.0
+
+training:
+  batch_size: 16
+  learning_rate: 0.001
+  weight_decay: 0.01
+  max_steps: 300
+  eval_interval: 100
+  checkpoint_interval: 150
+  max_grad_norm: 1.0
+  seed: 42
+  checkpoint_dir: experiments/checkpoints
+
+data:
+  path: data.txt
+  validation_split: 0.1
+
+system:
+  device: auto
+  precision: fp32
