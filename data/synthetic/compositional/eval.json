@@ -1,0 +1,2402 @@
+[
+ {
+  "id": "comp-0",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Quinn lifts.",
+   "The stone is swift."
+  ],
+  "query": "Quinn lifts the",
+  "candidates": [
+   " bright tower.",
+   " calm river.",
+   " quiet bridge.",
+   " quiet tower.",
+   " rough bridge.",
+   " swift stone."
+  ],
+  "answer": " swift stone.",
+  "seen": true
+ },
+ {
+  "id": "comp-1",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Ulf paints.",
+   "The bridge is quiet."
+  ],
+  "query": "Ulf paints the",
+  "candidates": [
+   " calm tower.",
+   " quiet blade.",
+   " quiet bridge.",
+   " rough garden.",
+   " rough stone.",
+   " swift garden."
+  ],
+  "answer": " quiet bridge.",
+  "seen": false
+ },
+ {
+  "id": "comp-2",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Bram trades.",
+   "The blade is quiet."
+  ],
+  "query": "Bram trades the",
+  "candidates": [
+   " bright tower.",
+   " quiet blade.",
+   " small garden.",
+   " small stone.",
+   " swift blade.",
+   " swift bridge."
+  ],
+  "answer": " quiet blade.",
+  "seen": true
+ },
+ {
+  "id": "comp-3",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Joren trades.",
+   "The blade is rough."
+  ],
+  "query": "Joren trades the",
+  "candidates": [
+   " bright river.",
+   " calm river.",
+   " calm stone.",
+   " quiet bridge.",
+   " quiet stone.",
+   " rough blade."
+  ],
+  "answer": " rough blade.",
+  "seen": false
+ },
+ {
+  "id": "comp-4",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Ludo weaves.",
+   "The garden is calm."
+  ],
+  "query": "Ludo weaves the",
+  "candidates": [
+   " calm garden.",
+   " calm river.",
+   " quiet tower.",
+   " rough tower.",
+   " small stone.",
+   " swift river."
+  ],
+  "answer": " calm garden.",
+  "seen": true
+ },
+ {
+  "id": "comp-5",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Fenn carves.",
+   "The stone is calm."
+  ],
+  "query": "Fenn carves the",
+  "candidates": [
+   " bright bridge.",
+   " calm bridge.",
+   " calm garden.",
+   " calm stone.",
+   " rough garden.",
+   " small blade."
+  ],
+  "answer": " calm stone.",
+  "seen": false
+ },
+ {
+  "id": "comp-6",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Elif weaves.",
+   "The river is rough."
+  ],
+  "query": "Elif weaves the",
+  "candidates": [
+   " calm stone.",
+   " rough garden.",
+   " rough river.",
+   " small stone.",
+   " swift river.",
+   " swift stone."
+  ],
+  "answer": " rough river.",
+  "seen": true
+ },
+ {
+  "id": "comp-7",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Evara lifts.",
+   "The stone is rough."
+  ],
+  "query": "Evara lifts the",
+  "candidates": [
+   " bright garden.",
+   " bright stone.",
+   " calm garden.",
+   " rough stone.",
+   " small river.",
+   " swift bridge."
+  ],
+  "answer": " rough stone.",
+  "seen": false
+ },
+ {
+  "id": "comp-8",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Falk guards.",
+   "The tower is small."
+  ],
+  "query": "Falk guards the",
+  "candidates": [
+   " bright river.",
+   " calm bridge.",
+   " quiet blade.",
+   " rough blade.",
+   " small bridge.",
+   " small tower."
+  ],
+  "answer": " small tower.",
+  "seen": true
+ },
+ {
+  "id": "comp-9",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Quinn lifts.",
+   "The tower is small."
+  ],
+  "query": "Quinn lifts the",
+  "candidates": [
+   " bright garden.",
+   " small stone.",
+   " small tower.",
+   " swift garden.",
+   " swift river.",
+   " swift stone."
+  ],
+  "answer": " small tower.",
+  "seen": false
+ },
+ {
+  "id": "comp-10",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Quinn guards.",
+   "The blade is calm."
+  ],
+  "query": "Quinn guards the",
+  "candidates": [
+   " calm blade.",
+   " calm tower.",
+   " quiet tower.",
+   " small garden.",
+   " small stone.",
+   " swift blade."
+  ],
+  "answer": " calm blade.",
+  "seen": true
+ },
+ {
+  "id": "comp-11",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Alba lifts.",
+   "The stone is small."
+  ],
+  "query": "Alba lifts the",
+  "candidates": [
+   " calm stone.",
+   " quiet blade.",
+   " rough tower.",
+   " small bridge.",
+   " small stone.",
+   " small tower."
+  ],
+  "answer": " small stone.",
+  "seen": false
+ },
+ {
+  "id": "comp-12",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Vera lifts.",
+   "The stone is quiet."
+  ],
+  "query": "Vera lifts the",
+  "candidates": [
+   " calm river.",
+   " quiet stone.",
+   " rough stone.",
+   " small blade.",
+   " small tower.",
+   " swift blade."
+  ],
+  "answer": " quiet stone.",
+  "seen": true
+ },
+ {
+  "id": "comp-13",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Wren carves.",
+   "The garden is bright."
+  ],
+  "query": "Wren carves the",
+  "candidates": [
+   " bright garden.",
+   " calm blade.",
+   " calm garden.",
+   " calm river.",
+   " rough garden.",
+   " swift garden."
+  ],
+  "answer": " bright garden.",
+  "seen": false
+ },
+ {
+  "id": "comp-14",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Odessa guards.",
+   "The blade is small."
+  ],
+  "query": "Odessa guards the",
+  "candidates": [
+   " bright blade.",
+   " bright garden.",
+   " calm bridge.",
+   " rough tower.",
+   " small blade.",
+   " small garden."
+  ],
+  "answer": " small blade.",
+  "seen": true
+ },
+ {
+  "id": "comp-15",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Vera lifts.",
+   "The blade is quiet."
+  ],
+  "query": "Vera lifts the",
+  "candidates": [
+   " bright bridge.",
+   " quiet blade.",
+   " quiet garden.",
+   " rough river.",
+   " small blade.",
+   " swift stone."
+  ],
+  "answer": " quiet blade.",
+  "seen": false
+ },
+ {
+  "id": "comp-16",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Ludo carves.",
+   "The river is rough."
+  ],
+  "query": "Ludo carves the",
+  "candidates": [
+   " bright bridge.",
+   " calm blade.",
+   " calm garden.",
+   " rough river.",
+   " small garden.",
+   " swift tower."
+  ],
+  "answer": " rough river.",
+  "seen": true
+ },
+ {
+  "id": "comp-17",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Zeke carves.",
+   "The river is rough."
+  ],
+  "query": "Zeke carves the",
+  "candidates": [
+   " bright river.",
+   " quiet bridge.",
+   " rough river.",
+   " rough tower.",
+   " small blade.",
+   " swift bridge."
+  ],
+  "answer": " rough river.",
+  "seen": false
+ },
+ {
+  "id": "comp-18",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Rosa lifts.",
+   "The river is bright."
+  ],
+  "query": "Rosa lifts the",
+  "candidates": [
+   " bright bridge.",
+   " bright river.",
+   " bright tower.",
+   " calm bridge.",
+   " calm stone.",
+   " rough bridge."
+  ],
+  "answer": " bright river.",
+  "seen": true
+ },
+ {
+  "id": "comp-19",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Dain paints.",
+   "The bridge is swift."
+  ],
+  "query": "Dain paints the",
+  "candidates": [
+   " bright stone.",
+   " rough bridge.",
+   " small blade.",
+   " swift blade.",
+   " swift bridge.",
+   " swift garden."
+  ],
+  "answer": " swift bridge.",
+  "seen": false
+ },
+ {
+  "id": "comp-20",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Yara paints.",
+   "The stone is quiet."
+  ],
+  "query": "Yara paints the",
+  "candidates": [
+   " bright blade.",
+   " calm stone.",
+   " quiet garden.",
+   " quiet stone.",
+   " small bridge.",
+   " small stone."
+  ],
+  "answer": " quiet stone.",
+  "seen": true
+ },
+ {
+  "id": "comp-21",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Joren trades.",
+   "The blade is calm."
+  ],
+  "query": "Joren trades the",
+  "candidates": [
+   " bright garden.",
+   " calm blade.",
+   " quiet bridge.",
+   " quiet tower.",
+   " small stone.",
+   " small tower."
+  ],
+  "answer": " calm blade.",
+  "seen": false
+ },
+ {
+  "id": "comp-22",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Ludo carves.",
+   "The stone is calm."
+  ],
+  "query": "Ludo carves the",
+  "candidates": [
+   " calm stone.",
+   " rough blade.",
+   " small stone.",
+   " swift blade.",
+   " swift bridge.",
+   " swift tower."
+  ],
+  "answer": " calm stone.",
+  "seen": true
+ },
+ {
+  "id": "comp-23",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Alba carves.",
+   "The blade is rough."
+  ],
+  "query": "Alba carves the",
+  "candidates": [
+   " bright garden.",
+   " calm garden.",
+   " quiet garden.",
+   " rough blade.",
+   " small garden.",
+   " swift tower."
+  ],
+  "answer": " rough blade.",
+  "seen": false
+ },
+ {
+  "id": "comp-24",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Wren weaves.",
+   "The river is small."
+  ],
+  "query": "Wren weaves the",
+  "candidates": [
+   " bright bridge.",
+   " calm garden.",
+   " quiet tower.",
+   " small river.",
+   " small stone.",
+   " small tower."
+  ],
+  "answer": " small river.",
+  "seen": true
+ },
+ {
+  "id": "comp-25",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Falk trades.",
+   "The tower is quiet."
+  ],
+  "query": "Falk trades the",
+  "candidates": [
+   " bright tower.",
+   " calm bridge.",
+   " quiet garden.",
+   " quiet tower.",
+   " rough stone.",
+   " small bridge."
+  ],
+  "answer": " quiet tower.",
+  "seen": false
+ },
+ {
+  "id": "comp-26",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Ulf guards.",
+   "The blade is quiet."
+  ],
+  "query": "Ulf guards the",
+  "candidates": [
+   " bright tower.",
+   " quiet blade.",
+   " rough bridge.",
+   " swift garden.",
+   " swift river.",
+   " swift stone."
+  ],
+  "answer": " quiet blade.",
+  "seen": true
+ },
+ {
+  "id": "comp-27",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Joren trades.",
+   "The blade is quiet."
+  ],
+  "query": "Joren trades the",
+  "candidates": [
+   " bright blade.",
+   " calm river.",
+   " quiet blade.",
+   " quiet garden.",
+   " small tower.",
+   " swift tower."
+  ],
+  "answer": " quiet blade.",
+  "seen": false
+ },
+ {
+  "id": "comp-28",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Joren carves.",
+   "The garden is bright."
+  ],
+  "query": "Joren carves the",
+  "candidates": [
+   " bright garden.",
+   " calm bridge.",
+   " calm stone.",
+   " rough bridge.",
+   " swift stone.",
+   " swift tower."
+  ],
+  "answer": " bright garden.",
+  "seen": true
+ },
+ {
+  "id": "comp-29",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Falk weaves.",
+   "The blade is quiet."
+  ],
+  "query": "Falk weaves the",
+  "candidates": [
+   " quiet blade.",
+   " quiet garden.",
+   " quiet stone.",
+   " rough garden.",
+   " swift garden.",
+   " swift river."
+  ],
+  "answer": " quiet blade.",
+  "seen": false
+ },
+ {
+  "id": "comp-30",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Ulf weaves.",
+   "The garden is rough."
+  ],
+  "query": "Ulf weaves the",
+  "candidates": [
+   " calm blade.",
+   " calm river.",
+   " rough garden.",
+   " rough stone.",
+   " small tower.",
+   " swift stone."
+  ],
+  "answer": " rough garden.",
+  "seen": true
+ },
+ {
+  "id": "comp-31",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Ulf paints.",
+   "The bridge is rough."
+  ],
+  "query": "Ulf paints the",
+  "candidates": [
+   " bright bridge.",
+   " bright river.",
+   " quiet garden.",
+   " rough blade.",
+   " rough bridge.",
+   " small garden."
+  ],
+  "answer": " rough bridge.",
+  "seen": false
+ },
+ {
+  "id": "comp-32",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Wren trades.",
+   "The tower is calm."
+  ],
+  "query": "Wren trades the",
+  "candidates": [
+   " bright bridge.",
+   " bright river.",
+   " calm stone.",
+   " calm tower.",
+   " quiet river.",
+   " small bridge."
+  ],
+  "answer": " calm tower.",
+  "seen": true
+ },
+ {
+  "id": "comp-33",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Joren guards.",
+   "The river is swift."
+  ],
+  "query": "Joren guards the",
+  "candidates": [
+   " bright tower.",
+   " calm garden.",
+   " calm river.",
+   " quiet blade.",
+   " swift river.",
+   " swift tower."
+  ],
+  "answer": " swift river.",
+  "seen": false
+ },
+ {
+  "id": "comp-34",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Xan guards.",
+   "The blade is small."
+  ],
+  "query": "Xan guards the",
+  "candidates": [
+   " calm blade.",
+   " calm stone.",
+   " quiet river.",
+   " rough tower.",
+   " small blade.",
+   " small stone."
+  ],
+  "answer": " small blade.",
+  "seen": true
+ },
+ {
+  "id": "comp-35",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Alba lifts.",
+   "The blade is calm."
+  ],
+  "query": "Alba lifts the",
+  "candidates": [
+   " calm blade.",
+   " calm river.",
+   " calm tower.",
+   " rough blade.",
+   " swift bridge.",
+   " swift river."
+  ],
+  "answer": " calm blade.",
+  "seen": false
+ },
+ {
+  "id": "comp-36",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Pell guards.",
+   "The garden is small."
+  ],
+  "query": "Pell guards the",
+  "candidates": [
+   " bright river.",
+   " calm river.",
+   " quiet tower.",
+   " small garden.",
+   " small river.",
+   " swift tower."
+  ],
+  "answer": " small garden.",
+  "seen": true
+ },
+ {
+  "id": "comp-37",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Bram weaves.",
+   "The stone is swift."
+  ],
+  "query": "Bram weaves the",
+  "candidates": [
+   " bright river.",
+   " quiet bridge.",
+   " rough stone.",
+   " swift garden.",
+   " swift stone.",
+   " swift tower."
+  ],
+  "answer": " swift stone.",
+  "seen": false
+ },
+ {
+  "id": "comp-38",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Joren carves.",
+   "The garden is bright."
+  ],
+  "query": "Joren carves the",
+  "candidates": [
+   " bright blade.",
+   " bright garden.",
+   " quiet stone.",
+   " rough river.",
+   " small garden.",
+   " small river."
+  ],
+  "answer": " bright garden.",
+  "seen": true
+ },
+ {
+  "id": "comp-39",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Ulf trades.",
+   "The stone is bright."
+  ],
+  "query": "Ulf trades the",
+  "candidates": [
+   " bright blade.",
+   " bright stone.",
+   " quiet blade.",
+   " rough garden.",
+   " small stone.",
+   " swift tower."
+  ],
+  "answer": " bright stone.",
+  "seen": false
+ },
+ {
+  "id": "comp-40",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Ulf weaves.",
+   "The tower is small."
+  ],
+  "query": "Ulf weaves the",
+  "candidates": [
+   " bright garden.",
+   " calm stone.",
+   " quiet stone.",
+   " small bridge.",
+   " small tower.",
+   " swift river."
+  ],
+  "answer": " small tower.",
+  "seen": true
+ },
+ {
+  "id": "comp-41",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Vera carves.",
+   "The bridge is rough."
+  ],
+  "query": "Vera carves the",
+  "candidates": [
+   " bright bridge.",
+   " bright river.",
+   " bright tower.",
+   " quiet blade.",
+   " rough bridge.",
+   " swift tower."
+  ],
+  "answer": " rough bridge.",
+  "seen": false
+ },
+ {
+  "id": "comp-42",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Odessa guards.",
+   "The garden is quiet."
+  ],
+  "query": "Odessa guards the",
+  "candidates": [
+   " calm bridge.",
+   " calm stone.",
+   " quiet garden.",
+   " quiet stone.",
+   " quiet tower.",
+   " swift river."
+  ],
+  "answer": " quiet garden.",
+  "seen": true
+ },
+ {
+  "id": "comp-43",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Fenn carves.",
+   "The tower is calm."
+  ],
+  "query": "Fenn carves the",
+  "candidates": [
+   " bright tower.",
+   " calm tower.",
+   " quiet stone.",
+   " small river.",
+   " swift garden.",
+   " swift tower."
+  ],
+  "answer": " calm tower.",
+  "seen": false
+ },
+ {
+  "id": "comp-44",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Elif guards.",
+   "The stone is calm."
+  ],
+  "query": "Elif guards the",
+  "candidates": [
+   " calm river.",
+   " calm stone.",
+   " quiet stone.",
+   " small tower.",
+   " swift river.",
+   " swift stone."
+  ],
+  "answer": " calm stone.",
+  "seen": true
+ },
+ {
+  "id": "comp-45",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Joren guards.",
+   "The garden is quiet."
+  ],
+  "query": "Joren guards the",
+  "candidates": [
+   " bright blade.",
+   " bright tower.",
+   " quiet garden.",
+   " rough bridge.",
+   " rough tower.",
+   " small tower."
+  ],
+  "answer": " quiet garden.",
+  "seen": false
+ },
+ {
+  "id": "comp-46",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Fenn paints.",
+   "The stone is swift."
+  ],
+  "query": "Fenn paints the",
+  "candidates": [
+   " calm blade.",
+   " calm bridge.",
+   " small bridge.",
+   " swift garden.",
+   " swift river.",
+   " swift stone."
+  ],
+  "answer": " swift stone.",
+  "seen": true
+ },
+ {
+  "id": "comp-47",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Joren trades.",
+   "The bridge is small."
+  ],
+  "query": "Joren trades the",
+  "candidates": [
+   " bright blade.",
+   " bright bridge.",
+   " calm garden.",
+   " rough tower.",
+   " small bridge.",
+   " swift stone."
+  ],
+  "answer": " small bridge.",
+  "seen": false
+ },
+ {
+  "id": "comp-48",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Joren weaves.",
+   "The tower is swift."
+  ],
+  "query": "Joren weaves the",
+  "candidates": [
+   " calm bridge.",
+   " quiet bridge.",
+   " rough blade.",
+   " small garden.",
+   " small stone.",
+   " swift tower."
+  ],
+  "answer": " swift tower.",
+  "seen": true
+ },
+ {
+  "id": "comp-49",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Quinn trades.",
+   "The stone is rough."
+  ],
+  "query": "Quinn trades the",
+  "candidates": [
+   " bright tower.",
+   " calm bridge.",
+   " quiet river.",
+   " rough blade.",
+   " rough stone.",
+   " rough tower."
+  ],
+  "answer": " rough stone.",
+  "seen": false
+ },
+ {
+  "id": "comp-50",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Fenn carves.",
+   "The garden is quiet."
+  ],
+  "query": "Fenn carves the",
+  "candidates": [
+   " quiet garden.",
+   " rough blade.",
+   " rough bridge.",
+   " small river.",
+   " swift stone.",
+   " swift tower."
+  ],
+  "answer": " quiet garden.",
+  "seen": true
+ },
+ {
+  "id": "comp-51",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Ulf trades.",
+   "The bridge is swift."
+  ],
+  "query": "Ulf trades the",
+  "candidates": [
+   " bright river.",
+   " rough garden.",
+   " rough stone.",
+   " swift blade.",
+   " swift bridge.",
+   " swift stone."
+  ],
+  "answer": " swift bridge.",
+  "seen": false
+ },
+ {
+  "id": "comp-52",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Odessa weaves.",
+   "The stone is calm."
+  ],
+  "query": "Odessa weaves the",
+  "candidates": [
+   " calm garden.",
+   " calm stone.",
+   " quiet stone.",
+   " rough blade.",
+   " rough tower.",
+   " small blade."
+  ],
+  "answer": " calm stone.",
+  "seen": true
+ },
+ {
+  "id": "comp-53",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Xan trades.",
+   "The bridge is swift."
+  ],
+  "query": "Xan trades the",
+  "candidates": [
+   " bright bridge.",
+   " calm bridge.",
+   " calm garden.",
+   " rough tower.",
+   " small stone.",
+   " swift bridge."
+  ],
+  "answer": " swift bridge.",
+  "seen": false
+ },
+ {
+  "id": "comp-54",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Quinn carves.",
+   "The river is swift."
+  ],
+  "query": "Quinn carves the",
+  "candidates": [
+   " bright blade.",
+   " quiet garden.",
+   " rough tower.",
+   " small river.",
+   " swift blade.",
+   " swift river."
+  ],
+  "answer": " swift river.",
+  "seen": true
+ },
+ {
+  "id": "comp-55",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Bram trades.",
+   "The bridge is rough."
+  ],
+  "query": "Bram trades the",
+  "candidates": [
+   " bright stone.",
+   " calm tower.",
+   " rough bridge.",
+   " small blade.",
+   " small bridge.",
+   " small garden."
+  ],
+  "answer": " rough bridge.",
+  "seen": false
+ },
+ {
+  "id": "comp-56",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Odessa paints.",
+   "The stone is calm."
+  ],
+  "query": "Odessa paints the",
+  "candidates": [
+   " calm stone.",
+   " quiet blade.",
+   " quiet river.",
+   " rough stone.",
+   " small bridge.",
+   " swift garden."
+  ],
+  "answer": " calm stone.",
+  "seen": true
+ },
+ {
+  "id": "comp-57",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Xan weaves.",
+   "The blade is quiet."
+  ],
+  "query": "Xan weaves the",
+  "candidates": [
+   " bright garden.",
+   " bright river.",
+   " calm river.",
+   " quiet blade.",
+   " small river.",
+   " swift blade."
+  ],
+  "answer": " quiet blade.",
+  "seen": false
+ },
+ {
+  "id": "comp-58",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Yara lifts.",
+   "The garden is rough."
+  ],
+  "query": "Yara lifts the",
+  "candidates": [
+   " bright bridge.",
+   " bright river.",
+   " bright stone.",
+   " rough garden.",
+   " swift river.",
+   " swift tower."
+  ],
+  "answer": " rough garden.",
+  "seen": true
+ },
+ {
+  "id": "comp-59",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Wren weaves.",
+   "The blade is swift."
+  ],
+  "query": "Wren weaves the",
+  "candidates": [
+   " calm blade.",
+   " calm river.",
+   " rough blade.",
+   " rough garden.",
+   " small bridge.",
+   " swift blade."
+  ],
+  "answer": " swift blade.",
+  "seen": false
+ },
+ {
+  "id": "comp-60",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Dalen guards.",
+   "The garden is quiet."
+  ],
+  "query": "Dalen guards the",
+  "candidates": [
+   " quiet bridge.",
+   " quiet garden.",
+   " rough river.",
+   " rough stone.",
+   " small garden.",
+   " small stone."
+  ],
+  "answer": " quiet garden.",
+  "seen": true
+ },
+ {
+  "id": "comp-61",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Odessa paints.",
+   "The tower is calm."
+  ],
+  "query": "Odessa paints the",
+  "candidates": [
+   " bright stone.",
+   " calm blade.",
+   " calm tower.",
+   " rough bridge.",
+   " rough stone.",
+   " small bridge."
+  ],
+  "answer": " calm tower.",
+  "seen": false
+ },
+ {
+  "id": "comp-62",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Xan trades.",
+   "The tower is small."
+  ],
+  "query": "Xan trades the",
+  "candidates": [
+   " rough blade.",
+   " rough bridge.",
+   " rough garden.",
+   " small tower.",
+   " swift blade.",
+   " swift stone."
+  ],
+  "answer": " small tower.",
+  "seen": true
+ },
+ {
+  "id": "comp-63",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Dain lifts.",
+   "The blade is small."
+  ],
+  "query": "Dain lifts the",
+  "candidates": [
+   " calm garden.",
+   " calm stone.",
+   " quiet blade.",
+   " small blade.",
+   " swift blade.",
+   " swift tower."
+  ],
+  "answer": " small blade.",
+  "seen": false
+ },
+ {
+  "id": "comp-64",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Yara weaves.",
+   "The blade is quiet."
+  ],
+  "query": "Yara weaves the",
+  "candidates": [
+   " bright garden.",
+   " quiet blade.",
+   " quiet tower.",
+   " rough bridge.",
+   " swift blade.",
+   " swift garden."
+  ],
+  "answer": " quiet blade.",
+  "seen": true
+ },
+ {
+  "id": "comp-65",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Evara trades.",
+   "The garden is rough."
+  ],
+  "query": "Evara trades the",
+  "candidates": [
+   " bright bridge.",
+   " bright garden.",
+   " calm bridge.",
+   " rough garden.",
+   " small blade.",
+   " swift tower."
+  ],
+  "answer": " rough garden.",
+  "seen": false
+ },
+ {
+  "id": "comp-66",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Rosa carves.",
+   "The stone is calm."
+  ],
+  "query": "Rosa carves the",
+  "candidates": [
+   " bright river.",
+   " calm stone.",
+   " quiet garden.",
+   " rough blade.",
+   " swift garden.",
+   " swift tower."
+  ],
+  "answer": " calm stone.",
+  "seen": true
+ },
+ {
+  "id": "comp-67",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Evara carves.",
+   "The bridge is swift."
+  ],
+  "query": "Evara carves the",
+  "candidates": [
+   " bright bridge.",
+   " quiet blade.",
+   " quiet bridge.",
+   " quiet river.",
+   " quiet stone.",
+   " swift bridge."
+  ],
+  "answer": " swift bridge.",
+  "seen": false
+ },
+ {
+  "id": "comp-68",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Wren carves.",
+   "The river is quiet."
+  ],
+  "query": "Wren carves the",
+  "candidates": [
+   " bright bridge.",
+   " quiet bridge.",
+   " quiet river.",
+   " rough garden.",
+   " small garden.",
+   " swift river."
+  ],
+  "answer": " quiet river.",
+  "seen": true
+ },
+ {
+  "id": "comp-69",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Falk paints.",
+   "The blade is quiet."
+  ],
+  "query": "Falk paints the",
+  "candidates": [
+   " bright stone.",
+   " quiet blade.",
+   " quiet river.",
+   " quiet tower.",
+   " small garden.",
+   " swift tower."
+  ],
+  "answer": " quiet blade.",
+  "seen": false
+ },
+ {
+  "id": "comp-70",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Vera carves.",
+   "The garden is quiet."
+  ],
+  "query": "Vera carves the",
+  "candidates": [
+   " bright garden.",
+   " calm blade.",
+   " calm stone.",
+   " quiet garden.",
+   " quiet stone.",
+   " small garden."
+  ],
+  "answer": " quiet garden.",
+  "seen": true
+ },
+ {
+  "id": "comp-71",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Pell guards.",
+   "The river is bright."
+  ],
+  "query": "Pell guards the",
+  "candidates": [
+   " bright river.",
+   " bright stone.",
+   " calm blade.",
+   " rough blade.",
+   " rough stone.",
+   " swift stone."
+  ],
+  "answer": " bright river.",
+  "seen": false
+ },
+ {
+  "id": "comp-72",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Ulf weaves.",
+   "The stone is bright."
+  ],
+  "query": "Ulf weaves the",
+  "candidates": [
+   " bright bridge.",
+   " bright stone.",
+   " calm river.",
+   " calm stone.",
+   " quiet tower.",
+   " small garden."
+  ],
+  "answer": " bright stone.",
+  "seen": true
+ },
+ {
+  "id": "comp-73",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Vera lifts.",
+   "The blade is rough."
+  ],
+  "query": "Vera lifts the",
+  "candidates": [
+   " calm blade.",
+   " rough blade.",
+   " rough bridge.",
+   " rough river.",
+   " small garden.",
+   " swift stone."
+  ],
+  "answer": " rough blade.",
+  "seen": false
+ },
+ {
+  "id": "comp-74",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Yara carves.",
+   "The bridge is small."
+  ],
+  "query": "Yara carves the",
+  "candidates": [
+   " calm tower.",
+   " quiet blade.",
+   " quiet garden.",
+   " rough bridge.",
+   " rough tower.",
+   " small bridge."
+  ],
+  "answer": " small bridge.",
+  "seen": true
+ },
+ {
+  "id": "comp-75",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Ulf guards.",
+   "The river is calm."
+  ],
+  "query": "Ulf guards the",
+  "candidates": [
+   " calm river.",
+   " quiet bridge.",
+   " quiet river.",
+   " quiet tower.",
+   " rough garden.",
+   " swift blade."
+  ],
+  "answer": " calm river.",
+  "seen": false
+ },
+ {
+  "id": "comp-76",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Ludo carves.",
+   "The garden is quiet."
+  ],
+  "query": "Ludo carves the",
+  "candidates": [
+   " calm bridge.",
+   " calm garden.",
+   " quiet bridge.",
+   " quiet garden.",
+   " small bridge.",
+   " small garden."
+  ],
+  "answer": " quiet garden.",
+  "seen": true
+ },
+ {
+  "id": "comp-77",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Pell trades.",
+   "The tower is swift."
+  ],
+  "query": "Pell trades the",
+  "candidates": [
+   " bright tower.",
+   " calm blade.",
+   " calm tower.",
+   " quiet stone.",
+   " rough tower.",
+   " swift tower."
+  ],
+  "answer": " swift tower.",
+  "seen": false
+ },
+ {
+  "id": "comp-78",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Ulf weaves.",
+   "The stone is bright."
+  ],
+  "query": "Ulf weaves the",
+  "candidates": [
+   " bright garden.",
+   " bright stone.",
+   " bright tower.",
+   " quiet river.",
+   " small tower.",
+   " swift bridge."
+  ],
+  "answer": " bright stone.",
+  "seen": true
+ },
+ {
+  "id": "comp-79",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Elif guards.",
+   "The tower is calm."
+  ],
+  "query": "Elif guards the",
+  "candidates": [
+   " bright bridge.",
+   " bright garden.",
+   " calm bridge.",
+   " calm tower.",
+   " small blade.",
+   " swift stone."
+  ],
+  "answer": " calm tower.",
+  "seen": false
+ },
+ {
+  "id": "comp-80",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Dalen trades.",
+   "The garden is quiet."
+  ],
+  "query": "Dalen trades the",
+  "candidates": [
+   " bright bridge.",
+   " calm river.",
+   " quiet garden.",
+   " quiet river.",
+   " rough bridge.",
+   " rough river."
+  ],
+  "answer": " quiet garden.",
+  "seen": true
+ },
+ {
+  "id": "comp-81",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Quinn lifts.",
+   "The river is bright."
+  ],
+  "query": "Quinn lifts the",
+  "candidates": [
+   " bright blade.",
+   " bright river.",
+   " quiet stone.",
+   " rough river.",
+   " rough stone.",
+   " rough tower."
+  ],
+  "answer": " bright river.",
+  "seen": false
+ },
+ {
+  "id": "comp-82",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Quinn lifts.",
+   "The tower is quiet."
+  ],
+  "query": "Quinn lifts the",
+  "candidates": [
+   " bright stone.",
+   " calm blade.",
+   " quiet tower.",
+   " rough stone.",
+   " small garden.",
+   " swift blade."
+  ],
+  "answer": " quiet tower.",
+  "seen": true
+ },
+ {
+  "id": "comp-83",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Ulf carves.",
+   "The river is calm."
+  ],
+  "query": "Ulf carves the",
+  "candidates": [
+   " bright blade.",
+   " bright tower.",
+   " calm river.",
+   " quiet blade.",
+   " small bridge.",
+   " swift bridge."
+  ],
+  "answer": " calm river.",
+  "seen": false
+ },
+ {
+  "id": "comp-84",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Rosa carves.",
+   "The blade is swift."
+  ],
+  "query": "Rosa carves the",
+  "candidates": [
+   " bright tower.",
+   " calm blade.",
+   " calm river.",
+   " quiet stone.",
+   " rough garden.",
+   " swift blade."
+  ],
+  "answer": " swift blade.",
+  "seen": true
+ },
+ {
+  "id": "comp-85",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Odessa guards.",
+   "The blade is calm."
+  ],
+  "query": "Odessa guards the",
+  "candidates": [
+   " bright garden.",
+   " calm blade.",
+   " rough blade.",
+   " rough bridge.",
+   " rough tower.",
+   " small tower."
+  ],
+  "answer": " calm blade.",
+  "seen": false
+ },
+ {
+  "id": "comp-86",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Pell paints.",
+   "The blade is quiet."
+  ],
+  "query": "Pell paints the",
+  "candidates": [
+   " bright bridge.",
+   " calm tower.",
+   " quiet blade.",
+   " quiet bridge.",
+   " quiet garden.",
+   " swift river."
+  ],
+  "answer": " quiet blade.",
+  "seen": true
+ },
+ {
+  "id": "comp-87",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Fenn paints.",
+   "The river is rough."
+  ],
+  "query": "Fenn paints the",
+  "candidates": [
+   " bright blade.",
+   " calm stone.",
+   " quiet bridge.",
+   " rough river.",
+   " rough tower.",
+   " small garden."
+  ],
+  "answer": " rough river.",
+  "seen": false
+ },
+ {
+  "id": "comp-88",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Quinn weaves.",
+   "The stone is rough."
+  ],
+  "query": "Quinn weaves the",
+  "candidates": [
+   " calm blade.",
+   " calm river.",
+   " calm stone.",
+   " rough stone.",
+   " rough tower.",
+   " small tower."
+  ],
+  "answer": " rough stone.",
+  "seen": true
+ },
+ {
+  "id": "comp-89",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Elif paints.",
+   "The garden is calm."
+  ],
+  "query": "Elif paints the",
+  "candidates": [
+   " calm garden.",
+   " quiet blade.",
+   " rough tower.",
+   " small blade.",
+   " swift blade.",
+   " swift bridge."
+  ],
+  "answer": " calm garden.",
+  "seen": false
+ },
+ {
+  "id": "comp-90",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Zeke trades.",
+   "The stone is calm."
+  ],
+  "query": "Zeke trades the",
+  "candidates": [
+   " bright blade.",
+   " bright stone.",
+   " bright tower.",
+   " calm stone.",
+   " quiet bridge.",
+   " quiet tower."
+  ],
+  "answer": " calm stone.",
+  "seen": true
+ },
+ {
+  "id": "comp-91",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Evara carves.",
+   "The garden is calm."
+  ],
+  "query": "Evara carves the",
+  "candidates": [
+   " bright tower.",
+   " calm garden.",
+   " calm stone.",
+   " rough bridge.",
+   " small bridge.",
+   " swift stone."
+  ],
+  "answer": " calm garden.",
+  "seen": false
+ },
+ {
+  "id": "comp-92",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Alba guards.",
+   "The tower is swift."
+  ],
+  "query": "Alba guards the",
+  "candidates": [
+   " bright stone.",
+   " calm bridge.",
+   " rough garden.",
+   " small bridge.",
+   " small tower.",
+   " swift tower."
+  ],
+  "answer": " swift tower.",
+  "seen": true
+ },
+ {
+  "id": "comp-93",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Vera trades.",
+   "The blade is bright."
+  ],
+  "query": "Vera trades the",
+  "candidates": [
+   " bright blade.",
+   " bright stone.",
+   " bright tower.",
+   " rough garden.",
+   " swift stone.",
+   " swift tower."
+  ],
+  "answer": " bright blade.",
+  "seen": false
+ },
+ {
+  "id": "comp-94",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Joren lifts.",
+   "The garden is bright."
+  ],
+  "query": "Joren lifts the",
+  "candidates": [
+   " bright garden.",
+   " calm blade.",
+   " calm garden.",
+   " quiet bridge.",
+   " quiet tower.",
+   " swift stone."
+  ],
+  "answer": " bright garden.",
+  "seen": true
+ },
+ {
+  "id": "comp-95",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Fenn lifts.",
+   "The garden is bright."
+  ],
+  "query": "Fenn lifts the",
+  "candidates": [
+   " bright garden.",
+   " bright tower.",
+   " calm river.",
+   " quiet stone.",
+   " rough stone.",
+   " small river."
+  ],
+  "answer": " bright garden.",
+  "seen": false
+ },
+ {
+  "id": "comp-96",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Pell guards.",
+   "The blade is small."
+  ],
+  "query": "Pell guards the",
+  "candidates": [
+   " bright bridge.",
+   " bright stone.",
+   " small blade.",
+   " small garden.",
+   " small tower.",
+   " swift blade."
+  ],
+  "answer": " small blade.",
+  "seen": true
+ },
+ {
+  "id": "comp-97",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Alba paints.",
+   "The tower is bright."
+  ],
+  "query": "Alba paints the",
+  "candidates": [
+   " bright tower.",
+   " calm bridge.",
+   " rough bridge.",
+   " small stone.",
+   " small tower.",
+   " swift river."
+  ],
+  "answer": " bright tower.",
+  "seen": false
+ },
+ {
+  "id": "comp-98",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Dain paints.",
+   "The garden is swift."
+  ],
+  "query": "Dain paints the",
+  "candidates": [
+   " calm river.",
+   " calm tower.",
+   " rough stone.",
+   " small garden.",
+   " swift blade.",
+   " swift garden."
+  ],
+  "answer": " swift garden.",
+  "seen": true
+ },
+ {
+  "id": "comp-99",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Falk lifts.",
+   "The blade is calm."
+  ],
+  "query": "Falk lifts the",
+  "candidates": [
+   " bright garden.",
+   " calm blade.",
+   " calm river.",
+   " quiet blade.",
+   " small stone.",
+   " swift tower."
+  ],
+  "answer": " calm blade.",
+  "seen": false
+ },
+ {
+  "id": "comp-100",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Dain carves.",
+   "The tower is rough."
+  ],
+  "query": "Dain carves the",
+  "candidates": [
+   " calm bridge.",
+   " rough tower.",
+   " small blade.",
+   " swift garden.",
+   " swift river.",
+   " swift tower."
+  ],
+  "answer": " rough tower.",
+  "seen": true
+ },
+ {
+  "id": "comp-101",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Elif trades.",
+   "The stone is bright."
+  ],
+  "query": "Elif trades the",
+  "candidates": [
+   " bright stone.",
+   " bright tower.",
+   " calm blade.",
+   " calm river.",
+   " rough stone.",
+   " small bridge."
+  ],
+  "answer": " bright stone.",
+  "seen": false
+ },
+ {
+  "id": "comp-102",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Evara paints.",
+   "The bridge is rough."
+  ],
+  "query": "Evara paints the",
+  "candidates": [
+   " bright tower.",
+   " calm tower.",
+   " quiet river.",
+   " rough bridge.",
+   " small blade.",
+   " swift blade."
+  ],
+  "answer": " rough bridge.",
+  "seen": true
+ },
+ {
+  "id": "comp-103",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Yara lifts.",
+   "The tower is small."
+  ],
+  "query": "Yara lifts the",
+  "candidates": [
+   " bright tower.",
+   " rough garden.",
+   " rough stone.",
+   " small bridge.",
+   " small tower.",
+   " swift river."
+  ],
+  "answer": " small tower.",
+  "seen": false
+ },
+ {
+  "id": "comp-104",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Vera guards.",
+   "The blade is rough."
+  ],
+  "query": "Vera guards the",
+  "candidates": [
+   " bright stone.",
+   " calm blade.",
+   " calm river.",
+   " quiet stone.",
+   " rough blade.",
+   " small tower."
+  ],
+  "answer": " rough blade.",
+  "seen": true
+ },
+ {
+  "id": "comp-105",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Elif carves.",
+   "The tower is small."
+  ],
+  "query": "Elif carves the",
+  "candidates": [
+   " rough garden.",
+   " rough river.",
+   " rough stone.",
+   " rough tower.",
+   " small garden.",
+   " small tower."
+  ],
+  "answer": " small tower.",
+  "seen": false
+ },
+ {
+  "id": "comp-106",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Dain lifts.",
+   "The bridge is small."
+  ],
+  "query": "Dain lifts the",
+  "candidates": [
+   " calm garden.",
+   " quiet river.",
+   " rough bridge.",
+   " small bridge.",
+   " small river.",
+   " small tower."
+  ],
+  "answer": " small bridge.",
+  "seen": true
+ },
+ {
+  "id": "comp-107",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Vera trades.",
+   "The tower is small."
+  ],
+  "query": "Vera trades the",
+  "candidates": [
+   " quiet garden.",
+   " quiet stone.",
+   " rough blade.",
+   " rough stone.",
+   " small bridge.",
+   " small tower."
+  ],
+  "answer": " small tower.",
+  "seen": false
+ },
+ {
+  "id": "comp-108",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Zeke paints.",
+   "The garden is rough."
+  ],
+  "query": "Zeke paints the",
+  "candidates": [
+   " rough garden.",
+   " rough stone.",
+   " small tower.",
+   " swift blade.",
+   " swift garden.",
+   " swift stone."
+  ],
+  "answer": " rough garden.",
+  "seen": true
+ },
+ {
+  "id": "comp-109",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Dalen trades.",
+   "The bridge is bright."
+  ],
+  "query": "Dalen trades the",
+  "candidates": [
+   " bright bridge.",
+   " quiet blade.",
+   " rough bridge.",
+   " small stone.",
+   " swift stone.",
+   " swift tower."
+  ],
+  "answer": " bright bridge.",
+  "seen": false
+ },
+ {
+  "id": "comp-110",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Joren carves.",
+   "The river is quiet."
+  ],
+  "query": "Joren carves the",
+  "candidates": [
+   " bright tower.",
+   " quiet river.",
+   " rough blade.",
+   " rough bridge.",
+   " rough garden.",
+   " swift tower."
+  ],
+  "answer": " quiet river.",
+  "seen": true
+ },
+ {
+  "id": "comp-111",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Ulf carves.",
+   "The stone is rough."
+  ],
+  "query": "Ulf carves the",
+  "candidates": [
+   " bright bridge.",
+   " bright garden.",
+   " calm blade.",
+   " quiet river.",
+   " rough stone.",
+   " small stone."
+  ],
+  "answer": " rough stone.",
+  "seen": false
+ },
+ {
+  "id": "comp-112",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Elif weaves.",
+   "The tower is quiet."
+  ],
+  "query": "Elif weaves the",
+  "candidates": [
+   " bright blade.",
+   " calm river.",
+   " calm tower.",
+   " quiet tower.",
+   " rough garden.",
+   " small bridge."
+  ],
+  "answer": " quiet tower.",
+  "seen": true
+ },
+ {
+  "id": "comp-113",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Zeke weaves.",
+   "The stone is rough."
+  ],
+  "query": "Zeke weaves the",
+  "candidates": [
+   " bright river.",
+   " calm tower.",
+   " quiet bridge.",
+   " quiet garden.",
+   " rough bridge.",
+   " rough stone."
+  ],
+  "answer": " rough stone.",
+  "seen": false
+ },
+ {
+  "id": "comp-114",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Joren lifts.",
+   "The garden is bright."
+  ],
+  "query": "Joren lifts the",
+  "candidates": [
+   " bright garden.",
+   " calm tower.",
+   " quiet bridge.",
+   " swift garden.",
+   " swift river.",
+   " swift stone."
+  ],
+  "answer": " bright garden.",
+  "seen": true
+ },
+ {
+  "id": "comp-115",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Vera guards.",
+   "The river is calm."
+  ],
+  "query": "Vera guards the",
+  "candidates": [
+   " bright river.",
+   " bright tower.",
+   " calm river.",
+   " quiet stone.",
+   " rough garden.",
+   " rough river."
+  ],
+  "answer": " calm river.",
+  "seen": false
+ },
+ {
+  "id": "comp-116",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Rosa guards.",
+   "The river is small."
+  ],
+  "query": "Rosa guards the",
+  "candidates": [
+   " bright bridge.",
+   " bright garden.",
+   " calm stone.",
+   " small garden.",
+   " small river.",
+   " swift bridge."
+  ],
+  "answer": " small river.",
+  "seen": true
+ },
+ {
+  "id": "comp-117",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Alba weaves.",
+   "The bridge is swift."
+  ],
+  "query": "Alba weaves the",
+  "candidates": [
+   " bright tower.",
+   " quiet river.",
+   " rough river.",
+   " small bridge.",
+   " small river.",
+   " swift bridge."
+  ],
+  "answer": " swift bridge.",
+  "seen": false
+ },
+ {
+  "id": "comp-118",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Fenn guards.",
+   "The tower is small."
+  ],
+  "query": "Fenn guards the",
+  "candidates": [
+   " quiet blade.",
+   " rough bridge.",
+   " rough garden.",
+   " small tower.",
+   " swift bridge.",
+   " swift tower."
+  ],
+  "answer": " small tower.",
+  "seen": true
+ },
+ {
+  "id": "comp-119",
+  "task": "compositional",
+  "depth": 1,
+  "premises": [
+   "Yara trades.",
+   "The garden is rough."
+  ],
+  "query": "Yara trades the",
+  "candidates": [
+   " bright tower.",
+   " calm tower.",
+   " quiet bridge.",
+   " rough garden.",
+   " rough stone.",
+   " small blade."
+  ],
+  "answer": " rough garden.",
+  "seen": false
+ }
+]

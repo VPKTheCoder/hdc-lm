@@ -113,3 +113,92 @@ be deliberately advantaged.
 - Single discounted trace per layer is a simple memory; multi-scale / resonator
   memories are future experiments.
 - No Transformer baseline yet by design (this milestone is the HDC baseline).
+
+---
+
+## HDC-LM v0.2: Experimental Evaluation
+
+We are testing which HDC operations contribute to learning and whether the
+architecture generalizes beyond memorization. Nothing below is evidence of
+general intelligence; low loss on synthetic repetitive data must not be
+interpreted as reasoning ability.
+
+### Dataset generation (`synthetic_data.py`)
+
+Seeded, reproducible (`random.Random(seed)` only; regression-tested across
+`PYTHONHASHSEED` values). Five task families under `data/synthetic/`:
+
+| Family | Form | Tests |
+|---|---|---|
+| relational | `X is connected to Y.` | fact retrieval |
+| compositional | `E verbs. The noun is adj.` → complete `E verbs the _` | novel combos of familiar parts |
+| sequence | `A follows B.` (+ reversed pairs) → `Who follows B?` | order sensitivity |
+| multihop | chains `N0 links to N1…` → k-hop target, depths 1–4 | combining relations |
+| generalization | held-out combos + novel entities (never in train) | pure pattern application |
+
+Split methodology: `seen=True` items test combinations already present in
+train text (retrieval control); `seen=False` items test combinations absent
+from train, answerable only by composing in-context premises given at eval
+time. `check_leakage()` enforces that no unseen premise paragraph occurs in
+train text. Candidates always include same-context distractors, so answer
+frequency alone cannot score highly.
+
+```powershell
+python synthetic_data.py --out data/synthetic --seed 42
+```
+
+### Evaluation (`reason_eval.py`; `evaluate.py` unchanged)
+
+Closed candidate scoring: prompt (premises + query) is encoded once, each
+candidate completion is scored by teacher-forced NLL, prediction = argmin
+(exact match). Metrics are reported separately, never fused: val loss /
+perplexity; accuracy overall, by task, by depth (1–4), seen vs unseen.
+
+### Ablations (`model.py`, all default-off = full HDC)
+
+`no_binding` (identity for `⊗`), `no_permutation` (skip `P^t`),
+`no_recurrence` (per-position `s_t`, still causal), `fixed_decay` (constant
+γ ∈ {0.5, 0.9, 0.99}), `frozen_embeddings`, `randomized_positions` (fixed
+seed-0 random codes instead of rolls). Selected via `model.ablations` in YAML;
+9 configs in `configs/ablations/`. Param differences are reported, not hidden
+(fixed decay: −1 trainable/layer; frozen embeddings: −vocab×D trainable).
+
+### Fairness
+
+Suite runs share one generated dataset, one tokenizer (trained once on
+`train.txt`), one training budget, identical eval items; only init seeds vary
+(3 seeds, mean ± std reported, no significance claims).
+
+```powershell
+python experiments/run_ablation.py --config configs/ablations/full.yaml
+python experiments/run_ablation.py --suite all
+python experiments/visualize.py   # -> experiments/results/plots/
+```
+
+Results layout: `experiments/results/<exp>_seed<seed>/{config.yaml,
+metrics.json, evaluation.json, checkpoint.pt, history.json}` plus
+`summary.csv`.
+
+### Measured findings (147K-param configs, 400 steps, 3 seeds, chance ≈ 0.167)
+
+| variant | val loss | accuracy | seen / unseen |
+|---|---|---|---|
+| full | 0.618 ± 0.004 | 0.155 ± 0.009 | 0.181 / 0.140 |
+| no_binding | 1.168 ± 0.015 | 0.158 ± 0.015 | 0.206 / 0.130 |
+| no_permutation | 0.346 ± 0.003 | 0.135 ± 0.006 | 0.172 / 0.113 |
+| no_recurrence | 1.832 ± 0.001 | 0.186 ± 0.004 | 0.175 / 0.193 |
+
+Demonstrated functionality: the full pipeline (generation → training →
+structured eval → ablations → plots) works; binding and recurrence strongly
+affect language-model fit (val loss 0.62 → 1.17 / 1.83 without them).
+
+Measured (with uncertainty): reasoning accuracy sits at chance for all
+variants with no depth degradation pattern — i.e. **no evidence of multi-hop
+or compositional reasoning at this scale**; seen > unseen shows a
+memorization signal only. The `no_permutation` val-loss win and the
+`no_recurrence` sequence-task bump (0.425) are hypotheses for follow-up, not
+conclusions.
+
+Untested: fixed-decay / frozen / randomized-position suites (configs ready,
+not yet run); any Transformer comparison; larger scales.
+

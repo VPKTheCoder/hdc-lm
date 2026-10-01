@@ -1,0 +1,1602 @@
+[
+ {
+  "id": "seq-0",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Fenn follows Elif.",
+   "Elif follows Hob."
+  ],
+  "query": "Who follows Elif?",
+  "candidates": [
+   " Elif.",
+   " Fenn.",
+   " Hob.",
+   " Ilsa.",
+   " Pell.",
+   " Soren."
+  ],
+  "answer": " Fenn.",
+  "seen": true
+ },
+ {
+  "id": "seq-1",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Cleo."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Cleo.",
+   " Elif.",
+   " Ilsa.",
+   " Soren.",
+   " Ulf.",
+   " Vera."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "seq-2",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Quinn follows Nils.",
+   "Nils follows Vera."
+  ],
+  "query": "Who follows Nils?",
+  "candidates": [
+   " Bram.",
+   " Evara.",
+   " Hob.",
+   " Nils.",
+   " Quinn.",
+   " Vera."
+  ],
+  "answer": " Quinn.",
+  "seen": true
+ },
+ {
+  "id": "seq-3",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Evara."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Elif.",
+   " Evara.",
+   " Fenn.",
+   " Hob.",
+   " Soren.",
+   " Ulf."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "seq-4",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Ilsa follows Corda.",
+   "Corda follows Joren."
+  ],
+  "query": "Who follows Corda?",
+  "candidates": [
+   " Bram.",
+   " Corda.",
+   " Ilsa.",
+   " Joren.",
+   " Quinn.",
+   " Wren."
+  ],
+  "answer": " Ilsa.",
+  "seen": true
+ },
+ {
+  "id": "seq-5",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Ilsa."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Dalen.",
+   " Evara.",
+   " Ilsa.",
+   " Pell."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-6",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Soren follows Dalen.",
+   "Dalen follows Ilsa."
+  ],
+  "query": "Who follows Dalen?",
+  "candidates": [
+   " Dalen.",
+   " Evara.",
+   " Ilsa.",
+   " Joren.",
+   " Soren.",
+   " Wren."
+  ],
+  "answer": " Soren.",
+  "seen": true
+ },
+ {
+  "id": "seq-7",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Pell."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Corda.",
+   " Elif.",
+   " Hob.",
+   " Pell.",
+   " Ulf.",
+   " Wren."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "seq-8",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Hob follows Corda.",
+   "Corda follows Evara."
+  ],
+  "query": "Who follows Corda?",
+  "candidates": [
+   " Corda.",
+   " Dalen.",
+   " Evara.",
+   " Hob.",
+   " Quinn.",
+   " Ulf."
+  ],
+  "answer": " Hob.",
+  "seen": true
+ },
+ {
+  "id": "seq-9",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Ilsa."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Evara.",
+   " Ilsa.",
+   " Quinn.",
+   " Vera."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-10",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Cleo follows Quinn.",
+   "Quinn follows Aster."
+  ],
+  "query": "Who follows Quinn?",
+  "candidates": [
+   " Aster.",
+   " Cleo.",
+   " Dalen.",
+   " Ilsa.",
+   " Quinn.",
+   " Soren."
+  ],
+  "answer": " Cleo.",
+  "seen": true
+ },
+ {
+  "id": "seq-11",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Greta."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Evara.",
+   " Greta.",
+   " Hob.",
+   " Pell.",
+   " Soren."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-12",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Greta.",
+   "Greta follows Xan."
+  ],
+  "query": "Who follows Greta?",
+  "candidates": [
+   " Aster.",
+   " Elif.",
+   " Greta.",
+   " Joren.",
+   " Soren.",
+   " Xan."
+  ],
+  "answer": " Elif.",
+  "seen": true
+ },
+ {
+  "id": "seq-13",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Wren."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Aster.",
+   " Elif.",
+   " Greta.",
+   " Pell.",
+   " Ulf.",
+   " Wren."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "seq-14",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Quinn follows Elif.",
+   "Elif follows Cleo."
+  ],
+  "query": "Who follows Elif?",
+  "candidates": [
+   " Cleo.",
+   " Elif.",
+   " Fenn.",
+   " Ilsa.",
+   " Quinn.",
+   " Vera."
+  ],
+  "answer": " Quinn.",
+  "seen": true
+ },
+ {
+  "id": "seq-15",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Soren."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Cleo.",
+   " Evara.",
+   " Nils.",
+   " Quinn.",
+   " Soren."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-16",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Aster follows Greta.",
+   "Greta follows Joren."
+  ],
+  "query": "Who follows Greta?",
+  "candidates": [
+   " Aster.",
+   " Elif.",
+   " Fenn.",
+   " Greta.",
+   " Joren.",
+   " Wren."
+  ],
+  "answer": " Aster.",
+  "seen": true
+ },
+ {
+  "id": "seq-17",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Evara."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Elif.",
+   " Evara.",
+   " Fenn.",
+   " Ulf.",
+   " Vera.",
+   " Wren."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "seq-18",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Joren follows Ilsa.",
+   "Ilsa follows Aster."
+  ],
+  "query": "Who follows Ilsa?",
+  "candidates": [
+   " Aster.",
+   " Ilsa.",
+   " Joren.",
+   " Quinn.",
+   " Soren.",
+   " Vera."
+  ],
+  "answer": " Joren.",
+  "seen": true
+ },
+ {
+  "id": "seq-19",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Soren."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Elif.",
+   " Evara.",
+   " Pell.",
+   " Soren."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-20",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Dalen follows Hob.",
+   "Hob follows Pell."
+  ],
+  "query": "Who follows Hob?",
+  "candidates": [
+   " Cleo.",
+   " Dalen.",
+   " Hob.",
+   " Joren.",
+   " Pell.",
+   " Soren."
+  ],
+  "answer": " Dalen.",
+  "seen": true
+ },
+ {
+  "id": "seq-21",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Ilsa."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Cleo.",
+   " Dalen.",
+   " Evara.",
+   " Greta.",
+   " Ilsa."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-22",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Ilsa follows Hob.",
+   "Hob follows Ulf."
+  ],
+  "query": "Who follows Hob?",
+  "candidates": [
+   " Corda.",
+   " Dalen.",
+   " Fenn.",
+   " Hob.",
+   " Ilsa.",
+   " Ulf."
+  ],
+  "answer": " Ilsa.",
+  "seen": true
+ },
+ {
+  "id": "seq-23",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Nils."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Bram.",
+   " Cleo.",
+   " Elif.",
+   " Nils.",
+   " Soren.",
+   " Ulf."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "seq-24",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Aster follows Joren.",
+   "Joren follows Greta."
+  ],
+  "query": "Who follows Joren?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Greta.",
+   " Joren.",
+   " Soren.",
+   " Xan."
+  ],
+  "answer": " Aster.",
+  "seen": true
+ },
+ {
+  "id": "seq-25",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Elif."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Elif.",
+   " Evara.",
+   " Ilsa.",
+   " Joren.",
+   " Soren."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-26",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Cleo follows Bram.",
+   "Bram follows Nils."
+  ],
+  "query": "Who follows Bram?",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Cleo.",
+   " Nils.",
+   " Pell.",
+   " Vera."
+  ],
+  "answer": " Cleo.",
+  "seen": true
+ },
+ {
+  "id": "seq-27",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Soren."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Elif.",
+   " Evara.",
+   " Quinn.",
+   " Soren.",
+   " Ulf.",
+   " Wren."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "seq-28",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Ilsa follows Joren.",
+   "Joren follows Corda."
+  ],
+  "query": "Who follows Joren?",
+  "candidates": [
+   " Corda.",
+   " Evara.",
+   " Greta.",
+   " Ilsa.",
+   " Joren.",
+   " Vera."
+  ],
+  "answer": " Ilsa.",
+  "seen": true
+ },
+ {
+  "id": "seq-29",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Ilsa."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Elif.",
+   " Greta.",
+   " Ilsa.",
+   " Pell.",
+   " Ulf.",
+   " Wren."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "seq-30",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Fenn follows Wren.",
+   "Wren follows Corda."
+  ],
+  "query": "Who follows Wren?",
+  "candidates": [
+   " Cleo.",
+   " Corda.",
+   " Dalen.",
+   " Fenn.",
+   " Wren.",
+   " Xan."
+  ],
+  "answer": " Fenn.",
+  "seen": true
+ },
+ {
+  "id": "seq-31",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Pell."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Elif.",
+   " Hob.",
+   " Joren.",
+   " Nils.",
+   " Pell.",
+   " Ulf."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "seq-32",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Wren follows Ulf.",
+   "Ulf follows Hob."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Bram.",
+   " Greta.",
+   " Hob.",
+   " Joren.",
+   " Ulf.",
+   " Wren."
+  ],
+  "answer": " Wren.",
+  "seen": true
+ },
+ {
+  "id": "seq-33",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Wren."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Elif.",
+   " Evara.",
+   " Pell.",
+   " Soren.",
+   " Ulf.",
+   " Wren."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "seq-34",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Pell follows Fenn.",
+   "Fenn follows Corda."
+  ],
+  "query": "Who follows Fenn?",
+  "candidates": [
+   " Bram.",
+   " Corda.",
+   " Dalen.",
+   " Fenn.",
+   " Pell.",
+   " Xan."
+  ],
+  "answer": " Pell.",
+  "seen": true
+ },
+ {
+  "id": "seq-35",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Joren."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Evara.",
+   " Fenn.",
+   " Greta.",
+   " Joren."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-36",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Cleo follows Wren.",
+   "Wren follows Bram."
+  ],
+  "query": "Who follows Wren?",
+  "candidates": [
+   " Bram.",
+   " Cleo.",
+   " Fenn.",
+   " Nils.",
+   " Soren.",
+   " Wren."
+  ],
+  "answer": " Cleo.",
+  "seen": true
+ },
+ {
+  "id": "seq-37",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Pell."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Elif.",
+   " Pell.",
+   " Quinn.",
+   " Ulf."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "seq-38",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Joren follows Hob.",
+   "Hob follows Soren."
+  ],
+  "query": "Who follows Hob?",
+  "candidates": [
+   " Corda.",
+   " Dalen.",
+   " Elif.",
+   " Hob.",
+   " Joren.",
+   " Soren."
+  ],
+  "answer": " Joren.",
+  "seen": true
+ },
+ {
+  "id": "seq-39",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Bram."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Dalen.",
+   " Evara.",
+   " Wren.",
+   " Xan."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-40",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Xan.",
+   "Xan follows Joren."
+  ],
+  "query": "Who follows Xan?",
+  "candidates": [
+   " Elif.",
+   " Evara.",
+   " Hob.",
+   " Joren.",
+   " Quinn.",
+   " Xan."
+  ],
+  "answer": " Elif.",
+  "seen": true
+ },
+ {
+  "id": "seq-41",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Joren."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Bram.",
+   " Elif.",
+   " Joren.",
+   " Nils.",
+   " Soren.",
+   " Ulf."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "seq-42",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Quinn follows Aster.",
+   "Aster follows Nils."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Elif.",
+   " Hob.",
+   " Nils.",
+   " Quinn."
+  ],
+  "answer": " Quinn.",
+  "seen": true
+ },
+ {
+  "id": "seq-43",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Soren."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Elif.",
+   " Fenn.",
+   " Ilsa.",
+   " Nils.",
+   " Soren.",
+   " Ulf."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "seq-44",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Cleo follows Dalen.",
+   "Dalen follows Greta."
+  ],
+  "query": "Who follows Dalen?",
+  "candidates": [
+   " Cleo.",
+   " Dalen.",
+   " Greta.",
+   " Ilsa.",
+   " Joren.",
+   " Xan."
+  ],
+  "answer": " Cleo.",
+  "seen": true
+ },
+ {
+  "id": "seq-45",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Cleo."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Cleo.",
+   " Dalen.",
+   " Evara.",
+   " Pell.",
+   " Soren."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-46",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Soren follows Fenn.",
+   "Fenn follows Nils."
+  ],
+  "query": "Who follows Fenn?",
+  "candidates": [
+   " Fenn.",
+   " Hob.",
+   " Nils.",
+   " Quinn.",
+   " Soren.",
+   " Vera."
+  ],
+  "answer": " Soren.",
+  "seen": true
+ },
+ {
+  "id": "seq-47",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Dalen."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Dalen.",
+   " Evara.",
+   " Ilsa.",
+   " Nils."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-48",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Cleo follows Vera.",
+   "Vera follows Hob."
+  ],
+  "query": "Who follows Vera?",
+  "candidates": [
+   " Cleo.",
+   " Evara.",
+   " Hob.",
+   " Joren.",
+   " Soren.",
+   " Vera."
+  ],
+  "answer": " Cleo.",
+  "seen": true
+ },
+ {
+  "id": "seq-49",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Aster."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Cleo.",
+   " Elif.",
+   " Ulf.",
+   " Vera."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "seq-50",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Dalen follows Nils.",
+   "Nils follows Wren."
+  ],
+  "query": "Who follows Nils?",
+  "candidates": [
+   " Dalen.",
+   " Evara.",
+   " Hob.",
+   " Nils.",
+   " Wren.",
+   " Xan."
+  ],
+  "answer": " Dalen.",
+  "seen": true
+ },
+ {
+  "id": "seq-51",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Ilsa."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Evara.",
+   " Fenn.",
+   " Ilsa.",
+   " Soren."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-52",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Fenn follows Elif.",
+   "Elif follows Hob."
+  ],
+  "query": "Who follows Elif?",
+  "candidates": [
+   " Elif.",
+   " Fenn.",
+   " Greta.",
+   " Hob.",
+   " Soren.",
+   " Xan."
+  ],
+  "answer": " Fenn.",
+  "seen": true
+ },
+ {
+  "id": "seq-53",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Nils."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Elif.",
+   " Evara.",
+   " Nils.",
+   " Soren."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-54",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Wren follows Dalen.",
+   "Dalen follows Pell."
+  ],
+  "query": "Who follows Dalen?",
+  "candidates": [
+   " Dalen.",
+   " Fenn.",
+   " Joren.",
+   " Pell.",
+   " Vera.",
+   " Wren."
+  ],
+  "answer": " Wren.",
+  "seen": true
+ },
+ {
+  "id": "seq-55",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Wren."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Cleo.",
+   " Dalen.",
+   " Elif.",
+   " Ilsa.",
+   " Ulf.",
+   " Wren."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "seq-56",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Quinn follows Xan.",
+   "Xan follows Ulf."
+  ],
+  "query": "Who follows Xan?",
+  "candidates": [
+   " Bram.",
+   " Corda.",
+   " Elif.",
+   " Quinn.",
+   " Ulf.",
+   " Xan."
+  ],
+  "answer": " Quinn.",
+  "seen": true
+ },
+ {
+  "id": "seq-57",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Corda."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Dalen.",
+   " Evara.",
+   " Nils.",
+   " Xan."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-58",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Xan follows Ulf.",
+   "Ulf follows Nils."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Bram.",
+   " Corda.",
+   " Nils.",
+   " Soren.",
+   " Ulf.",
+   " Xan."
+  ],
+  "answer": " Xan.",
+  "seen": true
+ },
+ {
+  "id": "seq-59",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Elif."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Elif.",
+   " Evara.",
+   " Nils.",
+   " Pell."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-60",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Fenn follows Hob.",
+   "Hob follows Nils."
+  ],
+  "query": "Who follows Hob?",
+  "candidates": [
+   " Cleo.",
+   " Evara.",
+   " Fenn.",
+   " Hob.",
+   " Nils.",
+   " Vera."
+  ],
+  "answer": " Fenn.",
+  "seen": true
+ },
+ {
+  "id": "seq-61",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Ilsa."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Bram.",
+   " Elif.",
+   " Ilsa.",
+   " Joren.",
+   " Nils.",
+   " Ulf."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "seq-62",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Aster follows Corda.",
+   "Corda follows Bram."
+  ],
+  "query": "Who follows Corda?",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Corda.",
+   " Elif.",
+   " Pell.",
+   " Xan."
+  ],
+  "answer": " Aster.",
+  "seen": true
+ },
+ {
+  "id": "seq-63",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Corda."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Corda.",
+   " Evara.",
+   " Joren.",
+   " Pell."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-64",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Joren follows Greta.",
+   "Greta follows Hob."
+  ],
+  "query": "Who follows Greta?",
+  "candidates": [
+   " Bram.",
+   " Cleo.",
+   " Dalen.",
+   " Greta.",
+   " Hob.",
+   " Joren."
+  ],
+  "answer": " Joren.",
+  "seen": true
+ },
+ {
+  "id": "seq-65",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Hob."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Evara.",
+   " Hob.",
+   " Pell.",
+   " Soren."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-66",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Quinn follows Fenn.",
+   "Fenn follows Nils."
+  ],
+  "query": "Who follows Fenn?",
+  "candidates": [
+   " Corda.",
+   " Fenn.",
+   " Nils.",
+   " Pell.",
+   " Quinn.",
+   " Soren."
+  ],
+  "answer": " Quinn.",
+  "seen": true
+ },
+ {
+  "id": "seq-67",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Quinn."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Cleo.",
+   " Evara.",
+   " Quinn.",
+   " Ulf.",
+   " Vera."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-68",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Ulf follows Dalen.",
+   "Dalen follows Bram."
+  ],
+  "query": "Who follows Dalen?",
+  "candidates": [
+   " Bram.",
+   " Dalen.",
+   " Evara.",
+   " Hob.",
+   " Nils.",
+   " Ulf."
+  ],
+  "answer": " Ulf.",
+  "seen": true
+ },
+ {
+  "id": "seq-69",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Ilsa."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Elif.",
+   " Hob.",
+   " Ilsa.",
+   " Quinn.",
+   " Soren.",
+   " Ulf."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "seq-70",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Corda follows Bram.",
+   "Bram follows Xan."
+  ],
+  "query": "Who follows Bram?",
+  "candidates": [
+   " Bram.",
+   " Corda.",
+   " Hob.",
+   " Quinn.",
+   " Soren.",
+   " Xan."
+  ],
+  "answer": " Corda.",
+  "seen": true
+ },
+ {
+  "id": "seq-71",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Corda."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Bram.",
+   " Corda.",
+   " Elif.",
+   " Ulf.",
+   " Vera.",
+   " Wren."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "seq-72",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Wren follows Cleo.",
+   "Cleo follows Vera."
+  ],
+  "query": "Who follows Cleo?",
+  "candidates": [
+   " Cleo.",
+   " Dalen.",
+   " Pell.",
+   " Soren.",
+   " Vera.",
+   " Wren."
+  ],
+  "answer": " Wren.",
+  "seen": true
+ },
+ {
+  "id": "seq-73",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Quinn."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Elif.",
+   " Evara.",
+   " Ilsa.",
+   " Quinn.",
+   " Soren.",
+   " Ulf."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "seq-74",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Greta.",
+   "Greta follows Bram."
+  ],
+  "query": "Who follows Greta?",
+  "candidates": [
+   " Bram.",
+   " Elif.",
+   " Greta.",
+   " Hob.",
+   " Joren.",
+   " Nils."
+  ],
+  "answer": " Elif.",
+  "seen": true
+ },
+ {
+  "id": "seq-75",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Elif."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Corda.",
+   " Elif.",
+   " Evara.",
+   " Ulf."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-76",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Joren follows Fenn.",
+   "Fenn follows Dalen."
+  ],
+  "query": "Who follows Fenn?",
+  "candidates": [
+   " Corda.",
+   " Dalen.",
+   " Fenn.",
+   " Joren.",
+   " Nils.",
+   " Pell."
+  ],
+  "answer": " Joren.",
+  "seen": true
+ },
+ {
+  "id": "seq-77",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Vera."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Evara.",
+   " Greta.",
+   " Pell.",
+   " Vera."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "seq-78",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Dalen follows Vera.",
+   "Vera follows Evara."
+  ],
+  "query": "Who follows Vera?",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Elif.",
+   " Evara.",
+   " Hob.",
+   " Vera."
+  ],
+  "answer": " Dalen.",
+  "seen": true
+ },
+ {
+  "id": "seq-79",
+  "task": "sequence",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Soren."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Corda.",
+   " Elif.",
+   " Fenn.",
+   " Greta.",
+   " Soren.",
+   " Ulf."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ }
+]

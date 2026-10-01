@@ -1,0 +1,29 @@
+{
+ "experiment": "no_permutation_exp",
+ "architecture": "hdc",
+ "ablation": "no_permutation",
+ "seed": 42,
+ "parameters": 147458,
+ "trainable_parameters": 147458,
+ "training_tokens": 819200,
+ "training_time": 85.2,
+ "tokens_per_second": 9620.0,
+ "validation_loss": 0.3431,
+ "perplexity": 1.41,
+ "accuracy": 0.1296875,
+ "seen_accuracy": 0.15,
+ "unseen_accuracy": 0.1175,
+ "one_hop_accuracy": 0.1165644171779141,
+ "two_hop_accuracy": 0.14,
+ "three_hop_accuracy": 0.09615384615384616,
+ "four_hop_accuracy": 0.2857142857142857,
+ "peak_memory": "n/a",
+ "device": "cpu",
+ "by_task": {
+  "compositional": 0.15,
+  "generalization": 0.08125,
+  "multihop": 0.18125,
+  "relational": 0.15833333333333333,
+  "sequence": 0.05
+ }
+}

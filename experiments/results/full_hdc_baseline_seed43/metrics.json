@@ -1,0 +1,29 @@
+{
+ "experiment": "full_hdc_baseline",
+ "architecture": "hdc",
+ "ablation": "full",
+ "seed": 43,
+ "parameters": 147458,
+ "trainable_parameters": 147458,
+ "training_tokens": 819200,
+ "training_time": 142.7,
+ "tokens_per_second": 5741.0,
+ "validation_loss": 0.6201,
+ "perplexity": 1.86,
+ "accuracy": 0.146875,
+ "seen_accuracy": 0.16666666666666666,
+ "unseen_accuracy": 0.135,
+ "one_hop_accuracy": 0.130879345603272,
+ "two_hop_accuracy": 0.2,
+ "three_hop_accuracy": 0.15384615384615385,
+ "four_hop_accuracy": 0.24489795918367346,
+ "peak_memory": "n/a",
+ "device": "cpu",
+ "by_task": {
+  "compositional": 0.2,
+  "generalization": 0.0875,
+  "multihop": 0.175,
+  "relational": 0.125,
+  "sequence": 0.1625
+ }
+}

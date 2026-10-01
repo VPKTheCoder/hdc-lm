@@ -1,0 +1,2282 @@
+[
+ {
+  "id": "rel-0",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Brin is connected to Cleo."
+  ],
+  "query": "Brin is connected to",
+  "candidates": [
+   " Bram.",
+   " Cleo.",
+   " Falk.",
+   " Ilsa.",
+   " Quinn.",
+   " Soren."
+  ],
+  "answer": " Cleo.",
+  "seen": true
+ },
+ {
+  "id": "rel-1",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Ulf is connected to Mira."
+  ],
+  "query": "Ulf is connected to",
+  "candidates": [
+   " Cleo.",
+   " Corda.",
+   " Ilsa.",
+   " Joren.",
+   " Mira.",
+   " Vera."
+  ],
+  "answer": " Mira.",
+  "seen": false
+ },
+ {
+  "id": "rel-2",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Dain is connected to Hob."
+  ],
+  "query": "Dain is connected to",
+  "candidates": [
+   " Brin.",
+   " Dain.",
+   " Elif.",
+   " Falk.",
+   " Hob.",
+   " Tilda."
+  ],
+  "answer": " Hob.",
+  "seen": true
+ },
+ {
+  "id": "rel-3",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Nils is connected to Mira."
+  ],
+  "query": "Nils is connected to",
+  "candidates": [
+   " Dain.",
+   " Elif.",
+   " Evara.",
+   " Mira.",
+   " Quinn.",
+   " Yara."
+  ],
+  "answer": " Mira.",
+  "seen": false
+ },
+ {
+  "id": "rel-4",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Quinn is connected to Rosa."
+  ],
+  "query": "Quinn is connected to",
+  "candidates": [
+   " Brin.",
+   " Cleo.",
+   " Mira.",
+   " Rosa.",
+   " Ulf.",
+   " Xan."
+  ],
+  "answer": " Rosa.",
+  "seen": true
+ },
+ {
+  "id": "rel-5",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Mira is connected to Odessa."
+  ],
+  "query": "Mira is connected to",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Elif.",
+   " Odessa.",
+   " Ulf.",
+   " Xan."
+  ],
+  "answer": " Odessa.",
+  "seen": false
+ },
+ {
+  "id": "rel-6",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Ilsa is connected to Falk."
+  ],
+  "query": "Ilsa is connected to",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Falk.",
+   " Nils.",
+   " Odessa.",
+   " Ulf."
+  ],
+  "answer": " Falk.",
+  "seen": true
+ },
+ {
+  "id": "rel-7",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Xan is connected to Elif."
+  ],
+  "query": "Xan is connected to",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Elif.",
+   " Falk.",
+   " Nils.",
+   " Vera."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "rel-8",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Soren is connected to Quinn."
+  ],
+  "query": "Soren is connected to",
+  "candidates": [
+   " Corda.",
+   " Joren.",
+   " Nils.",
+   " Quinn.",
+   " Soren.",
+   " Tilda."
+  ],
+  "answer": " Quinn.",
+  "seen": true
+ },
+ {
+  "id": "rel-9",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Brin is connected to Soren."
+  ],
+  "query": "Brin is connected to",
+  "candidates": [
+   " Falk.",
+   " Joren.",
+   " Quinn.",
+   " Soren.",
+   " Xan.",
+   " Yara."
+  ],
+  "answer": " Soren.",
+  "seen": false
+ },
+ {
+  "id": "rel-10",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Vera is connected to Bram."
+  ],
+  "query": "Vera is connected to",
+  "candidates": [
+   " Bram.",
+   " Corda.",
+   " Ilsa.",
+   " Soren.",
+   " Ulf.",
+   " Yara."
+  ],
+  "answer": " Bram.",
+  "seen": true
+ },
+ {
+  "id": "rel-11",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Corda is connected to Falk."
+  ],
+  "query": "Corda is connected to",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Evara.",
+   " Falk.",
+   " Ilsa.",
+   " Tilda."
+  ],
+  "answer": " Falk.",
+  "seen": false
+ },
+ {
+  "id": "rel-12",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Tilda is connected to Rosa."
+  ],
+  "query": "Tilda is connected to",
+  "candidates": [
+   " Cleo.",
+   " Dain.",
+   " Hob.",
+   " Nils.",
+   " Quinn.",
+   " Rosa."
+  ],
+  "answer": " Rosa.",
+  "seen": true
+ },
+ {
+  "id": "rel-13",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Ilsa is connected to Cleo."
+  ],
+  "query": "Ilsa is connected to",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Cleo.",
+   " Dain.",
+   " Mira.",
+   " Quinn."
+  ],
+  "answer": " Cleo.",
+  "seen": false
+ },
+ {
+  "id": "rel-14",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Soren is connected to Brin."
+  ],
+  "query": "Soren is connected to",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dain.",
+   " Evara.",
+   " Soren.",
+   " Yara."
+  ],
+  "answer": " Brin.",
+  "seen": true
+ },
+ {
+  "id": "rel-15",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Nils is connected to Vera."
+  ],
+  "query": "Nils is connected to",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Odessa.",
+   " Tilda.",
+   " Vera.",
+   " Yara."
+  ],
+  "answer": " Vera.",
+  "seen": false
+ },
+ {
+  "id": "rel-16",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Xan is connected to Evara."
+  ],
+  "query": "Xan is connected to",
+  "candidates": [
+   " Bram.",
+   " Evara.",
+   " Joren.",
+   " Nils.",
+   " Quinn.",
+   " Yara."
+  ],
+  "answer": " Evara.",
+  "seen": true
+ },
+ {
+  "id": "rel-17",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Evara is connected to Elif."
+  ],
+  "query": "Evara is connected to",
+  "candidates": [
+   " Elif.",
+   " Evara.",
+   " Hob.",
+   " Rosa.",
+   " Tilda.",
+   " Vera."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "rel-18",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Brin is connected to Vera."
+  ],
+  "query": "Brin is connected to",
+  "candidates": [
+   " Cleo.",
+   " Dain.",
+   " Elif.",
+   " Mira.",
+   " Tilda.",
+   " Vera."
+  ],
+  "answer": " Vera.",
+  "seen": true
+ },
+ {
+  "id": "rel-19",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Falk is connected to Hob."
+  ],
+  "query": "Falk is connected to",
+  "candidates": [
+   " Dalen.",
+   " Hob.",
+   " Nils.",
+   " Odessa.",
+   " Tilda.",
+   " Yara."
+  ],
+  "answer": " Hob.",
+  "seen": false
+ },
+ {
+  "id": "rel-20",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Elif is connected to Evara."
+  ],
+  "query": "Elif is connected to",
+  "candidates": [
+   " Dain.",
+   " Evara.",
+   " Falk.",
+   " Odessa.",
+   " Rosa.",
+   " Soren."
+  ],
+  "answer": " Evara.",
+  "seen": true
+ },
+ {
+  "id": "rel-21",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Dalen is connected to Elif."
+  ],
+  "query": "Dalen is connected to",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Corda.",
+   " Elif.",
+   " Joren.",
+   " Tilda."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "rel-22",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Corda is connected to Brin."
+  ],
+  "query": "Corda is connected to",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Elif.",
+   " Falk.",
+   " Tilda.",
+   " Yara."
+  ],
+  "answer": " Brin.",
+  "seen": true
+ },
+ {
+  "id": "rel-23",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Aster is connected to Xan."
+  ],
+  "query": "Aster is connected to",
+  "candidates": [
+   " Aster.",
+   " Falk.",
+   " Hob.",
+   " Nils.",
+   " Quinn.",
+   " Xan."
+  ],
+  "answer": " Xan.",
+  "seen": false
+ },
+ {
+  "id": "rel-24",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Ulf is connected to Nils."
+  ],
+  "query": "Ulf is connected to",
+  "candidates": [
+   " Dain.",
+   " Falk.",
+   " Joren.",
+   " Mira.",
+   " Nils.",
+   " Xan."
+  ],
+  "answer": " Nils.",
+  "seen": true
+ },
+ {
+  "id": "rel-25",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Hob is connected to Evara."
+  ],
+  "query": "Hob is connected to",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Cleo.",
+   " Corda.",
+   " Evara.",
+   " Ulf."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "rel-26",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Odessa is connected to Rosa."
+  ],
+  "query": "Odessa is connected to",
+  "candidates": [
+   " Cleo.",
+   " Elif.",
+   " Hob.",
+   " Quinn.",
+   " Rosa.",
+   " Yara."
+  ],
+  "answer": " Rosa.",
+  "seen": true
+ },
+ {
+  "id": "rel-27",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Xan is connected to Elif."
+  ],
+  "query": "Xan is connected to",
+  "candidates": [
+   " Elif.",
+   " Ilsa.",
+   " Joren.",
+   " Nils.",
+   " Odessa.",
+   " Rosa."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "rel-28",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Vera is connected to Xan."
+  ],
+  "query": "Vera is connected to",
+  "candidates": [
+   " Aster.",
+   " Dain.",
+   " Evara.",
+   " Mira.",
+   " Ulf.",
+   " Xan."
+  ],
+  "answer": " Xan.",
+  "seen": true
+ },
+ {
+  "id": "rel-29",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Xan is connected to Dalen."
+  ],
+  "query": "Xan is connected to",
+  "candidates": [
+   " Dalen.",
+   " Falk.",
+   " Joren.",
+   " Mira.",
+   " Soren.",
+   " Tilda."
+  ],
+  "answer": " Dalen.",
+  "seen": false
+ },
+ {
+  "id": "rel-30",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Falk is connected to Tilda."
+  ],
+  "query": "Falk is connected to",
+  "candidates": [
+   " Corda.",
+   " Hob.",
+   " Ilsa.",
+   " Rosa.",
+   " Tilda.",
+   " Xan."
+  ],
+  "answer": " Tilda.",
+  "seen": true
+ },
+ {
+  "id": "rel-31",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Dalen is connected to Elif."
+  ],
+  "query": "Dalen is connected to",
+  "candidates": [
+   " Bram.",
+   " Dalen.",
+   " Elif.",
+   " Falk.",
+   " Nils.",
+   " Xan."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "rel-32",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Hob is connected to Nils."
+  ],
+  "query": "Hob is connected to",
+  "candidates": [
+   " Corda.",
+   " Dalen.",
+   " Elif.",
+   " Nils.",
+   " Vera.",
+   " Xan."
+  ],
+  "answer": " Nils.",
+  "seen": true
+ },
+ {
+  "id": "rel-33",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Evara is connected to Elif."
+  ],
+  "query": "Evara is connected to",
+  "candidates": [
+   " Bram.",
+   " Elif.",
+   " Rosa.",
+   " Soren.",
+   " Tilda.",
+   " Vera."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "rel-34",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Rosa is connected to Aster."
+  ],
+  "query": "Rosa is connected to",
+  "candidates": [
+   " Aster.",
+   " Dain.",
+   " Elif.",
+   " Joren.",
+   " Odessa.",
+   " Rosa."
+  ],
+  "answer": " Aster.",
+  "seen": true
+ },
+ {
+  "id": "rel-35",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Yara is connected to Bram."
+  ],
+  "query": "Yara is connected to",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Hob.",
+   " Quinn.",
+   " Tilda.",
+   " Yara."
+  ],
+  "answer": " Bram.",
+  "seen": false
+ },
+ {
+  "id": "rel-36",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Yara is connected to Corda."
+  ],
+  "query": "Yara is connected to",
+  "candidates": [
+   " Brin.",
+   " Corda.",
+   " Evara.",
+   " Mira.",
+   " Vera.",
+   " Xan."
+  ],
+  "answer": " Corda.",
+  "seen": true
+ },
+ {
+  "id": "rel-37",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Elif is connected to Odessa."
+  ],
+  "query": "Elif is connected to",
+  "candidates": [
+   " Mira.",
+   " Nils.",
+   " Odessa.",
+   " Soren.",
+   " Ulf.",
+   " Yara."
+  ],
+  "answer": " Odessa.",
+  "seen": false
+ },
+ {
+  "id": "rel-38",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Mira is connected to Falk."
+  ],
+  "query": "Mira is connected to",
+  "candidates": [
+   " Aster.",
+   " Cleo.",
+   " Corda.",
+   " Falk.",
+   " Mira.",
+   " Yara."
+  ],
+  "answer": " Falk.",
+  "seen": true
+ },
+ {
+  "id": "rel-39",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Mira is connected to Ulf."
+  ],
+  "query": "Mira is connected to",
+  "candidates": [
+   " Corda.",
+   " Elif.",
+   " Falk.",
+   " Hob.",
+   " Ilsa.",
+   " Ulf."
+  ],
+  "answer": " Ulf.",
+  "seen": false
+ },
+ {
+  "id": "rel-40",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Elif is connected to Evara."
+  ],
+  "query": "Elif is connected to",
+  "candidates": [
+   " Evara.",
+   " Falk.",
+   " Ilsa.",
+   " Nils.",
+   " Tilda.",
+   " Xan."
+  ],
+  "answer": " Evara.",
+  "seen": true
+ },
+ {
+  "id": "rel-41",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Brin is connected to Tilda."
+  ],
+  "query": "Brin is connected to",
+  "candidates": [
+   " Brin.",
+   " Mira.",
+   " Rosa.",
+   " Tilda.",
+   " Vera.",
+   " Xan."
+  ],
+  "answer": " Tilda.",
+  "seen": false
+ },
+ {
+  "id": "rel-42",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Bram is connected to Brin."
+  ],
+  "query": "Bram is connected to",
+  "candidates": [
+   " Brin.",
+   " Hob.",
+   " Ilsa.",
+   " Joren.",
+   " Mira.",
+   " Rosa."
+  ],
+  "answer": " Brin.",
+  "seen": true
+ },
+ {
+  "id": "rel-43",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Dain is connected to Ulf."
+  ],
+  "query": "Dain is connected to",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Nils.",
+   " Rosa.",
+   " Ulf.",
+   " Yara."
+  ],
+  "answer": " Ulf.",
+  "seen": false
+ },
+ {
+  "id": "rel-44",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Dain is connected to Odessa."
+  ],
+  "query": "Dain is connected to",
+  "candidates": [
+   " Bram.",
+   " Joren.",
+   " Nils.",
+   " Odessa.",
+   " Quinn.",
+   " Soren."
+  ],
+  "answer": " Odessa.",
+  "seen": true
+ },
+ {
+  "id": "rel-45",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Tilda is connected to Cleo."
+  ],
+  "query": "Tilda is connected to",
+  "candidates": [
+   " Brin.",
+   " Cleo.",
+   " Evara.",
+   " Nils.",
+   " Odessa.",
+   " Soren."
+  ],
+  "answer": " Cleo.",
+  "seen": false
+ },
+ {
+  "id": "rel-46",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Aster is connected to Cleo."
+  ],
+  "query": "Aster is connected to",
+  "candidates": [
+   " Cleo.",
+   " Dalen.",
+   " Evara.",
+   " Mira.",
+   " Odessa.",
+   " Xan."
+  ],
+  "answer": " Cleo.",
+  "seen": true
+ },
+ {
+  "id": "rel-47",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Yara is connected to Bram."
+  ],
+  "query": "Yara is connected to",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Elif.",
+   " Falk.",
+   " Rosa.",
+   " Vera."
+  ],
+  "answer": " Bram.",
+  "seen": false
+ },
+ {
+  "id": "rel-48",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Odessa is connected to Elif."
+  ],
+  "query": "Odessa is connected to",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Elif.",
+   " Evara.",
+   " Falk.",
+   " Hob."
+  ],
+  "answer": " Elif.",
+  "seen": true
+ },
+ {
+  "id": "rel-49",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Elif is connected to Nils."
+  ],
+  "query": "Elif is connected to",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Elif.",
+   " Mira.",
+   " Nils.",
+   " Quinn."
+  ],
+  "answer": " Nils.",
+  "seen": false
+ },
+ {
+  "id": "rel-50",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Brin is connected to Aster."
+  ],
+  "query": "Brin is connected to",
+  "candidates": [
+   " Aster.",
+   " Dain.",
+   " Dalen.",
+   " Hob.",
+   " Odessa.",
+   " Vera."
+  ],
+  "answer": " Aster.",
+  "seen": true
+ },
+ {
+  "id": "rel-51",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Dain is connected to Yara."
+  ],
+  "query": "Dain is connected to",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Odessa.",
+   " Tilda.",
+   " Vera.",
+   " Yara."
+  ],
+  "answer": " Yara.",
+  "seen": false
+ },
+ {
+  "id": "rel-52",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Soren is connected to Vera."
+  ],
+  "query": "Soren is connected to",
+  "candidates": [
+   " Elif.",
+   " Ilsa.",
+   " Odessa.",
+   " Ulf.",
+   " Vera.",
+   " Yara."
+  ],
+  "answer": " Vera.",
+  "seen": true
+ },
+ {
+  "id": "rel-53",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Soren is connected to Evara."
+  ],
+  "query": "Soren is connected to",
+  "candidates": [
+   " Dalen.",
+   " Elif.",
+   " Evara.",
+   " Nils.",
+   " Rosa.",
+   " Vera."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "rel-54",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Evara is connected to Nils."
+  ],
+  "query": "Evara is connected to",
+  "candidates": [
+   " Elif.",
+   " Falk.",
+   " Nils.",
+   " Odessa.",
+   " Rosa.",
+   " Yara."
+  ],
+  "answer": " Nils.",
+  "seen": true
+ },
+ {
+  "id": "rel-55",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Evara is connected to Elif."
+  ],
+  "query": "Evara is connected to",
+  "candidates": [
+   " Dain.",
+   " Elif.",
+   " Falk.",
+   " Odessa.",
+   " Ulf.",
+   " Xan."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "rel-56",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Quinn is connected to Rosa."
+  ],
+  "query": "Quinn is connected to",
+  "candidates": [
+   " Brin.",
+   " Hob.",
+   " Ilsa.",
+   " Mira.",
+   " Nils.",
+   " Rosa."
+  ],
+  "answer": " Rosa.",
+  "seen": true
+ },
+ {
+  "id": "rel-57",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Evara is connected to Joren."
+  ],
+  "query": "Evara is connected to",
+  "candidates": [
+   " Cleo.",
+   " Falk.",
+   " Joren.",
+   " Nils.",
+   " Quinn.",
+   " Tilda."
+  ],
+  "answer": " Joren.",
+  "seen": false
+ },
+ {
+  "id": "rel-58",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Ilsa is connected to Brin."
+  ],
+  "query": "Ilsa is connected to",
+  "candidates": [
+   " Brin.",
+   " Evara.",
+   " Falk.",
+   " Ilsa.",
+   " Odessa.",
+   " Xan."
+  ],
+  "answer": " Brin.",
+  "seen": true
+ },
+ {
+  "id": "rel-59",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Tilda is connected to Soren."
+  ],
+  "query": "Tilda is connected to",
+  "candidates": [
+   " Corda.",
+   " Dain.",
+   " Falk.",
+   " Nils.",
+   " Rosa.",
+   " Soren."
+  ],
+  "answer": " Soren.",
+  "seen": false
+ },
+ {
+  "id": "rel-60",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Dalen is connected to Ulf."
+  ],
+  "query": "Dalen is connected to",
+  "candidates": [
+   " Cleo.",
+   " Dain.",
+   " Joren.",
+   " Ulf.",
+   " Xan.",
+   " Yara."
+  ],
+  "answer": " Ulf.",
+  "seen": true
+ },
+ {
+  "id": "rel-61",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Xan is connected to Hob."
+  ],
+  "query": "Xan is connected to",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Evara.",
+   " Hob.",
+   " Odessa.",
+   " Xan."
+  ],
+  "answer": " Hob.",
+  "seen": false
+ },
+ {
+  "id": "rel-62",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Xan is connected to Odessa."
+  ],
+  "query": "Xan is connected to",
+  "candidates": [
+   " Aster.",
+   " Joren.",
+   " Odessa.",
+   " Soren.",
+   " Ulf.",
+   " Vera."
+  ],
+  "answer": " Odessa.",
+  "seen": true
+ },
+ {
+  "id": "rel-63",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Mira is connected to Ulf."
+  ],
+  "query": "Mira is connected to",
+  "candidates": [
+   " Joren.",
+   " Mira.",
+   " Nils.",
+   " Soren.",
+   " Ulf.",
+   " Xan."
+  ],
+  "answer": " Ulf.",
+  "seen": false
+ },
+ {
+  "id": "rel-64",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Mira is connected to Dain."
+  ],
+  "query": "Mira is connected to",
+  "candidates": [
+   " Cleo.",
+   " Dain.",
+   " Dalen.",
+   " Falk.",
+   " Xan.",
+   " Yara."
+  ],
+  "answer": " Dain.",
+  "seen": true
+ },
+ {
+  "id": "rel-65",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Corda is connected to Falk."
+  ],
+  "query": "Corda is connected to",
+  "candidates": [
+   " Dalen.",
+   " Falk.",
+   " Hob.",
+   " Ilsa.",
+   " Rosa.",
+   " Tilda."
+  ],
+  "answer": " Falk.",
+  "seen": false
+ },
+ {
+  "id": "rel-66",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Tilda is connected to Quinn."
+  ],
+  "query": "Tilda is connected to",
+  "candidates": [
+   " Dalen.",
+   " Mira.",
+   " Nils.",
+   " Quinn.",
+   " Ulf.",
+   " Xan."
+  ],
+  "answer": " Quinn.",
+  "seen": true
+ },
+ {
+  "id": "rel-67",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Xan is connected to Elif."
+  ],
+  "query": "Xan is connected to",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Elif.",
+   " Odessa.",
+   " Ulf."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "rel-68",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Corda is connected to Bram."
+  ],
+  "query": "Corda is connected to",
+  "candidates": [
+   " Bram.",
+   " Corda.",
+   " Dalen.",
+   " Ilsa.",
+   " Odessa.",
+   " Quinn."
+  ],
+  "answer": " Bram.",
+  "seen": true
+ },
+ {
+  "id": "rel-69",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Dain is connected to Ulf."
+  ],
+  "query": "Dain is connected to",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Soren.",
+   " Ulf.",
+   " Vera.",
+   " Xan."
+  ],
+  "answer": " Ulf.",
+  "seen": false
+ },
+ {
+  "id": "rel-70",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Soren is connected to Xan."
+  ],
+  "query": "Soren is connected to",
+  "candidates": [
+   " Brin.",
+   " Hob.",
+   " Rosa.",
+   " Vera.",
+   " Xan.",
+   " Yara."
+  ],
+  "answer": " Xan.",
+  "seen": true
+ },
+ {
+  "id": "rel-71",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Falk is connected to Hob."
+  ],
+  "query": "Falk is connected to",
+  "candidates": [
+   " Corda.",
+   " Dain.",
+   " Hob.",
+   " Joren.",
+   " Nils.",
+   " Yara."
+  ],
+  "answer": " Hob.",
+  "seen": false
+ },
+ {
+  "id": "rel-72",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Ulf is connected to Ilsa."
+  ],
+  "query": "Ulf is connected to",
+  "candidates": [
+   " Hob.",
+   " Ilsa.",
+   " Mira.",
+   " Quinn.",
+   " Rosa.",
+   " Soren."
+  ],
+  "answer": " Ilsa.",
+  "seen": true
+ },
+ {
+  "id": "rel-73",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Dain is connected to Ulf."
+  ],
+  "query": "Dain is connected to",
+  "candidates": [
+   " Brin.",
+   " Corda.",
+   " Mira.",
+   " Nils.",
+   " Tilda.",
+   " Ulf."
+  ],
+  "answer": " Ulf.",
+  "seen": false
+ },
+ {
+  "id": "rel-74",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Brin is connected to Bram."
+  ],
+  "query": "Brin is connected to",
+  "candidates": [
+   " Bram.",
+   " Falk.",
+   " Ilsa.",
+   " Joren.",
+   " Odessa.",
+   " Ulf."
+  ],
+  "answer": " Bram.",
+  "seen": true
+ },
+ {
+  "id": "rel-75",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Dalen is connected to Ilsa."
+  ],
+  "query": "Dalen is connected to",
+  "candidates": [
+   " Bram.",
+   " Ilsa.",
+   " Mira.",
+   " Quinn.",
+   " Vera.",
+   " Xan."
+  ],
+  "answer": " Ilsa.",
+  "seen": false
+ },
+ {
+  "id": "rel-76",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Rosa is connected to Bram."
+  ],
+  "query": "Rosa is connected to",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Cleo.",
+   " Evara.",
+   " Falk.",
+   " Rosa."
+  ],
+  "answer": " Bram.",
+  "seen": true
+ },
+ {
+  "id": "rel-77",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Xan is connected to Hob."
+  ],
+  "query": "Xan is connected to",
+  "candidates": [
+   " Brin.",
+   " Evara.",
+   " Falk.",
+   " Hob.",
+   " Joren.",
+   " Xan."
+  ],
+  "answer": " Hob.",
+  "seen": false
+ },
+ {
+  "id": "rel-78",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Brin is connected to Dalen."
+  ],
+  "query": "Brin is connected to",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Brin.",
+   " Dalen.",
+   " Ilsa.",
+   " Rosa."
+  ],
+  "answer": " Dalen.",
+  "seen": true
+ },
+ {
+  "id": "rel-79",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Tilda is connected to Soren."
+  ],
+  "query": "Tilda is connected to",
+  "candidates": [
+   " Bram.",
+   " Elif.",
+   " Hob.",
+   " Nils.",
+   " Quinn.",
+   " Soren."
+  ],
+  "answer": " Soren.",
+  "seen": false
+ },
+ {
+  "id": "rel-80",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Evara is connected to Yara."
+  ],
+  "query": "Evara is connected to",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Dalen.",
+   " Evara.",
+   " Falk.",
+   " Yara."
+  ],
+  "answer": " Yara.",
+  "seen": true
+ },
+ {
+  "id": "rel-81",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Elif is connected to Nils."
+  ],
+  "query": "Elif is connected to",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Elif.",
+   " Nils.",
+   " Xan.",
+   " Yara."
+  ],
+  "answer": " Nils.",
+  "seen": false
+ },
+ {
+  "id": "rel-82",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Falk is connected to Quinn."
+  ],
+  "query": "Falk is connected to",
+  "candidates": [
+   " Evara.",
+   " Falk.",
+   " Joren.",
+   " Nils.",
+   " Quinn.",
+   " Ulf."
+  ],
+  "answer": " Quinn.",
+  "seen": true
+ },
+ {
+  "id": "rel-83",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Corda is connected to Elif."
+  ],
+  "query": "Corda is connected to",
+  "candidates": [
+   " Corda.",
+   " Elif.",
+   " Odessa.",
+   " Rosa.",
+   " Ulf.",
+   " Yara."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "rel-84",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Falk is connected to Soren."
+  ],
+  "query": "Falk is connected to",
+  "candidates": [
+   " Bram.",
+   " Cleo.",
+   " Dalen.",
+   " Hob.",
+   " Rosa.",
+   " Soren."
+  ],
+  "answer": " Soren.",
+  "seen": true
+ },
+ {
+  "id": "rel-85",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Bram is connected to Dain."
+  ],
+  "query": "Bram is connected to",
+  "candidates": [
+   " Corda.",
+   " Dain.",
+   " Mira.",
+   " Odessa.",
+   " Rosa.",
+   " Tilda."
+  ],
+  "answer": " Dain.",
+  "seen": false
+ },
+ {
+  "id": "rel-86",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Xan is connected to Falk."
+  ],
+  "query": "Xan is connected to",
+  "candidates": [
+   " Corda.",
+   " Evara.",
+   " Falk.",
+   " Hob.",
+   " Mira.",
+   " Odessa."
+  ],
+  "answer": " Falk.",
+  "seen": true
+ },
+ {
+  "id": "rel-87",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Hob is connected to Rosa."
+  ],
+  "query": "Hob is connected to",
+  "candidates": [
+   " Bram.",
+   " Cleo.",
+   " Evara.",
+   " Falk.",
+   " Mira.",
+   " Rosa."
+  ],
+  "answer": " Rosa.",
+  "seen": false
+ },
+ {
+  "id": "rel-88",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Xan is connected to Mira."
+  ],
+  "query": "Xan is connected to",
+  "candidates": [
+   " Aster.",
+   " Falk.",
+   " Hob.",
+   " Mira.",
+   " Odessa.",
+   " Rosa."
+  ],
+  "answer": " Mira.",
+  "seen": true
+ },
+ {
+  "id": "rel-89",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Mira is connected to Odessa."
+  ],
+  "query": "Mira is connected to",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Cleo.",
+   " Odessa.",
+   " Rosa.",
+   " Soren."
+  ],
+  "answer": " Odessa.",
+  "seen": false
+ },
+ {
+  "id": "rel-90",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Xan is connected to Nils."
+  ],
+  "query": "Xan is connected to",
+  "candidates": [
+   " Cleo.",
+   " Dain.",
+   " Ilsa.",
+   " Joren.",
+   " Nils.",
+   " Odessa."
+  ],
+  "answer": " Nils.",
+  "seen": true
+ },
+ {
+  "id": "rel-91",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Dalen is connected to Ilsa."
+  ],
+  "query": "Dalen is connected to",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Hob.",
+   " Ilsa.",
+   " Soren.",
+   " Tilda."
+  ],
+  "answer": " Ilsa.",
+  "seen": false
+ },
+ {
+  "id": "rel-92",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Rosa is connected to Vera."
+  ],
+  "query": "Rosa is connected to",
+  "candidates": [
+   " Bram.",
+   " Corda.",
+   " Elif.",
+   " Nils.",
+   " Soren.",
+   " Vera."
+  ],
+  "answer": " Vera.",
+  "seen": true
+ },
+ {
+  "id": "rel-93",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Vera is connected to Hob."
+  ],
+  "query": "Vera is connected to",
+  "candidates": [
+   " Bram.",
+   " Dalen.",
+   " Hob.",
+   " Ilsa.",
+   " Rosa.",
+   " Xan."
+  ],
+  "answer": " Hob.",
+  "seen": false
+ },
+ {
+  "id": "rel-94",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Vera is connected to Rosa."
+  ],
+  "query": "Vera is connected to",
+  "candidates": [
+   " Bram.",
+   " Rosa.",
+   " Soren.",
+   " Tilda.",
+   " Xan.",
+   " Yara."
+  ],
+  "answer": " Rosa.",
+  "seen": true
+ },
+ {
+  "id": "rel-95",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Corda is connected to Hob."
+  ],
+  "query": "Corda is connected to",
+  "candidates": [
+   " Hob.",
+   " Joren.",
+   " Nils.",
+   " Quinn.",
+   " Vera.",
+   " Xan."
+  ],
+  "answer": " Hob.",
+  "seen": false
+ },
+ {
+  "id": "rel-96",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Nils is connected to Tilda."
+  ],
+  "query": "Nils is connected to",
+  "candidates": [
+   " Bram.",
+   " Elif.",
+   " Evara.",
+   " Hob.",
+   " Ilsa.",
+   " Tilda."
+  ],
+  "answer": " Tilda.",
+  "seen": true
+ },
+ {
+  "id": "rel-97",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Xan is connected to Elif."
+  ],
+  "query": "Xan is connected to",
+  "candidates": [
+   " Dalen.",
+   " Elif.",
+   " Ilsa.",
+   " Quinn.",
+   " Soren.",
+   " Vera."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "rel-98",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Brin is connected to Dain."
+  ],
+  "query": "Brin is connected to",
+  "candidates": [
+   " Bram.",
+   " Corda.",
+   " Dain.",
+   " Joren.",
+   " Soren.",
+   " Yara."
+  ],
+  "answer": " Dain.",
+  "seen": true
+ },
+ {
+  "id": "rel-99",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Dain is connected to Yara."
+  ],
+  "query": "Dain is connected to",
+  "candidates": [
+   " Aster.",
+   " Nils.",
+   " Quinn.",
+   " Soren.",
+   " Ulf.",
+   " Yara."
+  ],
+  "answer": " Yara.",
+  "seen": false
+ },
+ {
+  "id": "rel-100",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Vera is connected to Corda."
+  ],
+  "query": "Vera is connected to",
+  "candidates": [
+   " Corda.",
+   " Dain.",
+   " Elif.",
+   " Odessa.",
+   " Vera.",
+   " Xan."
+  ],
+  "answer": " Corda.",
+  "seen": true
+ },
+ {
+  "id": "rel-101",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Cleo is connected to Dalen."
+  ],
+  "query": "Cleo is connected to",
+  "candidates": [
+   " Dalen.",
+   " Rosa.",
+   " Soren.",
+   " Tilda.",
+   " Xan.",
+   " Yara."
+  ],
+  "answer": " Dalen.",
+  "seen": false
+ },
+ {
+  "id": "rel-102",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Falk is connected to Yara."
+  ],
+  "query": "Falk is connected to",
+  "candidates": [
+   " Brin.",
+   " Dalen.",
+   " Hob.",
+   " Rosa.",
+   " Ulf.",
+   " Yara."
+  ],
+  "answer": " Yara.",
+  "seen": true
+ },
+ {
+  "id": "rel-103",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Elif is connected to Odessa."
+  ],
+  "query": "Elif is connected to",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Cleo.",
+   " Dalen.",
+   " Elif.",
+   " Odessa."
+  ],
+  "answer": " Odessa.",
+  "seen": false
+ },
+ {
+  "id": "rel-104",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Hob is connected to Brin."
+  ],
+  "query": "Hob is connected to",
+  "candidates": [
+   " Brin.",
+   " Cleo.",
+   " Falk.",
+   " Mira.",
+   " Quinn.",
+   " Soren."
+  ],
+  "answer": " Brin.",
+  "seen": true
+ },
+ {
+  "id": "rel-105",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Hob is connected to Rosa."
+  ],
+  "query": "Hob is connected to",
+  "candidates": [
+   " Dalen.",
+   " Elif.",
+   " Mira.",
+   " Quinn.",
+   " Rosa.",
+   " Vera."
+  ],
+  "answer": " Rosa.",
+  "seen": false
+ },
+ {
+  "id": "rel-106",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Brin is connected to Falk."
+  ],
+  "query": "Brin is connected to",
+  "candidates": [
+   " Brin.",
+   " Dain.",
+   " Falk.",
+   " Rosa.",
+   " Tilda.",
+   " Vera."
+  ],
+  "answer": " Falk.",
+  "seen": true
+ },
+ {
+  "id": "rel-107",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Dalen is connected to Tilda."
+  ],
+  "query": "Dalen is connected to",
+  "candidates": [
+   " Cleo.",
+   " Evara.",
+   " Joren.",
+   " Nils.",
+   " Tilda.",
+   " Xan."
+  ],
+  "answer": " Tilda.",
+  "seen": false
+ },
+ {
+  "id": "rel-108",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Ilsa is connected to Brin."
+  ],
+  "query": "Ilsa is connected to",
+  "candidates": [
+   " Brin.",
+   " Elif.",
+   " Evara.",
+   " Nils.",
+   " Tilda.",
+   " Ulf."
+  ],
+  "answer": " Brin.",
+  "seen": true
+ },
+ {
+  "id": "rel-109",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Mira is connected to Ulf."
+  ],
+  "query": "Mira is connected to",
+  "candidates": [
+   " Bram.",
+   " Falk.",
+   " Hob.",
+   " Odessa.",
+   " Soren.",
+   " Ulf."
+  ],
+  "answer": " Ulf.",
+  "seen": false
+ },
+ {
+  "id": "rel-110",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Corda is connected to Soren."
+  ],
+  "query": "Corda is connected to",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Dain.",
+   " Evara.",
+   " Soren."
+  ],
+  "answer": " Soren.",
+  "seen": true
+ },
+ {
+  "id": "rel-111",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Hob is connected to Dain."
+  ],
+  "query": "Hob is connected to",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Cleo.",
+   " Corda.",
+   " Dain.",
+   " Elif."
+  ],
+  "answer": " Dain.",
+  "seen": false
+ },
+ {
+  "id": "rel-112",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Yara is connected to Mira."
+  ],
+  "query": "Yara is connected to",
+  "candidates": [
+   " Bram.",
+   " Corda.",
+   " Elif.",
+   " Mira.",
+   " Odessa.",
+   " Yara."
+  ],
+  "answer": " Mira.",
+  "seen": true
+ },
+ {
+  "id": "rel-113",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Dalen is connected to Tilda."
+  ],
+  "query": "Dalen is connected to",
+  "candidates": [
+   " Hob.",
+   " Mira.",
+   " Soren.",
+   " Tilda.",
+   " Vera.",
+   " Xan."
+  ],
+  "answer": " Tilda.",
+  "seen": false
+ },
+ {
+  "id": "rel-114",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Bram is connected to Dalen."
+  ],
+  "query": "Bram is connected to",
+  "candidates": [
+   " Bram.",
+   " Dain.",
+   " Dalen.",
+   " Evara.",
+   " Joren.",
+   " Odessa."
+  ],
+  "answer": " Dalen.",
+  "seen": true
+ },
+ {
+  "id": "rel-115",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Evara is connected to Dalen."
+  ],
+  "query": "Evara is connected to",
+  "candidates": [
+   " Dalen.",
+   " Hob.",
+   " Joren.",
+   " Nils.",
+   " Quinn.",
+   " Ulf."
+  ],
+  "answer": " Dalen.",
+  "seen": false
+ },
+ {
+  "id": "rel-116",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Aster is connected to Dain."
+  ],
+  "query": "Aster is connected to",
+  "candidates": [
+   " Bram.",
+   " Cleo.",
+   " Dain.",
+   " Elif.",
+   " Falk.",
+   " Joren."
+  ],
+  "answer": " Dain.",
+  "seen": true
+ },
+ {
+  "id": "rel-117",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Hob is connected to Dain."
+  ],
+  "query": "Hob is connected to",
+  "candidates": [
+   " Cleo.",
+   " Dain.",
+   " Dalen.",
+   " Joren.",
+   " Mira.",
+   " Vera."
+  ],
+  "answer": " Dain.",
+  "seen": false
+ },
+ {
+  "id": "rel-118",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Dalen is connected to Soren."
+  ],
+  "query": "Dalen is connected to",
+  "candidates": [
+   " Brin.",
+   " Corda.",
+   " Dalen.",
+   " Evara.",
+   " Nils.",
+   " Soren."
+  ],
+  "answer": " Soren.",
+  "seen": true
+ },
+ {
+  "id": "rel-119",
+  "task": "relational",
+  "depth": 1,
+  "premises": [
+   "Soren is connected to Tilda."
+  ],
+  "query": "Soren is connected to",
+  "candidates": [
+   " Aster.",
+   " Evara.",
+   " Mira.",
+   " Odessa.",
+   " Rosa.",
+   " Tilda."
+  ],
+  "answer": " Tilda.",
+  "seen": false
+ }
+]

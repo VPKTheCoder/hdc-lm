@@ -1,0 +1,153 @@
+Odessa links to Corda. Corda links to Fenn. Fenn links to Falk.
+Dain weaves the rough blade.
+Odessa guards the small blade.
+Hob links to Ulf. Ulf links to Ilsa. Ilsa links to Brin. Brin links to Dain.
+Hob is connected to Nils.
+Ulf links to Aster. Aster links to Cleo. Cleo links to Kira.
+Pell links to Dain. Dain links to Hob. Hob links to Ilsa.
+Falk lifts the calm stone.
+Ulf guards the calm stone.
+Joren is connected to Hob.
+Joren follows Corda. Corda follows Joren.
+Greta follows Hob.
+Xan guards the small tower.
+Odessa paints the small blade.
+Aster is connected to Cleo.
+Odessa is connected to Xan.
+Ilsa is connected to Brin.
+Dalen is connected to Ulf.
+Fenn links to Dalen. Dalen links to Ilsa.
+Joren weaves the swift tower.
+Bram is connected to Tilda.
+Fenn links to Odessa. Odessa links to Nils. Nils links to Aster.
+Quinn links to Wren. Wren links to Corda.
+Ilsa links to Rosa.
+Brin is connected to Yara.
+Bram guards the quiet blade.
+Odessa links to Ludo. Ludo links to Rosa. Rosa links to Hob. Hob links to Ilsa.
+Bram carves the rough bridge.
+Rosa lifts the swift blade.
+Greta follows Ilsa. Ilsa follows Greta.
+Bram is connected to Mira.
+Bram is connected to Rosa.
+Falk weaves the small river.
+Rosa lifts the bright river.
+Bram links to Corda. Corda links to Odessa. Odessa links to Falk.
+Rosa is connected to Ilsa.
+Dalen is connected to Aster.
+Evara guards the calm stone.
+Rosa is connected to Evara.
+Tilda links to Alba. Alba links to Quinn.
+Dalen links to Fenn.
+Zeke weaves the calm stone.
+Soren follows Fenn.
+Cleo is connected to Brin.
+Alba paints the small blade.
+Nils links to Rosa. Rosa links to Hob. Hob links to Kira. Kira links to Fenn.
+Ulf links to Brin.
+Nils links to Cleo. Cleo links to Quinn. Quinn links to Dalen. Dalen links to Alba.
+Pell paints the swift blade.
+Corda is connected to Nils.
+Quinn weaves the rough stone.
+Nils is connected to Odessa.
+Joren trades the rough bridge.
+Pell weaves the rough tower.
+Nils follows Xan.
+Ilsa is connected to Xan.
+Cleo is connected to Rosa.
+Dain is connected to Rosa.
+Falk is connected to Evara.
+Tilda links to Aster. Aster links to Quinn.
+Falk links to Elif. Elif links to Ulf.
+Bram links to Dain.
+Xan follows Greta. Greta follows Xan.
+Cleo follows Dalen.
+Soren follows Ilsa. Ilsa follows Soren.
+Soren is connected to Dalen.
+Ludo links to Tilda.
+Odessa links to Corda. Corda links to Wren. Wren links to Cleo.
+Xan is connected to Nils.
+Pell links to Ludo.
+Joren carves the swift garden.
+Yara is connected to Hob.
+Odessa links to Pell. Pell links to Alba.
+Ludo links to Aster. Aster links to Cleo. Cleo links to Dain.
+Dalen is connected to Cleo.
+Vera carves the bright bridge.
+Bram follows Joren. Joren follows Bram.
+Greta follows Quinn. Quinn follows Greta.
+Ulf links to Brin. Brin links to Tilda. Tilda links to Dalen.
+Falk is connected to Aster.
+Odessa links to Ludo.
+Ludo links to Hob. Hob links to Elif. Elif links to Cleo. Cleo links to Dain.
+Vera follows Pell.
+Falk is connected to Ilsa.
+Ulf is connected to Evara.
+Bram links to Rosa. Rosa links to Ulf. Ulf links to Kira. Kira links to Quinn.
+Hob follows Corda. Corda follows Hob.
+Rosa is connected to Odessa.
+Elif links to Pell. Pell links to Aster. Aster links to Nils. Nils links to Ulf.
+Evara lifts the small tower.
+Xan is connected to Ilsa.
+Ulf guards the bright garden.
+Pell follows Vera.
+Cleo follows Xan. Xan follows Cleo.
+Fenn paints the swift stone.
+Soren is connected to Rosa.
+Fenn follows Ulf.
+Alba links to Ludo.
+Falk guards the calm stone.
+Yara lifts the swift garden.
+Vera follows Ilsa. Ilsa follows Vera.
+Ulf links to Tilda. Tilda links to Pell. Pell links to Cleo.
+Rosa trades the small garden.
+Greta follows Cleo. Cleo follows Greta.
+Dalen follows Ilsa.
+Ludo weaves the calm bridge.
+Ulf follows Cleo. Cleo follows Ulf.
+Evara paints the quiet stone.
+Evara paints the bright river.
+Rosa links to Ludo. Ludo links to Quinn.
+Nils links to Quinn. Quinn links to Ludo. Ludo links to Odessa.
+Bram links to Rosa. Rosa links to Brin. Brin links to Dalen.
+Ilsa follows Vera.
+Ilsa is connected to Falk.
+Corda follows Quinn.
+Tilda links to Corda. Corda links to Aster. Aster links to Bram. Bram links to Nils.
+Hob links to Pell. Pell links to Wren. Wren links to Elif.
+Fenn links to Aster. Aster links to Alba. Alba links to Brin.
+Dain carves the calm stone.
+Dalen follows Nils.
+Dalen links to Ilsa. Ilsa links to Alba. Alba links to Nils.
+Evara is connected to Nils.
+Fenn follows Wren. Wren follows Fenn.
+Bram links to Dalen. Dalen links to Kira. Kira links to Pell.
+Alba links to Dain.
+Falk paints the calm blade.
+Elif guards the swift river.
+Ludo guards the calm blade.
+Ludo links to Fenn. Fenn links to Aster.
+Vera is connected to Odessa.
+Vera lifts the small stone.
+Yara links to Quinn. Quinn links to Kira. Kira links to Pell. Pell links to Ulf.
+Soren is connected to Odessa.
+Joren follows Aster.
+Bram guards the quiet bridge.
+Rosa links to Elif. Elif links to Dain. Dain links to Tilda.
+Dalen paints the rough garden.
+Xan guards the swift tower.
+Hob links to Pell. Pell links to Cleo. Cleo links to Elif. Elif links to Nils.
+Zeke trades the bright river.
+Elif weaves the rough tower.
+Kira links to Falk.
+Ulf paints the bright blade.
+Elif is connected to Ilsa.
+Yara paints the calm bridge.
+Bram is connected to Evara.
+Ludo links to Rosa. Rosa links to Hob. Hob links to Tilda.
+Xan trades the small bridge.
+Ilsa follows Ulf.
+Nils is connected to Corda.
+Xan is connected to Joren.
+Ludo guards the rough river.
+Ludo paints the bright garden.

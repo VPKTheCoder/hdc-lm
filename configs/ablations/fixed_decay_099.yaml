@@ -1,0 +1,48 @@
+# Full HDC baseline for v0.2 synthetic evaluation (small, laptop-friendly).
+experiment:
+  name: fixed_decay_099_exp
+  ablation: fixed_decay_099
+  seed: 42
+
+model:
+  type: hdc
+  dimension: 128
+  context_length: 128
+  num_layers: 2
+  memory_size: 256
+  reasoning_steps: 1
+  binding: elementwise
+  bundling: sum
+  positional_encoding: permutation
+  dropout: 0.0
+  ablations:
+    no_binding: false
+    no_permutation: false
+    no_recurrence: false
+    frozen_embeddings: false
+    fixed_decay: 0.99
+    randomized_positions: false
+
+training:
+  batch_size: 16
+  learning_rate: 0.002
+  weight_decay: 0.01
+  max_steps: 400
+  eval_interval: 100
+  checkpoint_interval: 400
+  max_grad_norm: 1.0
+  seed: 42
+
+data:
+  synthetic_dir: data/synthetic
+  synthetic_seed: 42
+  validation_split: 0.1
+
+evaluation:
+  batch_size: 32
+  reasoning_depths: [1, 2, 3, 4]
+  multiple_seeds: 3
+
+system:
+  device: auto
+  precision: fp32

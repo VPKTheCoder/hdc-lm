@@ -1,0 +1,30 @@
+Pell follows Fenn. Fenn follows Pell.
+Vera follows Aster. Aster follows Vera.
+Cleo follows Fenn.
+Greta follows Aster. Aster follows Greta.
+Dalen follows Cleo.
+Soren follows Dalen. Dalen follows Soren.
+Pell follows Ilsa.
+Vera follows Bram. Bram follows Vera.
+Vera follows Joren. Joren follows Vera.
+Corda follows Wren.
+Corda follows Cleo.
+Aster follows Elif. Elif follows Aster.
+Wren follows Quinn. Quinn follows Wren.
+Fenn follows Vera. Vera follows Fenn.
+Soren follows Nils. Nils follows Soren.
+Aster follows Hob.
+Vera follows Xan. Xan follows Vera.
+Ulf follows Greta.
+Fenn follows Quinn.
+Aster follows Corda. Corda follows Aster.
+Ilsa follows Xan.
+Fenn follows Greta.
+Cleo follows Hob.
+Elif follows Vera. Vera follows Elif.
+Ilsa follows Evara. Evara follows Ilsa.
+Fenn follows Bram.
+Xan follows Evara. Evara follows Xan.
+Cleo follows Wren.
+Nils follows Aster. Aster follows Nils.
+Ulf follows Soren.

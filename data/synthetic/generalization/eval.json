@@ -1,0 +1,3146 @@
+[
+ {
+  "id": "gen-0",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Alba lifts.",
+   "The stone is small."
+  ],
+  "query": "Alba lifts the",
+  "candidates": [
+   " calm stone.",
+   " quiet blade.",
+   " rough tower.",
+   " small bridge.",
+   " small stone.",
+   " small tower."
+  ],
+  "answer": " small stone.",
+  "seen": false
+ },
+ {
+  "id": "gen-1",
+  "task": "generalization",
+  "depth": 2,
+  "premises": [
+   "Ulf links to Alba.",
+   "Alba links to Dalen."
+  ],
+  "query": "Ulf reaches in two hops",
+  "candidates": [
+   " Alba.",
+   " Corda.",
+   " Dalen.",
+   " Pell.",
+   " Tilda.",
+   " Ulf."
+  ],
+  "answer": " Dalen.",
+  "seen": false
+ },
+ {
+  "id": "gen-2",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Ulf carves.",
+   "The stone is rough."
+  ],
+  "query": "Ulf carves the",
+  "candidates": [
+   " bright bridge.",
+   " bright garden.",
+   " calm blade.",
+   " quiet river.",
+   " rough stone.",
+   " small stone."
+  ],
+  "answer": " rough stone.",
+  "seen": false
+ },
+ {
+  "id": "gen-3",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Zeke carves.",
+   "The river is rough."
+  ],
+  "query": "Zeke carves the",
+  "candidates": [
+   " bright river.",
+   " quiet bridge.",
+   " rough river.",
+   " rough tower.",
+   " small blade.",
+   " swift bridge."
+  ],
+  "answer": " rough river.",
+  "seen": false
+ },
+ {
+  "id": "gen-4",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Rosa links to Ilsa."
+  ],
+  "query": "Rosa reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Falk.",
+   " Ilsa.",
+   " Nils.",
+   " Rosa."
+  ],
+  "answer": " Ilsa.",
+  "seen": false
+ },
+ {
+  "id": "gen-5",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Dain is connected to Ulf."
+  ],
+  "query": "Dain is connected to",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Nils.",
+   " Rosa.",
+   " Ulf.",
+   " Yara."
+  ],
+  "answer": " Ulf.",
+  "seen": false
+ },
+ {
+  "id": "gen-6",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Elif is connected to Odessa."
+  ],
+  "query": "Elif is connected to",
+  "candidates": [
+   " Mira.",
+   " Nils.",
+   " Odessa.",
+   " Soren.",
+   " Ulf.",
+   " Yara."
+  ],
+  "answer": " Odessa.",
+  "seen": false
+ },
+ {
+  "id": "gen-7",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Evara is connected to Elif."
+  ],
+  "query": "Evara is connected to",
+  "candidates": [
+   " Bram.",
+   " Elif.",
+   " Rosa.",
+   " Soren.",
+   " Tilda.",
+   " Vera."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "gen-8",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Ilsa."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Dalen.",
+   " Evara.",
+   " Ilsa.",
+   " Pell."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "gen-9",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Yara links to Alba."
+  ],
+  "query": "Yara reaches in one hops",
+  "candidates": [
+   " Alba.",
+   " Aster.",
+   " Elif.",
+   " Odessa.",
+   " Pell.",
+   " Yara."
+  ],
+  "answer": " Alba.",
+  "seen": false
+ },
+ {
+  "id": "gen-10",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Hob is connected to Dain."
+  ],
+  "query": "Hob is connected to",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Cleo.",
+   " Corda.",
+   " Dain.",
+   " Elif."
+  ],
+  "answer": " Dain.",
+  "seen": false
+ },
+ {
+  "id": "gen-11",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Quinn lifts.",
+   "The river is bright."
+  ],
+  "query": "Quinn lifts the",
+  "candidates": [
+   " bright blade.",
+   " bright river.",
+   " quiet stone.",
+   " rough river.",
+   " rough stone.",
+   " rough tower."
+  ],
+  "answer": " bright river.",
+  "seen": false
+ },
+ {
+  "id": "gen-12",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Zeke weaves.",
+   "The stone is rough."
+  ],
+  "query": "Zeke weaves the",
+  "candidates": [
+   " bright river.",
+   " calm tower.",
+   " quiet bridge.",
+   " quiet garden.",
+   " rough bridge.",
+   " rough stone."
+  ],
+  "answer": " rough stone.",
+  "seen": false
+ },
+ {
+  "id": "gen-13",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Xan is connected to Elif."
+  ],
+  "query": "Xan is connected to",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Elif.",
+   " Falk.",
+   " Nils.",
+   " Vera."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "gen-14",
+  "task": "generalization",
+  "depth": 4,
+  "premises": [
+   "Ludo links to Elif.",
+   "Elif links to Falk.",
+   "Falk links to Wren.",
+   "Wren links to Aster."
+  ],
+  "query": "Ludo reaches in four hops",
+  "candidates": [
+   " Aster.",
+   " Elif.",
+   " Falk.",
+   " Hob.",
+   " Ludo.",
+   " Wren."
+  ],
+  "answer": " Aster.",
+  "seen": false
+ },
+ {
+  "id": "gen-15",
+  "task": "generalization",
+  "depth": 2,
+  "premises": [
+   "Ulf links to Odessa.",
+   "Odessa links to Ilsa."
+  ],
+  "query": "Ulf reaches in two hops",
+  "candidates": [
+   " Hob.",
+   " Ilsa.",
+   " Odessa.",
+   " Pell.",
+   " Tilda.",
+   " Ulf."
+  ],
+  "answer": " Ilsa.",
+  "seen": false
+ },
+ {
+  "id": "gen-16",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Pell."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Elif.",
+   " Hob.",
+   " Joren.",
+   " Nils.",
+   " Pell.",
+   " Ulf."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "gen-17",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Alba paints.",
+   "The tower is bright."
+  ],
+  "query": "Alba paints the",
+  "candidates": [
+   " bright tower.",
+   " calm bridge.",
+   " rough bridge.",
+   " small stone.",
+   " small tower.",
+   " swift river."
+  ],
+  "answer": " bright tower.",
+  "seen": false
+ },
+ {
+  "id": "gen-18",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Dalen is connected to Ilsa."
+  ],
+  "query": "Dalen is connected to",
+  "candidates": [
+   " Bram.",
+   " Ilsa.",
+   " Mira.",
+   " Quinn.",
+   " Vera.",
+   " Xan."
+  ],
+  "answer": " Ilsa.",
+  "seen": false
+ },
+ {
+  "id": "gen-19",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Odessa paints.",
+   "The tower is calm."
+  ],
+  "query": "Odessa paints the",
+  "candidates": [
+   " bright stone.",
+   " calm blade.",
+   " calm tower.",
+   " rough bridge.",
+   " rough stone.",
+   " small bridge."
+  ],
+  "answer": " calm tower.",
+  "seen": false
+ },
+ {
+  "id": "gen-20",
+  "task": "generalization",
+  "depth": 4,
+  "premises": [
+   "Rosa links to Yara.",
+   "Yara links to Ilsa.",
+   "Ilsa links to Aster.",
+   "Aster links to Bram."
+  ],
+  "query": "Rosa reaches in four hops",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Ilsa.",
+   " Ludo.",
+   " Rosa.",
+   " Yara."
+  ],
+  "answer": " Bram.",
+  "seen": false
+ },
+ {
+  "id": "gen-21",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Falk links to Quinn."
+  ],
+  "query": "Falk reaches in one hops",
+  "candidates": [
+   " Dalen.",
+   " Falk.",
+   " Fenn.",
+   " Ludo.",
+   " Quinn.",
+   " Wren."
+  ],
+  "answer": " Quinn.",
+  "seen": false
+ },
+ {
+  "id": "gen-22",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Alba weaves.",
+   "The bridge is swift."
+  ],
+  "query": "Alba weaves the",
+  "candidates": [
+   " bright tower.",
+   " quiet river.",
+   " rough river.",
+   " small bridge.",
+   " small river.",
+   " swift bridge."
+  ],
+  "answer": " swift bridge.",
+  "seen": false
+ },
+ {
+  "id": "gen-23",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Elif trades.",
+   "The stone is bright."
+  ],
+  "query": "Elif trades the",
+  "candidates": [
+   " bright stone.",
+   " bright tower.",
+   " calm blade.",
+   " calm river.",
+   " rough stone.",
+   " small bridge."
+  ],
+  "answer": " bright stone.",
+  "seen": false
+ },
+ {
+  "id": "gen-24",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Soren is connected to Evara."
+  ],
+  "query": "Soren is connected to",
+  "candidates": [
+   " Dalen.",
+   " Elif.",
+   " Evara.",
+   " Nils.",
+   " Rosa.",
+   " Vera."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "gen-25",
+  "task": "generalization",
+  "depth": 3,
+  "premises": [
+   "Nils links to Bram.",
+   "Bram links to Odessa.",
+   "Odessa links to Dalen."
+  ],
+  "query": "Nils reaches in three hops",
+  "candidates": [
+   " Bram.",
+   " Cleo.",
+   " Dalen.",
+   " Nils.",
+   " Odessa.",
+   " Quinn."
+  ],
+  "answer": " Dalen.",
+  "seen": false
+ },
+ {
+  "id": "gen-26",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Corda is connected to Elif."
+  ],
+  "query": "Corda is connected to",
+  "candidates": [
+   " Corda.",
+   " Elif.",
+   " Odessa.",
+   " Rosa.",
+   " Ulf.",
+   " Yara."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "gen-27",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Evara carves.",
+   "The bridge is swift."
+  ],
+  "query": "Evara carves the",
+  "candidates": [
+   " bright bridge.",
+   " quiet blade.",
+   " quiet bridge.",
+   " quiet river.",
+   " quiet stone.",
+   " swift bridge."
+  ],
+  "answer": " swift bridge.",
+  "seen": false
+ },
+ {
+  "id": "gen-28",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Cleo."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Cleo.",
+   " Dalen.",
+   " Evara.",
+   " Pell.",
+   " Soren."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "gen-29",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Falk weaves.",
+   "The blade is quiet."
+  ],
+  "query": "Falk weaves the",
+  "candidates": [
+   " quiet blade.",
+   " quiet garden.",
+   " quiet stone.",
+   " rough garden.",
+   " swift garden.",
+   " swift river."
+  ],
+  "answer": " quiet blade.",
+  "seen": false
+ },
+ {
+  "id": "gen-30",
+  "task": "generalization",
+  "depth": 2,
+  "premises": [
+   "Odessa links to Falk.",
+   "Falk links to Kira."
+  ],
+  "query": "Odessa reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Falk.",
+   " Kira.",
+   " Nils.",
+   " Odessa.",
+   " Pell."
+  ],
+  "answer": " Kira.",
+  "seen": false
+ },
+ {
+  "id": "gen-31",
+  "task": "generalization",
+  "depth": 3,
+  "premises": [
+   "Tilda links to Ludo.",
+   "Ludo links to Falk.",
+   "Falk links to Ulf."
+  ],
+  "query": "Tilda reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Elif.",
+   " Falk.",
+   " Ludo.",
+   " Tilda.",
+   " Ulf."
+  ],
+  "answer": " Ulf.",
+  "seen": false
+ },
+ {
+  "id": "gen-32",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Hob is connected to Rosa."
+  ],
+  "query": "Hob is connected to",
+  "candidates": [
+   " Dalen.",
+   " Elif.",
+   " Mira.",
+   " Quinn.",
+   " Rosa.",
+   " Vera."
+  ],
+  "answer": " Rosa.",
+  "seen": false
+ },
+ {
+  "id": "gen-33",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Dalen is connected to Tilda."
+  ],
+  "query": "Dalen is connected to",
+  "candidates": [
+   " Cleo.",
+   " Evara.",
+   " Joren.",
+   " Nils.",
+   " Tilda.",
+   " Xan."
+  ],
+  "answer": " Tilda.",
+  "seen": false
+ },
+ {
+  "id": "gen-34",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Nils is connected to Vera."
+  ],
+  "query": "Nils is connected to",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Odessa.",
+   " Tilda.",
+   " Vera.",
+   " Yara."
+  ],
+  "answer": " Vera.",
+  "seen": false
+ },
+ {
+  "id": "gen-35",
+  "task": "generalization",
+  "depth": 3,
+  "premises": [
+   "Cleo links to Nils.",
+   "Nils links to Odessa.",
+   "Odessa links to Ilsa."
+  ],
+  "query": "Cleo reaches in three hops",
+  "candidates": [
+   " Cleo.",
+   " Corda.",
+   " Ilsa.",
+   " Nils.",
+   " Odessa.",
+   " Pell."
+  ],
+  "answer": " Ilsa.",
+  "seen": false
+ },
+ {
+  "id": "gen-36",
+  "task": "generalization",
+  "depth": 4,
+  "premises": [
+   "Rosa links to Alba.",
+   "Alba links to Bram.",
+   "Bram links to Wren.",
+   "Wren links to Dain."
+  ],
+  "query": "Rosa reaches in four hops",
+  "candidates": [
+   " Alba.",
+   " Bram.",
+   " Dain.",
+   " Ludo.",
+   " Rosa.",
+   " Wren."
+  ],
+  "answer": " Dain.",
+  "seen": false
+ },
+ {
+  "id": "gen-37",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Bram."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Dalen.",
+   " Evara.",
+   " Wren.",
+   " Xan."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "gen-38",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Dalen is connected to Elif."
+  ],
+  "query": "Dalen is connected to",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Corda.",
+   " Elif.",
+   " Joren.",
+   " Tilda."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "gen-39",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Evara trades.",
+   "The garden is rough."
+  ],
+  "query": "Evara trades the",
+  "candidates": [
+   " bright bridge.",
+   " bright garden.",
+   " calm bridge.",
+   " rough garden.",
+   " small blade.",
+   " swift tower."
+  ],
+  "answer": " rough garden.",
+  "seen": false
+ },
+ {
+  "id": "gen-40",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Ulf carves.",
+   "The river is calm."
+  ],
+  "query": "Ulf carves the",
+  "candidates": [
+   " bright blade.",
+   " bright tower.",
+   " calm river.",
+   " quiet blade.",
+   " small bridge.",
+   " swift bridge."
+  ],
+  "answer": " calm river.",
+  "seen": false
+ },
+ {
+  "id": "gen-41",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Evara lifts.",
+   "The stone is rough."
+  ],
+  "query": "Evara lifts the",
+  "candidates": [
+   " bright garden.",
+   " bright stone.",
+   " calm garden.",
+   " rough stone.",
+   " small river.",
+   " swift bridge."
+  ],
+  "answer": " rough stone.",
+  "seen": false
+ },
+ {
+  "id": "gen-42",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Evara is connected to Elif."
+  ],
+  "query": "Evara is connected to",
+  "candidates": [
+   " Elif.",
+   " Evara.",
+   " Hob.",
+   " Rosa.",
+   " Tilda.",
+   " Vera."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "gen-43",
+  "task": "generalization",
+  "depth": 2,
+  "premises": [
+   "Ulf links to Bram.",
+   "Bram links to Tilda."
+  ],
+  "query": "Ulf reaches in two hops",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Elif.",
+   " Rosa.",
+   " Tilda.",
+   " Ulf."
+  ],
+  "answer": " Tilda.",
+  "seen": false
+ },
+ {
+  "id": "gen-44",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Ilsa."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Cleo.",
+   " Dalen.",
+   " Evara.",
+   " Greta.",
+   " Ilsa."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "gen-45",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Ulf links to Falk."
+  ],
+  "query": "Ulf reaches in one hops",
+  "candidates": [
+   " Brin.",
+   " Elif.",
+   " Falk.",
+   " Ilsa.",
+   " Nils.",
+   " Ulf."
+  ],
+  "answer": " Falk.",
+  "seen": false
+ },
+ {
+  "id": "gen-46",
+  "task": "generalization",
+  "depth": 4,
+  "premises": [
+   "Corda links to Ludo.",
+   "Ludo links to Yara.",
+   "Yara links to Brin.",
+   "Brin links to Ilsa."
+  ],
+  "query": "Corda reaches in four hops",
+  "candidates": [
+   " Brin.",
+   " Corda.",
+   " Falk.",
+   " Ilsa.",
+   " Ludo.",
+   " Yara."
+  ],
+  "answer": " Ilsa.",
+  "seen": false
+ },
+ {
+  "id": "gen-47",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Wren."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Cleo.",
+   " Dalen.",
+   " Elif.",
+   " Ilsa.",
+   " Ulf.",
+   " Wren."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "gen-48",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Bram is connected to Dain."
+  ],
+  "query": "Bram is connected to",
+  "candidates": [
+   " Corda.",
+   " Dain.",
+   " Mira.",
+   " Odessa.",
+   " Rosa.",
+   " Tilda."
+  ],
+  "answer": " Dain.",
+  "seen": false
+ },
+ {
+  "id": "gen-49",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Hob links to Alba."
+  ],
+  "query": "Hob reaches in one hops",
+  "candidates": [
+   " Alba.",
+   " Corda.",
+   " Falk.",
+   " Fenn.",
+   " Hob.",
+   " Quinn."
+  ],
+  "answer": " Alba.",
+  "seen": false
+ },
+ {
+  "id": "gen-50",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Quinn lifts.",
+   "The tower is small."
+  ],
+  "query": "Quinn lifts the",
+  "candidates": [
+   " bright garden.",
+   " small stone.",
+   " small tower.",
+   " swift garden.",
+   " swift river.",
+   " swift stone."
+  ],
+  "answer": " small tower.",
+  "seen": false
+ },
+ {
+  "id": "gen-51",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Quinn links to Cleo."
+  ],
+  "query": "Quinn reaches in one hops",
+  "candidates": [
+   " Cleo.",
+   " Dalen.",
+   " Ilsa.",
+   " Ludo.",
+   " Odessa.",
+   " Quinn."
+  ],
+  "answer": " Cleo.",
+  "seen": false
+ },
+ {
+  "id": "gen-52",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Dalen."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Dalen.",
+   " Evara.",
+   " Ilsa.",
+   " Nils."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "gen-53",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Falk is connected to Hob."
+  ],
+  "query": "Falk is connected to",
+  "candidates": [
+   " Corda.",
+   " Dain.",
+   " Hob.",
+   " Joren.",
+   " Nils.",
+   " Yara."
+  ],
+  "answer": " Hob.",
+  "seen": false
+ },
+ {
+  "id": "gen-54",
+  "task": "generalization",
+  "depth": 2,
+  "premises": [
+   "Tilda links to Bram.",
+   "Bram links to Ulf."
+  ],
+  "query": "Tilda reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Cleo.",
+   " Quinn.",
+   " Tilda.",
+   " Ulf."
+  ],
+  "answer": " Ulf.",
+  "seen": false
+ },
+ {
+  "id": "gen-55",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Yara trades.",
+   "The garden is rough."
+  ],
+  "query": "Yara trades the",
+  "candidates": [
+   " bright tower.",
+   " calm tower.",
+   " quiet bridge.",
+   " rough garden.",
+   " rough stone.",
+   " small blade."
+  ],
+  "answer": " rough garden.",
+  "seen": false
+ },
+ {
+  "id": "gen-56",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Evara is connected to Dalen."
+  ],
+  "query": "Evara is connected to",
+  "candidates": [
+   " Dalen.",
+   " Hob.",
+   " Joren.",
+   " Nils.",
+   " Quinn.",
+   " Ulf."
+  ],
+  "answer": " Dalen.",
+  "seen": false
+ },
+ {
+  "id": "gen-57",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Hob is connected to Rosa."
+  ],
+  "query": "Hob is connected to",
+  "candidates": [
+   " Bram.",
+   " Cleo.",
+   " Evara.",
+   " Falk.",
+   " Mira.",
+   " Rosa."
+  ],
+  "answer": " Rosa.",
+  "seen": false
+ },
+ {
+  "id": "gen-58",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Evara is connected to Joren."
+  ],
+  "query": "Evara is connected to",
+  "candidates": [
+   " Cleo.",
+   " Falk.",
+   " Joren.",
+   " Nils.",
+   " Quinn.",
+   " Tilda."
+  ],
+  "answer": " Joren.",
+  "seen": false
+ },
+ {
+  "id": "gen-59",
+  "task": "generalization",
+  "depth": 3,
+  "premises": [
+   "Aster links to Pell.",
+   "Pell links to Hob.",
+   "Hob links to Alba."
+  ],
+  "query": "Aster reaches in three hops",
+  "candidates": [
+   " Alba.",
+   " Aster.",
+   " Cleo.",
+   " Hob.",
+   " Kira.",
+   " Pell."
+  ],
+  "answer": " Alba.",
+  "seen": false
+ },
+ {
+  "id": "gen-60",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Cleo."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Cleo.",
+   " Elif.",
+   " Ilsa.",
+   " Soren.",
+   " Ulf.",
+   " Vera."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "gen-61",
+  "task": "generalization",
+  "depth": 4,
+  "premises": [
+   "Alba links to Ilsa.",
+   "Ilsa links to Nils.",
+   "Nils links to Yara.",
+   "Yara links to Dain."
+  ],
+  "query": "Alba reaches in four hops",
+  "candidates": [
+   " Alba.",
+   " Cleo.",
+   " Dain.",
+   " Ilsa.",
+   " Nils.",
+   " Yara."
+  ],
+  "answer": " Dain.",
+  "seen": false
+ },
+ {
+  "id": "gen-62",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Soren."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Elif.",
+   " Evara.",
+   " Quinn.",
+   " Soren.",
+   " Ulf.",
+   " Wren."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "gen-63",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Ilsa."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Elif.",
+   " Greta.",
+   " Ilsa.",
+   " Pell.",
+   " Ulf.",
+   " Wren."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "gen-64",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Elif is connected to Odessa."
+  ],
+  "query": "Elif is connected to",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Cleo.",
+   " Dalen.",
+   " Elif.",
+   " Odessa."
+  ],
+  "answer": " Odessa.",
+  "seen": false
+ },
+ {
+  "id": "gen-65",
+  "task": "generalization",
+  "depth": 4,
+  "premises": [
+   "Ilsa links to Dain.",
+   "Dain links to Hob.",
+   "Hob links to Ulf.",
+   "Ulf links to Yara."
+  ],
+  "query": "Ilsa reaches in four hops",
+  "candidates": [
+   " Dain.",
+   " Hob.",
+   " Ilsa.",
+   " Pell.",
+   " Ulf.",
+   " Yara."
+  ],
+  "answer": " Yara.",
+  "seen": false
+ },
+ {
+  "id": "gen-66",
+  "task": "generalization",
+  "depth": 2,
+  "premises": [
+   "Odessa links to Cleo.",
+   "Cleo links to Elif."
+  ],
+  "query": "Odessa reaches in two hops",
+  "candidates": [
+   " Cleo.",
+   " Dalen.",
+   " Elif.",
+   " Kira.",
+   " Odessa.",
+   " Tilda."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "gen-67",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Ulf links to Dalen."
+  ],
+  "query": "Ulf reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Pell.",
+   " Rosa.",
+   " Ulf."
+  ],
+  "answer": " Dalen.",
+  "seen": false
+ },
+ {
+  "id": "gen-68",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Elif carves.",
+   "The tower is small."
+  ],
+  "query": "Elif carves the",
+  "candidates": [
+   " rough garden.",
+   " rough river.",
+   " rough stone.",
+   " rough tower.",
+   " small garden.",
+   " small tower."
+  ],
+  "answer": " small tower.",
+  "seen": false
+ },
+ {
+  "id": "gen-69",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Hob is connected to Dain."
+  ],
+  "query": "Hob is connected to",
+  "candidates": [
+   " Cleo.",
+   " Dain.",
+   " Dalen.",
+   " Joren.",
+   " Mira.",
+   " Vera."
+  ],
+  "answer": " Dain.",
+  "seen": false
+ },
+ {
+  "id": "gen-70",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Falk lifts.",
+   "The blade is calm."
+  ],
+  "query": "Falk lifts the",
+  "candidates": [
+   " bright garden.",
+   " calm blade.",
+   " calm river.",
+   " quiet blade.",
+   " small stone.",
+   " swift tower."
+  ],
+  "answer": " calm blade.",
+  "seen": false
+ },
+ {
+  "id": "gen-71",
+  "task": "generalization",
+  "depth": 4,
+  "premises": [
+   "Cleo links to Falk.",
+   "Falk links to Fenn.",
+   "Fenn links to Hob.",
+   "Hob links to Rosa."
+  ],
+  "query": "Cleo reaches in four hops",
+  "candidates": [
+   " Cleo.",
+   " Falk.",
+   " Fenn.",
+   " Hob.",
+   " Nils.",
+   " Rosa."
+  ],
+  "answer": " Rosa.",
+  "seen": false
+ },
+ {
+  "id": "gen-72",
+  "task": "generalization",
+  "depth": 3,
+  "premises": [
+   "Ulf links to Alba.",
+   "Alba links to Corda.",
+   "Corda links to Nils."
+  ],
+  "query": "Ulf reaches in three hops",
+  "candidates": [
+   " Alba.",
+   " Aster.",
+   " Corda.",
+   " Nils.",
+   " Pell.",
+   " Ulf."
+  ],
+  "answer": " Nils.",
+  "seen": false
+ },
+ {
+  "id": "gen-73",
+  "task": "generalization",
+  "depth": 3,
+  "premises": [
+   "Elif links to Quinn.",
+   "Quinn links to Rosa.",
+   "Rosa links to Hob."
+  ],
+  "query": "Elif reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Elif.",
+   " Hob.",
+   " Ludo.",
+   " Quinn.",
+   " Rosa."
+  ],
+  "answer": " Hob.",
+  "seen": false
+ },
+ {
+  "id": "gen-74",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Wren weaves.",
+   "The blade is swift."
+  ],
+  "query": "Wren weaves the",
+  "candidates": [
+   " calm blade.",
+   " calm river.",
+   " rough blade.",
+   " rough garden.",
+   " small bridge.",
+   " swift blade."
+  ],
+  "answer": " swift blade.",
+  "seen": false
+ },
+ {
+  "id": "gen-75",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Xan is connected to Hob."
+  ],
+  "query": "Xan is connected to",
+  "candidates": [
+   " Brin.",
+   " Evara.",
+   " Falk.",
+   " Hob.",
+   " Joren.",
+   " Xan."
+  ],
+  "answer": " Hob.",
+  "seen": false
+ },
+ {
+  "id": "gen-76",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Corda is connected to Hob."
+  ],
+  "query": "Corda is connected to",
+  "candidates": [
+   " Hob.",
+   " Joren.",
+   " Nils.",
+   " Quinn.",
+   " Vera.",
+   " Xan."
+  ],
+  "answer": " Hob.",
+  "seen": false
+ },
+ {
+  "id": "gen-77",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Ulf is connected to Mira."
+  ],
+  "query": "Ulf is connected to",
+  "candidates": [
+   " Cleo.",
+   " Corda.",
+   " Ilsa.",
+   " Joren.",
+   " Mira.",
+   " Vera."
+  ],
+  "answer": " Mira.",
+  "seen": false
+ },
+ {
+  "id": "gen-78",
+  "task": "generalization",
+  "depth": 2,
+  "premises": [
+   "Tilda links to Falk.",
+   "Falk links to Aster."
+  ],
+  "query": "Tilda reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Dain.",
+   " Falk.",
+   " Ilsa.",
+   " Quinn.",
+   " Tilda."
+  ],
+  "answer": " Aster.",
+  "seen": false
+ },
+ {
+  "id": "gen-79",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Dain is connected to Ulf."
+  ],
+  "query": "Dain is connected to",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Soren.",
+   " Ulf.",
+   " Vera.",
+   " Xan."
+  ],
+  "answer": " Ulf.",
+  "seen": false
+ },
+ {
+  "id": "gen-80",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Nils is connected to Mira."
+  ],
+  "query": "Nils is connected to",
+  "candidates": [
+   " Dain.",
+   " Elif.",
+   " Evara.",
+   " Mira.",
+   " Quinn.",
+   " Yara."
+  ],
+  "answer": " Mira.",
+  "seen": false
+ },
+ {
+  "id": "gen-81",
+  "task": "generalization",
+  "depth": 4,
+  "premises": [
+   "Wren links to Yara.",
+   "Yara links to Pell.",
+   "Pell links to Dain.",
+   "Dain links to Corda."
+  ],
+  "query": "Wren reaches in four hops",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Dain.",
+   " Pell.",
+   " Wren.",
+   " Yara."
+  ],
+  "answer": " Corda.",
+  "seen": false
+ },
+ {
+  "id": "gen-82",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Elif."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Corda.",
+   " Elif.",
+   " Evara.",
+   " Ulf."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "gen-83",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Dalen trades.",
+   "The bridge is bright."
+  ],
+  "query": "Dalen trades the",
+  "candidates": [
+   " bright bridge.",
+   " quiet blade.",
+   " rough bridge.",
+   " small stone.",
+   " swift stone.",
+   " swift tower."
+  ],
+  "answer": " bright bridge.",
+  "seen": false
+ },
+ {
+  "id": "gen-84",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Corda is connected to Falk."
+  ],
+  "query": "Corda is connected to",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Evara.",
+   " Falk.",
+   " Ilsa.",
+   " Tilda."
+  ],
+  "answer": " Falk.",
+  "seen": false
+ },
+ {
+  "id": "gen-85",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Joren."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Bram.",
+   " Elif.",
+   " Joren.",
+   " Nils.",
+   " Soren.",
+   " Ulf."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "gen-86",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Ulf paints.",
+   "The bridge is rough."
+  ],
+  "query": "Ulf paints the",
+  "candidates": [
+   " bright bridge.",
+   " bright river.",
+   " quiet garden.",
+   " rough blade.",
+   " rough bridge.",
+   " small garden."
+  ],
+  "answer": " rough bridge.",
+  "seen": false
+ },
+ {
+  "id": "gen-87",
+  "task": "generalization",
+  "depth": 3,
+  "premises": [
+   "Ilsa links to Quinn.",
+   "Quinn links to Nils.",
+   "Nils links to Elif."
+  ],
+  "query": "Ilsa reaches in three hops",
+  "candidates": [
+   " Alba.",
+   " Elif.",
+   " Ilsa.",
+   " Nils.",
+   " Odessa.",
+   " Quinn."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "gen-88",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Dalen links to Ludo."
+  ],
+  "query": "Dalen reaches in one hops",
+  "candidates": [
+   " Dain.",
+   " Dalen.",
+   " Ilsa.",
+   " Ludo.",
+   " Pell.",
+   " Quinn."
+  ],
+  "answer": " Ludo.",
+  "seen": false
+ },
+ {
+  "id": "gen-89",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Bram links to Hob."
+  ],
+  "query": "Bram reaches in one hops",
+  "candidates": [
+   " Bram.",
+   " Dalen.",
+   " Hob.",
+   " Kira.",
+   " Rosa.",
+   " Ulf."
+  ],
+  "answer": " Hob.",
+  "seen": false
+ },
+ {
+  "id": "gen-90",
+  "task": "generalization",
+  "depth": 2,
+  "premises": [
+   "Aster links to Ludo.",
+   "Ludo links to Ilsa."
+  ],
+  "query": "Aster reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Dain.",
+   " Fenn.",
+   " Ilsa.",
+   " Ludo.",
+   " Yara."
+  ],
+  "answer": " Ilsa.",
+  "seen": false
+ },
+ {
+  "id": "gen-91",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Yara is connected to Bram."
+  ],
+  "query": "Yara is connected to",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Hob.",
+   " Quinn.",
+   " Tilda.",
+   " Yara."
+  ],
+  "answer": " Bram.",
+  "seen": false
+ },
+ {
+  "id": "gen-92",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Yara lifts.",
+   "The tower is small."
+  ],
+  "query": "Yara lifts the",
+  "candidates": [
+   " bright tower.",
+   " rough garden.",
+   " rough stone.",
+   " small bridge.",
+   " small tower.",
+   " swift river."
+  ],
+  "answer": " small tower.",
+  "seen": false
+ },
+ {
+  "id": "gen-93",
+  "task": "generalization",
+  "depth": 3,
+  "premises": [
+   "Kira links to Ludo.",
+   "Ludo links to Wren.",
+   "Wren links to Corda."
+  ],
+  "query": "Kira reaches in three hops",
+  "candidates": [
+   " Cleo.",
+   " Corda.",
+   " Elif.",
+   " Kira.",
+   " Ludo.",
+   " Wren."
+  ],
+  "answer": " Corda.",
+  "seen": false
+ },
+ {
+  "id": "gen-94",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Greta."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Evara.",
+   " Greta.",
+   " Hob.",
+   " Pell.",
+   " Soren."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "gen-95",
+  "task": "generalization",
+  "depth": 3,
+  "premises": [
+   "Wren links to Corda.",
+   "Corda links to Cleo.",
+   "Cleo links to Tilda."
+  ],
+  "query": "Wren reaches in three hops",
+  "candidates": [
+   " Cleo.",
+   " Corda.",
+   " Fenn.",
+   " Ludo.",
+   " Tilda.",
+   " Wren."
+  ],
+  "answer": " Tilda.",
+  "seen": false
+ },
+ {
+  "id": "gen-96",
+  "task": "generalization",
+  "depth": 3,
+  "premises": [
+   "Corda links to Tilda.",
+   "Tilda links to Bram.",
+   "Bram links to Quinn."
+  ],
+  "query": "Corda reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Corda.",
+   " Nils.",
+   " Quinn.",
+   " Tilda."
+  ],
+  "answer": " Quinn.",
+  "seen": false
+ },
+ {
+  "id": "gen-97",
+  "task": "generalization",
+  "depth": 2,
+  "premises": [
+   "Brin links to Ilsa.",
+   "Ilsa links to Quinn."
+  ],
+  "query": "Brin reaches in two hops",
+  "candidates": [
+   " Brin.",
+   " Dalen.",
+   " Ilsa.",
+   " Quinn.",
+   " Rosa.",
+   " Yara."
+  ],
+  "answer": " Quinn.",
+  "seen": false
+ },
+ {
+  "id": "gen-98",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Joren trades.",
+   "The bridge is small."
+  ],
+  "query": "Joren trades the",
+  "candidates": [
+   " bright blade.",
+   " bright bridge.",
+   " calm garden.",
+   " rough tower.",
+   " small bridge.",
+   " swift stone."
+  ],
+  "answer": " small bridge.",
+  "seen": false
+ },
+ {
+  "id": "gen-99",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Vera."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Evara.",
+   " Greta.",
+   " Pell.",
+   " Vera."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "gen-100",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Elif is connected to Nils."
+  ],
+  "query": "Elif is connected to",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Elif.",
+   " Nils.",
+   " Xan.",
+   " Yara."
+  ],
+  "answer": " Nils.",
+  "seen": false
+ },
+ {
+  "id": "gen-101",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Soren."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Elif.",
+   " Fenn.",
+   " Ilsa.",
+   " Nils.",
+   " Soren.",
+   " Ulf."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "gen-102",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Corda links to Wren."
+  ],
+  "query": "Corda reaches in one hops",
+  "candidates": [
+   " Alba.",
+   " Bram.",
+   " Corda.",
+   " Rosa.",
+   " Tilda.",
+   " Wren."
+  ],
+  "answer": " Wren.",
+  "seen": false
+ },
+ {
+  "id": "gen-103",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Quinn trades.",
+   "The stone is rough."
+  ],
+  "query": "Quinn trades the",
+  "candidates": [
+   " bright tower.",
+   " calm bridge.",
+   " quiet river.",
+   " rough blade.",
+   " rough stone.",
+   " rough tower."
+  ],
+  "answer": " rough stone.",
+  "seen": false
+ },
+ {
+  "id": "gen-104",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Yara is connected to Bram."
+  ],
+  "query": "Yara is connected to",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Elif.",
+   " Falk.",
+   " Rosa.",
+   " Vera."
+  ],
+  "answer": " Bram.",
+  "seen": false
+ },
+ {
+  "id": "gen-105",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Brin is connected to Soren."
+  ],
+  "query": "Brin is connected to",
+  "candidates": [
+   " Falk.",
+   " Joren.",
+   " Quinn.",
+   " Soren.",
+   " Xan.",
+   " Yara."
+  ],
+  "answer": " Soren.",
+  "seen": false
+ },
+ {
+  "id": "gen-106",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Aster links to Hob."
+  ],
+  "query": "Aster reaches in one hops",
+  "candidates": [
+   " Alba.",
+   " Aster.",
+   " Hob.",
+   " Rosa.",
+   " Ulf.",
+   " Yara."
+  ],
+  "answer": " Hob.",
+  "seen": false
+ },
+ {
+  "id": "gen-107",
+  "task": "generalization",
+  "depth": 3,
+  "premises": [
+   "Ilsa links to Odessa.",
+   "Odessa links to Aster.",
+   "Aster links to Cleo."
+  ],
+  "query": "Ilsa reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Cleo.",
+   " Ilsa.",
+   " Nils.",
+   " Odessa.",
+   " Ulf."
+  ],
+  "answer": " Cleo.",
+  "seen": false
+ },
+ {
+  "id": "gen-108",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Brin is connected to Tilda."
+  ],
+  "query": "Brin is connected to",
+  "candidates": [
+   " Brin.",
+   " Mira.",
+   " Rosa.",
+   " Tilda.",
+   " Vera.",
+   " Xan."
+  ],
+  "answer": " Tilda.",
+  "seen": false
+ },
+ {
+  "id": "gen-109",
+  "task": "generalization",
+  "depth": 2,
+  "premises": [
+   "Alba links to Corda.",
+   "Corda links to Dalen."
+  ],
+  "query": "Alba reaches in two hops",
+  "candidates": [
+   " Alba.",
+   " Corda.",
+   " Dalen.",
+   " Ilsa.",
+   " Pell.",
+   " Yara."
+  ],
+  "answer": " Dalen.",
+  "seen": false
+ },
+ {
+  "id": "gen-110",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Tilda is connected to Soren."
+  ],
+  "query": "Tilda is connected to",
+  "candidates": [
+   " Corda.",
+   " Dain.",
+   " Falk.",
+   " Nils.",
+   " Rosa.",
+   " Soren."
+  ],
+  "answer": " Soren.",
+  "seen": false
+ },
+ {
+  "id": "gen-111",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Alba lifts.",
+   "The blade is calm."
+  ],
+  "query": "Alba lifts the",
+  "candidates": [
+   " calm blade.",
+   " calm river.",
+   " calm tower.",
+   " rough blade.",
+   " swift bridge.",
+   " swift river."
+  ],
+  "answer": " calm blade.",
+  "seen": false
+ },
+ {
+  "id": "gen-112",
+  "task": "generalization",
+  "depth": 4,
+  "premises": [
+   "Quinn links to Nils.",
+   "Nils links to Aster.",
+   "Aster links to Ludo.",
+   "Ludo links to Rosa."
+  ],
+  "query": "Quinn reaches in four hops",
+  "candidates": [
+   " Aster.",
+   " Cleo.",
+   " Ludo.",
+   " Nils.",
+   " Quinn.",
+   " Rosa."
+  ],
+  "answer": " Rosa.",
+  "seen": false
+ },
+ {
+  "id": "gen-113",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Joren."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Evara.",
+   " Fenn.",
+   " Greta.",
+   " Joren."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "gen-114",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Elif follows Ulf.",
+   "Ulf follows Ilsa."
+  ],
+  "query": "Who follows Ulf?",
+  "candidates": [
+   " Elif.",
+   " Hob.",
+   " Ilsa.",
+   " Quinn.",
+   " Soren.",
+   " Ulf."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "gen-115",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Evara follows Aster.",
+   "Aster follows Ilsa."
+  ],
+  "query": "Who follows Aster?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Evara.",
+   " Fenn.",
+   " Ilsa.",
+   " Soren."
+  ],
+  "answer": " Evara.",
+  "seen": false
+ },
+ {
+  "id": "gen-116",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Mira is connected to Ulf."
+  ],
+  "query": "Mira is connected to",
+  "candidates": [
+   " Bram.",
+   " Falk.",
+   " Hob.",
+   " Odessa.",
+   " Soren.",
+   " Ulf."
+  ],
+  "answer": " Ulf.",
+  "seen": false
+ },
+ {
+  "id": "gen-117",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Falk links to Hob."
+  ],
+  "query": "Falk reaches in one hops",
+  "candidates": [
+   " Dain.",
+   " Falk.",
+   " Hob.",
+   " Kira.",
+   " Rosa.",
+   " Tilda."
+  ],
+  "answer": " Hob.",
+  "seen": false
+ },
+ {
+  "id": "gen-118",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Tilda is connected to Cleo."
+  ],
+  "query": "Tilda is connected to",
+  "candidates": [
+   " Brin.",
+   " Cleo.",
+   " Evara.",
+   " Nils.",
+   " Odessa.",
+   " Soren."
+  ],
+  "answer": " Cleo.",
+  "seen": false
+ },
+ {
+  "id": "gen-119",
+  "task": "generalization",
+  "depth": 3,
+  "premises": [
+   "Aster links to Brin.",
+   "Brin links to Odessa.",
+   "Odessa links to Corda."
+  ],
+  "query": "Aster reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Fenn.",
+   " Odessa.",
+   " Rosa."
+  ],
+  "answer": " Corda.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-0",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Ember is connected to Zephyr."
+  ],
+  "query": "Ember is connected to",
+  "candidates": [
+   " Alba.",
+   " Aster.",
+   " Cleo.",
+   " Ilsa.",
+   " Nils.",
+   " Zephyr."
+  ],
+  "answer": " Zephyr.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-1",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Quasar is connected to Ember."
+  ],
+  "query": "Quasar is connected to",
+  "candidates": [
+   " Corda.",
+   " Ember.",
+   " Joren.",
+   " Odessa.",
+   " Quasar.",
+   " Ulf."
+  ],
+  "answer": " Ember.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-2",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Zephyr is connected to Quasar."
+  ],
+  "query": "Zephyr is connected to",
+  "candidates": [
+   " Dain.",
+   " Joren.",
+   " Mira.",
+   " Quasar.",
+   " Rosa.",
+   " Vera."
+  ],
+  "answer": " Quasar.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-3",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Quasar is connected to Drift."
+  ],
+  "query": "Quasar is connected to",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Drift.",
+   " Hob.",
+   " Joren.",
+   " Pixie."
+  ],
+  "answer": " Drift.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-4",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Drift is connected to Zephyr."
+  ],
+  "query": "Drift is connected to",
+  "candidates": [
+   " Alba.",
+   " Bram.",
+   " Hob.",
+   " Odessa.",
+   " Zeke.",
+   " Zephyr."
+  ],
+  "answer": " Zephyr.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-5",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Pixie is connected to Drift."
+  ],
+  "query": "Pixie is connected to",
+  "candidates": [
+   " Aster.",
+   " Drift.",
+   " Elif.",
+   " Pixie.",
+   " Tilda.",
+   " Yara."
+  ],
+  "answer": " Drift.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-6",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Quasar is connected to Ember."
+  ],
+  "query": "Quasar is connected to",
+  "candidates": [
+   " Aster.",
+   " Ember.",
+   " Evara.",
+   " Quinn.",
+   " Rosa.",
+   " Xan."
+  ],
+  "answer": " Ember.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-7",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Zephyr is connected to Pixie."
+  ],
+  "query": "Zephyr is connected to",
+  "candidates": [
+   " Bram.",
+   " Ember.",
+   " Greta.",
+   " Pixie.",
+   " Quinn.",
+   " Zeke."
+  ],
+  "answer": " Pixie.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-8",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Pixie is connected to Zephyr."
+  ],
+  "query": "Pixie is connected to",
+  "candidates": [
+   " Brin.",
+   " Nomad.",
+   " Pixie.",
+   " Soren.",
+   " Vera.",
+   " Zephyr."
+  ],
+  "answer": " Zephyr.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-9",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Zephyr is connected to Ember."
+  ],
+  "query": "Zephyr is connected to",
+  "candidates": [
+   " Alba.",
+   " Ember.",
+   " Falk.",
+   " Greta.",
+   " Tilda.",
+   " Vera."
+  ],
+  "answer": " Ember.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-10",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Quasar is connected to Drift."
+  ],
+  "query": "Quasar is connected to",
+  "candidates": [
+   " Alba.",
+   " Aster.",
+   " Drift.",
+   " Ember.",
+   " Kira.",
+   " Quasar."
+  ],
+  "answer": " Drift.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-11",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Quasar is connected to Nomad."
+  ],
+  "query": "Quasar is connected to",
+  "candidates": [
+   " Aster.",
+   " Greta.",
+   " Hob.",
+   " Nomad.",
+   " Ulf.",
+   " Wren."
+  ],
+  "answer": " Nomad.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-12",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Zephyr is connected to Drift."
+  ],
+  "query": "Zephyr is connected to",
+  "candidates": [
+   " Alba.",
+   " Drift.",
+   " Greta.",
+   " Hob.",
+   " Mira.",
+   " Vera."
+  ],
+  "answer": " Drift.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-13",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Quasar is connected to Nomad."
+  ],
+  "query": "Quasar is connected to",
+  "candidates": [
+   " Ilsa.",
+   " Kira.",
+   " Nomad.",
+   " Pell.",
+   " Pixie.",
+   " Xan."
+  ],
+  "answer": " Nomad.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-14",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Zephyr is connected to Nomad."
+  ],
+  "query": "Zephyr is connected to",
+  "candidates": [
+   " Cleo.",
+   " Dain.",
+   " Mira.",
+   " Nomad.",
+   " Pixie.",
+   " Zephyr."
+  ],
+  "answer": " Nomad.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-15",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Ember is connected to Nomad."
+  ],
+  "query": "Ember is connected to",
+  "candidates": [
+   " Dalen.",
+   " Nomad.",
+   " Pell.",
+   " Rosa.",
+   " Tilda.",
+   " Wren."
+  ],
+  "answer": " Nomad.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-16",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Pixie is connected to Ember."
+  ],
+  "query": "Pixie is connected to",
+  "candidates": [
+   " Corda.",
+   " Ember.",
+   " Ludo.",
+   " Mira.",
+   " Vera.",
+   " Xan."
+  ],
+  "answer": " Ember.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-17",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Zephyr is connected to Ember."
+  ],
+  "query": "Zephyr is connected to",
+  "candidates": [
+   " Ember.",
+   " Hob.",
+   " Kira.",
+   " Ulf.",
+   " Vera.",
+   " Zephyr."
+  ],
+  "answer": " Ember.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-18",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Ember is connected to Pixie."
+  ],
+  "query": "Ember is connected to",
+  "candidates": [
+   " Cleo.",
+   " Dain.",
+   " Ludo.",
+   " Nomad.",
+   " Pixie.",
+   " Zeke."
+  ],
+  "answer": " Pixie.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-19",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Zephyr is connected to Quasar."
+  ],
+  "query": "Zephyr is connected to",
+  "candidates": [
+   " Cleo.",
+   " Ember.",
+   " Fenn.",
+   " Nomad.",
+   " Quasar.",
+   " Rosa."
+  ],
+  "answer": " Quasar.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-20",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Zephyr is connected to Quasar."
+  ],
+  "query": "Zephyr is connected to",
+  "candidates": [
+   " Brin.",
+   " Nomad.",
+   " Quasar.",
+   " Quinn.",
+   " Wren.",
+   " Zephyr."
+  ],
+  "answer": " Quasar.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-21",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Zephyr is connected to Drift."
+  ],
+  "query": "Zephyr is connected to",
+  "candidates": [
+   " Bram.",
+   " Drift.",
+   " Elif.",
+   " Evara.",
+   " Hob.",
+   " Nomad."
+  ],
+  "answer": " Drift.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-22",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Nomad is connected to Quasar."
+  ],
+  "query": "Nomad is connected to",
+  "candidates": [
+   " Ludo.",
+   " Odessa.",
+   " Quasar.",
+   " Soren.",
+   " Vera.",
+   " Xan."
+  ],
+  "answer": " Quasar.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-23",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Ember is connected to Nomad."
+  ],
+  "query": "Ember is connected to",
+  "candidates": [
+   " Corda.",
+   " Drift.",
+   " Ludo.",
+   " Nomad.",
+   " Ulf.",
+   " Wren."
+  ],
+  "answer": " Nomad.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-24",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Pixie is connected to Ember."
+  ],
+  "query": "Pixie is connected to",
+  "candidates": [
+   " Cleo.",
+   " Ember.",
+   " Falk.",
+   " Fenn.",
+   " Greta.",
+   " Ulf."
+  ],
+  "answer": " Ember.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-25",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Ember is connected to Quasar."
+  ],
+  "query": "Ember is connected to",
+  "candidates": [
+   " Brin.",
+   " Cleo.",
+   " Ember.",
+   " Odessa.",
+   " Pixie.",
+   " Quasar."
+  ],
+  "answer": " Quasar.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-26",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Ember is connected to Nomad."
+  ],
+  "query": "Ember is connected to",
+  "candidates": [
+   " Alba.",
+   " Cleo.",
+   " Dain.",
+   " Joren.",
+   " Nomad.",
+   " Vera."
+  ],
+  "answer": " Nomad.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-27",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Nomad is connected to Ember."
+  ],
+  "query": "Nomad is connected to",
+  "candidates": [
+   " Aster.",
+   " Ember.",
+   " Fenn.",
+   " Greta.",
+   " Pixie.",
+   " Yara."
+  ],
+  "answer": " Ember.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-28",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Drift is connected to Nomad."
+  ],
+  "query": "Drift is connected to",
+  "candidates": [
+   " Corda.",
+   " Dain.",
+   " Drift.",
+   " Greta.",
+   " Nomad.",
+   " Quasar."
+  ],
+  "answer": " Nomad.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-29",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Nomad is connected to Quasar."
+  ],
+  "query": "Nomad is connected to",
+  "candidates": [
+   " Hob.",
+   " Ludo.",
+   " Mira.",
+   " Nils.",
+   " Quasar.",
+   " Yara."
+  ],
+  "answer": " Quasar.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-30",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Ember is connected to Drift."
+  ],
+  "query": "Ember is connected to",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Drift.",
+   " Mira.",
+   " Yara.",
+   " Zephyr."
+  ],
+  "answer": " Drift.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-31",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Nomad is connected to Pixie."
+  ],
+  "query": "Nomad is connected to",
+  "candidates": [
+   " Bram.",
+   " Drift.",
+   " Evara.",
+   " Ilsa.",
+   " Pixie.",
+   " Zephyr."
+  ],
+  "answer": " Pixie.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-32",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Drift is connected to Ember."
+  ],
+  "query": "Drift is connected to",
+  "candidates": [
+   " Aster.",
+   " Ember.",
+   " Falk.",
+   " Odessa.",
+   " Rosa.",
+   " Yara."
+  ],
+  "answer": " Ember.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-33",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Zephyr is connected to Ember."
+  ],
+  "query": "Zephyr is connected to",
+  "candidates": [
+   " Dain.",
+   " Drift.",
+   " Elif.",
+   " Ember.",
+   " Ilsa.",
+   " Pell."
+  ],
+  "answer": " Ember.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-34",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Zephyr is connected to Nomad."
+  ],
+  "query": "Zephyr is connected to",
+  "candidates": [
+   " Dalen.",
+   " Nils.",
+   " Nomad.",
+   " Odessa.",
+   " Quasar.",
+   " Zeke."
+  ],
+  "answer": " Nomad.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-35",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Ember is connected to Pixie."
+  ],
+  "query": "Ember is connected to",
+  "candidates": [
+   " Joren.",
+   " Nomad.",
+   " Pixie.",
+   " Quasar.",
+   " Wren.",
+   " Zephyr."
+  ],
+  "answer": " Pixie.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-36",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Nomad is connected to Drift."
+  ],
+  "query": "Nomad is connected to",
+  "candidates": [
+   " Drift.",
+   " Greta.",
+   " Nomad.",
+   " Quinn.",
+   " Zeke.",
+   " Zephyr."
+  ],
+  "answer": " Drift.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-37",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Quasar is connected to Drift."
+  ],
+  "query": "Quasar is connected to",
+  "candidates": [
+   " Aster.",
+   " Dain.",
+   " Dalen.",
+   " Drift.",
+   " Pell.",
+   " Zeke."
+  ],
+  "answer": " Drift.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-38",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Ember is connected to Zephyr."
+  ],
+  "query": "Ember is connected to",
+  "candidates": [
+   " Elif.",
+   " Ember.",
+   " Falk.",
+   " Pell.",
+   " Soren.",
+   " Zephyr."
+  ],
+  "answer": " Zephyr.",
+  "seen": false
+ },
+ {
+  "id": "gen-novel-39",
+  "task": "generalization",
+  "depth": 1,
+  "premises": [
+   "Drift is connected to Ember."
+  ],
+  "query": "Drift is connected to",
+  "candidates": [
+   " Dain.",
+   " Ember.",
+   " Quinn.",
+   " Rosa.",
+   " Tilda.",
+   " Ulf."
+  ],
+  "answer": " Ember.",
+  "seen": false
+ }
+]

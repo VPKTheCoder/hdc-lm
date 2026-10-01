@@ -27,20 +27,50 @@ import torch.nn.functional as F
 
 from hdc import bind, permute_by_position
 
+#: All supported ablation flags and their defaults (all off = full HDC v0).
+ABLATION_DEFAULTS = {
+    "no_binding": False,          # replace bind(p, step) with identity pass-through
+    "no_permutation": False,      # skip P^t positional roll
+    "no_recurrence": False,       # per-position s_t = bind(p_t, step), no trace
+    "frozen_embeddings": False,   # freeze token hypervectors (model-level)
+    "fixed_decay": None,          # None = learned gamma; else constant float
+    "randomized_positions": False,  # fixed random positional codes instead of roll
+}
+
+MAX_RAND_POS = 512  # length of the fixed random-code table (sliced to T)
+
 
 class HDCBlock(nn.Module):
     def __init__(self, dimension: int, memory_size: int, dropout: float = 0.0,
-                 binding: str = "elementwise", bundling: str = "sum"):
+                 binding: str = "elementwise", bundling: str = "sum",
+                 ablations: dict | None = None, context_length: int = 128):
         super().__init__()
         if binding != "elementwise":
             raise ValueError(f"unsupported binding={binding!r} (only 'elementwise' in v0)")
         if bundling != "sum":
             raise ValueError(f"unsupported bundling={bundling!r} (only 'sum' in v0)")
+        ab = dict(ABLATION_DEFAULTS)
+        ab.update(ablations or {})
+        if ab["no_permutation"] and ab["randomized_positions"]:
+            raise ValueError("no_permutation + randomized_positions are mutually exclusive")
+        if ab["fixed_decay"] is not None and not (0.0 < float(ab["fixed_decay"]) < 1.0):
+            raise ValueError("fixed_decay must be in (0, 1)")
+        self.ablations = ab
         self.dimension = dimension
         # learnable per-layer decay gamma in (0,1): s_t = gamma*s_{t-1} + p_t
         self.logit_decay = nn.Parameter(torch.zeros(()))  # gamma = sigmoid(0) = 0.5 init
+        if ab["fixed_decay"] is not None:
+            # constant control: keep the param for checkpoint/shape compat but
+            # exclude it from optimization (runner filters it out).
+            self.logit_decay.requires_grad_(False)
         # learnable step code: bind each incoming vector with a fixed-ish learned hv
+        # (kept as a parameter even under no_binding so shapes/checkpoints stay
+        # compatible; the op is simply replaced by the identity then).
         self.step_code = nn.Parameter(torch.randn(dimension) * 0.1)
+        if ab["randomized_positions"]:
+            g = torch.Generator().manual_seed(0)
+            codes = torch.randn(MAX_RAND_POS, dimension, generator=g) * 0.5
+            self.register_buffer("rand_pos", codes)
         self.norm1 = nn.LayerNorm(dimension)
         self.norm2 = nn.LayerNorm(dimension)
         self.memory = nn.Sequential(
@@ -50,27 +80,49 @@ class HDCBlock(nn.Module):
             nn.Linear(memory_size, dimension),
             nn.Dropout(dropout),
         )
+        self.context_length = context_length
 
     @property
     def gamma(self) -> torch.Tensor:
+        if self.ablations["fixed_decay"] is not None:
+            return torch.tensor(float(self.ablations["fixed_decay"]),
+                                device=self.logit_decay.device)
         return torch.sigmoid(self.logit_decay)
+
+    def _bind_step(self, p: torch.Tensor) -> torch.Tensor:
+        if self.ablations["no_binding"]:
+            return p
+        return bind(p, self.step_code)
+
+    def _position_encode(self, h: torch.Tensor) -> torch.Tensor:
+        if self.ablations["randomized_positions"]:
+            t = h.size(1)
+            if t > MAX_RAND_POS:
+                raise ValueError(f"T={t} exceeds fixed random-code table ({MAX_RAND_POS})")
+            return h + self.rand_pos[:t].unsqueeze(0)
+        if self.ablations["no_permutation"]:
+            return h
+        return permute_by_position(h)
 
     def causal_bundle_trace(self, p: torch.Tensor) -> torch.Tensor:
         """Discounted causal bundling. p: [B,T,D] -> s: [B,T,D], s_t from i<=t only."""
+        if self.ablations["no_recurrence"]:
+            # No accumulation: strictly per-position, hence trivially causal.
+            return self._bind_step(p)
         b, t, d = p.shape
         g = self.gamma
         # Sequential recurrence is T=128-cheap and exactly causal.
         s = torch.empty_like(p)
         acc = torch.zeros(b, d, device=p.device, dtype=p.dtype)
-        step = self.step_code  # [D]
         for i in range(t):
-            acc = g * acc + bind(p[:, i, :], step)
+            acc = g * acc + self._bind_step(p[:, i, :])
             s[:, i, :] = acc
         return s
 
     def forward(self, x: torch.Tensor) -> torch.Tensor:
-        # 1. absolute position via permutation (HDC order encoding)
-        p = permute_by_position(self.norm1(x))
+        # 1. absolute position via permutation (HDC order encoding;
+        #    ablatable: identity under no_permutation, random codes control)
+        p = self._position_encode(self.norm1(x))
         # 2. causal HDC context trace (bundling of bound history)
         s = self.causal_bundle_trace(p)
         # normalize bundle magnitude so depth is stable
@@ -85,25 +137,43 @@ class HDCLanguageModel(nn.Module):
     def __init__(self, vocab_size: int, dimension: int = 1024, context_length: int = 128,
                  num_layers: int = 2, memory_size: int = 4096, reasoning_steps: int = 1,
                  binding: str = "elementwise", bundling: str = "sum",
-                 positional_encoding: str = "permutation", dropout: float = 0.0):
+                 positional_encoding: str = "permutation", dropout: float = 0.0,
+                 ablations: dict | None = None, frozen_embeddings: bool = False):
         super().__init__()
         if positional_encoding != "permutation":
             raise ValueError("v0 supports only positional_encoding='permutation'")
         if reasoning_steps != 1:
             raise ValueError("v0 supports only reasoning_steps=1 (baseline; >1 reserved)")
+        ab = dict(ABLATION_DEFAULTS)
+        ab.update(ablations or {})
+        if frozen_embeddings:
+            ab["frozen_embeddings"] = True
+        self.ablations = ab
         self.config = dict(vocab_size=vocab_size, dimension=dimension,
                            context_length=context_length, num_layers=num_layers,
                            memory_size=memory_size, reasoning_steps=reasoning_steps,
                            binding=binding, bundling=bundling,
-                           positional_encoding=positional_encoding, dropout=dropout)
+                           positional_encoding=positional_encoding, dropout=dropout,
+                           ablations=dict(ab))
         self.token_hv = nn.Embedding(vocab_size, dimension)
         nn.init.normal_(self.token_hv.weight, mean=0.0, std=1.0 / math.sqrt(dimension))
+        if ab["frozen_embeddings"]:
+            self.token_hv.weight.requires_grad_(False)
         self.blocks = nn.ModuleList([
-            HDCBlock(dimension, memory_size, dropout, binding, bundling)
+            HDCBlock(dimension, memory_size, dropout, binding, bundling,
+                     ablations=ab, context_length=context_length)
             for _ in range(num_layers)
         ])
         self.final_norm = nn.LayerNorm(dimension)
         self.lm_head = nn.Linear(dimension, vocab_size, bias=False)
+
+    def ablation_label(self) -> str:
+        """Short label of active ablations, 'full' when none are on."""
+        on = [k if v is not True else k for k, v in self.ablations.items()
+              if v is not False and v is not None]
+        return "full" if not on else "+".join(
+            f"{k}={v}" if not isinstance(v, bool) else k for k, v in
+            sorted(self.ablations.items()) if v is not False and v is not None)
 
     def forward(self, input_ids: torch.Tensor) -> torch.Tensor:
         """input_ids: [B,T] -> logits: [B,T,V]. Logit t predicts token t+1."""
@@ -120,3 +190,22 @@ class HDCLanguageModel(nn.Module):
         """Standard next-token cross entropy. logits [B,T,V], targets [B,T]."""
         return F.cross_entropy(logits.reshape(-1, logits.size(-1)),
                                targets.reshape(-1), ignore_index=ignore_index)
+
+
+def build_model_from_config(cfg: dict, vocab_size: int) -> "HDCLanguageModel":
+    """Construct HDCLanguageModel from an experiment YAML dict (v0 + v0.2 keys)."""
+    mcfg = cfg["model"]
+    return HDCLanguageModel(
+        vocab_size=vocab_size,
+        dimension=int(mcfg.get("dimension", 256)),
+        context_length=int(mcfg.get("context_length", 128)),
+        num_layers=int(mcfg.get("num_layers", 2)),
+        memory_size=int(mcfg.get("memory_size", 512)),
+        reasoning_steps=int(mcfg.get("reasoning_steps", 1)),
+        binding=mcfg.get("binding", "elementwise"),
+        bundling=mcfg.get("bundling", "sum"),
+        positional_encoding=mcfg.get("positional_encoding", "permutation"),
+        dropout=float(mcfg.get("dropout", 0.0)),
+        ablations=dict(mcfg.get("ablations", {})),
+        frozen_embeddings=bool(mcfg.get("ablations", {}).get("frozen_embeddings", False)),
+    )

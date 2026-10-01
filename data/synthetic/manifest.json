@@ -1,0 +1,31 @@
+{
+ "seed": 42,
+ "splits": {
+  "relational": {
+   "train": 450,
+   "val": 50,
+   "eval": 120
+  },
+  "compositional": {
+   "train": 450,
+   "val": 50,
+   "eval": 120
+  },
+  "sequence": {
+   "train": 270,
+   "val": 30,
+   "eval": 80
+  },
+  "multihop_chains": {
+   "train": 360,
+   "val": 40,
+   "eval": 160
+  },
+  "all": {
+   "train": 1377,
+   "val": 153,
+   "eval": 640,
+   "generalization_eval": 160
+  }
+ }
+}

@@ -1,0 +1,3282 @@
+[
+ {
+  "id": "hop1-0",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Ulf links to Rosa."
+  ],
+  "query": "Ulf reaches in one hops",
+  "candidates": [
+   " Alba.",
+   " Aster.",
+   " Hob.",
+   " Rosa.",
+   " Ulf.",
+   " Yara."
+  ],
+  "answer": " Rosa.",
+  "seen": true
+ },
+ {
+  "id": "hop1-1",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Hob links to Alba."
+  ],
+  "query": "Hob reaches in one hops",
+  "candidates": [
+   " Alba.",
+   " Corda.",
+   " Falk.",
+   " Fenn.",
+   " Hob.",
+   " Quinn."
+  ],
+  "answer": " Alba.",
+  "seen": false
+ },
+ {
+  "id": "hop1-2",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Falk links to Yara."
+  ],
+  "query": "Falk reaches in one hops",
+  "candidates": [
+   " Bram.",
+   " Cleo.",
+   " Dain.",
+   " Falk.",
+   " Fenn.",
+   " Yara."
+  ],
+  "answer": " Yara.",
+  "seen": true
+ },
+ {
+  "id": "hop1-3",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Bram links to Hob."
+  ],
+  "query": "Bram reaches in one hops",
+  "candidates": [
+   " Bram.",
+   " Dalen.",
+   " Hob.",
+   " Kira.",
+   " Rosa.",
+   " Ulf."
+  ],
+  "answer": " Hob.",
+  "seen": false
+ },
+ {
+  "id": "hop1-4",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Pell links to Hob."
+  ],
+  "query": "Pell reaches in one hops",
+  "candidates": [
+   " Hob.",
+   " Kira.",
+   " Odessa.",
+   " Pell.",
+   " Wren.",
+   " Yara."
+  ],
+  "answer": " Hob.",
+  "seen": true
+ },
+ {
+  "id": "hop1-5",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Ulf links to Dalen."
+  ],
+  "query": "Ulf reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Pell.",
+   " Rosa.",
+   " Ulf."
+  ],
+  "answer": " Dalen.",
+  "seen": false
+ },
+ {
+  "id": "hop1-6",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Dalen links to Falk."
+  ],
+  "query": "Dalen reaches in one hops",
+  "candidates": [
+   " Cleo.",
+   " Dalen.",
+   " Falk.",
+   " Fenn.",
+   " Ludo.",
+   " Ulf."
+  ],
+  "answer": " Falk.",
+  "seen": true
+ },
+ {
+  "id": "hop1-7",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Quinn links to Cleo."
+  ],
+  "query": "Quinn reaches in one hops",
+  "candidates": [
+   " Cleo.",
+   " Dalen.",
+   " Ilsa.",
+   " Ludo.",
+   " Odessa.",
+   " Quinn."
+  ],
+  "answer": " Cleo.",
+  "seen": false
+ },
+ {
+  "id": "hop1-8",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Tilda links to Ulf."
+  ],
+  "query": "Tilda reaches in one hops",
+  "candidates": [
+   " Dalen.",
+   " Fenn.",
+   " Ludo.",
+   " Odessa.",
+   " Tilda.",
+   " Ulf."
+  ],
+  "answer": " Ulf.",
+  "seen": true
+ },
+ {
+  "id": "hop1-9",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Bram links to Falk."
+  ],
+  "query": "Bram reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Corda.",
+   " Falk.",
+   " Fenn.",
+   " Tilda."
+  ],
+  "answer": " Falk.",
+  "seen": false
+ },
+ {
+  "id": "hop1-10",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Rosa links to Corda."
+  ],
+  "query": "Rosa reaches in one hops",
+  "candidates": [
+   " Alba.",
+   " Corda.",
+   " Dalen.",
+   " Hob.",
+   " Rosa.",
+   " Tilda."
+  ],
+  "answer": " Corda.",
+  "seen": true
+ },
+ {
+  "id": "hop1-11",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Nils links to Corda."
+  ],
+  "query": "Nils reaches in one hops",
+  "candidates": [
+   " Corda.",
+   " Kira.",
+   " Nils.",
+   " Pell.",
+   " Tilda.",
+   " Wren."
+  ],
+  "answer": " Corda.",
+  "seen": false
+ },
+ {
+  "id": "hop1-12",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Quinn links to Hob."
+  ],
+  "query": "Quinn reaches in one hops",
+  "candidates": [
+   " Cleo.",
+   " Hob.",
+   " Ilsa.",
+   " Quinn.",
+   " Tilda.",
+   " Wren."
+  ],
+  "answer": " Hob.",
+  "seen": true
+ },
+ {
+  "id": "hop1-13",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Dalen links to Ludo."
+  ],
+  "query": "Dalen reaches in one hops",
+  "candidates": [
+   " Dain.",
+   " Dalen.",
+   " Ilsa.",
+   " Ludo.",
+   " Pell.",
+   " Quinn."
+  ],
+  "answer": " Ludo.",
+  "seen": false
+ },
+ {
+  "id": "hop1-14",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Quinn links to Rosa."
+  ],
+  "query": "Quinn reaches in one hops",
+  "candidates": [
+   " Dain.",
+   " Elif.",
+   " Hob.",
+   " Ludo.",
+   " Quinn.",
+   " Rosa."
+  ],
+  "answer": " Rosa.",
+  "seen": true
+ },
+ {
+  "id": "hop1-15",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Falk links to Quinn."
+  ],
+  "query": "Falk reaches in one hops",
+  "candidates": [
+   " Dalen.",
+   " Falk.",
+   " Fenn.",
+   " Ludo.",
+   " Quinn.",
+   " Wren."
+  ],
+  "answer": " Quinn.",
+  "seen": false
+ },
+ {
+  "id": "hop1-16",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Hob links to Corda."
+  ],
+  "query": "Hob reaches in one hops",
+  "candidates": [
+   " Corda.",
+   " Hob.",
+   " Ilsa.",
+   " Ludo.",
+   " Odessa.",
+   " Ulf."
+  ],
+  "answer": " Corda.",
+  "seen": true
+ },
+ {
+  "id": "hop1-17",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Corda links to Wren."
+  ],
+  "query": "Corda reaches in one hops",
+  "candidates": [
+   " Alba.",
+   " Bram.",
+   " Corda.",
+   " Rosa.",
+   " Tilda.",
+   " Wren."
+  ],
+  "answer": " Wren.",
+  "seen": false
+ },
+ {
+  "id": "hop1-18",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Dain links to Bram."
+  ],
+  "query": "Dain reaches in one hops",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Dain.",
+   " Falk.",
+   " Kira.",
+   " Nils."
+  ],
+  "answer": " Bram.",
+  "seen": true
+ },
+ {
+  "id": "hop1-19",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Dalen links to Ilsa."
+  ],
+  "query": "Dalen reaches in one hops",
+  "candidates": [
+   " Dalen.",
+   " Fenn.",
+   " Hob.",
+   " Ilsa.",
+   " Tilda.",
+   " Yara."
+  ],
+  "answer": " Ilsa.",
+  "seen": false
+ },
+ {
+  "id": "hop1-20",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Rosa links to Kira."
+  ],
+  "query": "Rosa reaches in one hops",
+  "candidates": [
+   " Alba.",
+   " Aster.",
+   " Corda.",
+   " Falk.",
+   " Kira.",
+   " Rosa."
+  ],
+  "answer": " Kira.",
+  "seen": true
+ },
+ {
+  "id": "hop1-21",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Rosa links to Ludo."
+  ],
+  "query": "Rosa reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Falk.",
+   " Hob.",
+   " Ilsa.",
+   " Ludo.",
+   " Rosa."
+  ],
+  "answer": " Ludo.",
+  "seen": false
+ },
+ {
+  "id": "hop1-22",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Ulf links to Corda."
+  ],
+  "query": "Ulf reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Corda.",
+   " Hob.",
+   " Rosa.",
+   " Ulf."
+  ],
+  "answer": " Corda.",
+  "seen": true
+ },
+ {
+  "id": "hop1-23",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Falk links to Hob."
+  ],
+  "query": "Falk reaches in one hops",
+  "candidates": [
+   " Dain.",
+   " Falk.",
+   " Hob.",
+   " Kira.",
+   " Rosa.",
+   " Tilda."
+  ],
+  "answer": " Hob.",
+  "seen": false
+ },
+ {
+  "id": "hop1-24",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Falk links to Ulf."
+  ],
+  "query": "Falk reaches in one hops",
+  "candidates": [
+   " Bram.",
+   " Falk.",
+   " Ludo.",
+   " Ulf.",
+   " Wren.",
+   " Yara."
+  ],
+  "answer": " Ulf.",
+  "seen": true
+ },
+ {
+  "id": "hop1-25",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Yara links to Alba."
+  ],
+  "query": "Yara reaches in one hops",
+  "candidates": [
+   " Alba.",
+   " Aster.",
+   " Elif.",
+   " Odessa.",
+   " Pell.",
+   " Yara."
+  ],
+  "answer": " Alba.",
+  "seen": false
+ },
+ {
+  "id": "hop1-26",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Falk links to Yara."
+  ],
+  "query": "Falk reaches in one hops",
+  "candidates": [
+   " Dain.",
+   " Dalen.",
+   " Falk.",
+   " Pell.",
+   " Quinn.",
+   " Yara."
+  ],
+  "answer": " Yara.",
+  "seen": true
+ },
+ {
+  "id": "hop1-27",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Pell links to Wren."
+  ],
+  "query": "Pell reaches in one hops",
+  "candidates": [
+   " Brin.",
+   " Cleo.",
+   " Dain.",
+   " Ludo.",
+   " Pell.",
+   " Wren."
+  ],
+  "answer": " Wren.",
+  "seen": false
+ },
+ {
+  "id": "hop1-28",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Quinn links to Hob."
+  ],
+  "query": "Quinn reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Cleo.",
+   " Dain.",
+   " Hob.",
+   " Quinn.",
+   " Ulf."
+  ],
+  "answer": " Hob.",
+  "seen": true
+ },
+ {
+  "id": "hop1-29",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Rosa links to Ilsa."
+  ],
+  "query": "Rosa reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Falk.",
+   " Ilsa.",
+   " Nils.",
+   " Rosa."
+  ],
+  "answer": " Ilsa.",
+  "seen": false
+ },
+ {
+  "id": "hop1-30",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Hob links to Aster."
+  ],
+  "query": "Hob reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Elif.",
+   " Hob.",
+   " Ludo.",
+   " Rosa.",
+   " Tilda."
+  ],
+  "answer": " Aster.",
+  "seen": true
+ },
+ {
+  "id": "hop1-31",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Odessa links to Kira."
+  ],
+  "query": "Odessa reaches in one hops",
+  "candidates": [
+   " Falk.",
+   " Kira.",
+   " Odessa.",
+   " Pell.",
+   " Quinn.",
+   " Tilda."
+  ],
+  "answer": " Kira.",
+  "seen": false
+ },
+ {
+  "id": "hop1-32",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Dain links to Odessa."
+  ],
+  "query": "Dain reaches in one hops",
+  "candidates": [
+   " Dain.",
+   " Falk.",
+   " Fenn.",
+   " Ludo.",
+   " Odessa.",
+   " Wren."
+  ],
+  "answer": " Odessa.",
+  "seen": true
+ },
+ {
+  "id": "hop1-33",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Aster links to Hob."
+  ],
+  "query": "Aster reaches in one hops",
+  "candidates": [
+   " Alba.",
+   " Aster.",
+   " Hob.",
+   " Rosa.",
+   " Ulf.",
+   " Yara."
+  ],
+  "answer": " Hob.",
+  "seen": false
+ },
+ {
+  "id": "hop1-34",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Odessa links to Tilda."
+  ],
+  "query": "Odessa reaches in one hops",
+  "candidates": [
+   " Brin.",
+   " Kira.",
+   " Nils.",
+   " Odessa.",
+   " Quinn.",
+   " Tilda."
+  ],
+  "answer": " Tilda.",
+  "seen": true
+ },
+ {
+  "id": "hop1-35",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Brin links to Falk."
+  ],
+  "query": "Brin reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Brin.",
+   " Falk.",
+   " Fenn.",
+   " Rosa."
+  ],
+  "answer": " Falk.",
+  "seen": false
+ },
+ {
+  "id": "hop1-36",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Tilda links to Ulf."
+  ],
+  "query": "Tilda reaches in one hops",
+  "candidates": [
+   " Elif.",
+   " Kira.",
+   " Odessa.",
+   " Tilda.",
+   " Ulf.",
+   " Yara."
+  ],
+  "answer": " Ulf.",
+  "seen": true
+ },
+ {
+  "id": "hop1-37",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Kira links to Ilsa."
+  ],
+  "query": "Kira reaches in one hops",
+  "candidates": [
+   " Corda.",
+   " Dalen.",
+   " Elif.",
+   " Ilsa.",
+   " Kira.",
+   " Rosa."
+  ],
+  "answer": " Ilsa.",
+  "seen": false
+ },
+ {
+  "id": "hop1-38",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Elif links to Corda."
+  ],
+  "query": "Elif reaches in one hops",
+  "candidates": [
+   " Brin.",
+   " Corda.",
+   " Elif.",
+   " Falk.",
+   " Pell.",
+   " Yara."
+  ],
+  "answer": " Corda.",
+  "seen": true
+ },
+ {
+  "id": "hop1-39",
+  "task": "multihop",
+  "depth": 1,
+  "premises": [
+   "Ulf links to Falk."
+  ],
+  "query": "Ulf reaches in one hops",
+  "candidates": [
+   " Brin.",
+   " Elif.",
+   " Falk.",
+   " Ilsa.",
+   " Nils.",
+   " Ulf."
+  ],
+  "answer": " Falk.",
+  "seen": false
+ },
+ {
+  "id": "hop2-0",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Yara links to Nils.",
+   "Nils links to Dalen."
+  ],
+  "query": "Yara reaches in two hops",
+  "candidates": [
+   " Bram.",
+   " Corda.",
+   " Dalen.",
+   " Nils.",
+   " Ulf.",
+   " Yara."
+  ],
+  "answer": " Dalen.",
+  "seen": true
+ },
+ {
+  "id": "hop2-1",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Alba links to Corda.",
+   "Corda links to Yara."
+  ],
+  "query": "Alba reaches in two hops",
+  "candidates": [
+   " Alba.",
+   " Cleo.",
+   " Corda.",
+   " Dain.",
+   " Nils.",
+   " Yara."
+  ],
+  "answer": " Yara.",
+  "seen": false
+ },
+ {
+  "id": "hop2-2",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Tilda links to Aster.",
+   "Aster links to Quinn."
+  ],
+  "query": "Tilda reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Ludo.",
+   " Nils.",
+   " Odessa.",
+   " Quinn.",
+   " Tilda."
+  ],
+  "answer": " Quinn.",
+  "seen": true
+ },
+ {
+  "id": "hop2-3",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Ulf links to Odessa.",
+   "Odessa links to Ilsa."
+  ],
+  "query": "Ulf reaches in two hops",
+  "candidates": [
+   " Hob.",
+   " Ilsa.",
+   " Odessa.",
+   " Pell.",
+   " Tilda.",
+   " Ulf."
+  ],
+  "answer": " Ilsa.",
+  "seen": false
+ },
+ {
+  "id": "hop2-4",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Brin links to Fenn.",
+   "Fenn links to Aster."
+  ],
+  "query": "Brin reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Falk.",
+   " Fenn.",
+   " Hob.",
+   " Nils."
+  ],
+  "answer": " Aster.",
+  "seen": true
+ },
+ {
+  "id": "hop2-5",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Odessa links to Cleo.",
+   "Cleo links to Elif."
+  ],
+  "query": "Odessa reaches in two hops",
+  "candidates": [
+   " Cleo.",
+   " Dalen.",
+   " Elif.",
+   " Kira.",
+   " Odessa.",
+   " Tilda."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "hop2-6",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Odessa links to Pell.",
+   "Pell links to Alba."
+  ],
+  "query": "Odessa reaches in two hops",
+  "candidates": [
+   " Alba.",
+   " Falk.",
+   " Nils.",
+   " Odessa.",
+   " Pell.",
+   " Tilda."
+  ],
+  "answer": " Alba.",
+  "seen": true
+ },
+ {
+  "id": "hop2-7",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Ludo links to Pell.",
+   "Pell links to Kira."
+  ],
+  "query": "Ludo reaches in two hops",
+  "candidates": [
+   " Falk.",
+   " Kira.",
+   " Ludo.",
+   " Nils.",
+   " Pell.",
+   " Quinn."
+  ],
+  "answer": " Kira.",
+  "seen": false
+ },
+ {
+  "id": "hop2-8",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Rosa links to Ludo.",
+   "Ludo links to Quinn."
+  ],
+  "query": "Rosa reaches in two hops",
+  "candidates": [
+   " Alba.",
+   " Ludo.",
+   " Pell.",
+   " Quinn.",
+   " Rosa.",
+   " Wren."
+  ],
+  "answer": " Quinn.",
+  "seen": true
+ },
+ {
+  "id": "hop2-9",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Ulf links to Alba.",
+   "Alba links to Dalen."
+  ],
+  "query": "Ulf reaches in two hops",
+  "candidates": [
+   " Alba.",
+   " Corda.",
+   " Dalen.",
+   " Pell.",
+   " Tilda.",
+   " Ulf."
+  ],
+  "answer": " Dalen.",
+  "seen": false
+ },
+ {
+  "id": "hop2-10",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Fenn links to Aster.",
+   "Aster links to Kira."
+  ],
+  "query": "Fenn reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Cleo.",
+   " Dalen.",
+   " Fenn.",
+   " Kira.",
+   " Rosa."
+  ],
+  "answer": " Kira.",
+  "seen": true
+ },
+ {
+  "id": "hop2-11",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Alba links to Odessa.",
+   "Odessa links to Bram."
+  ],
+  "query": "Alba reaches in two hops",
+  "candidates": [
+   " Alba.",
+   " Bram.",
+   " Elif.",
+   " Falk.",
+   " Ilsa.",
+   " Odessa."
+  ],
+  "answer": " Bram.",
+  "seen": false
+ },
+ {
+  "id": "hop2-12",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Tilda links to Dalen.",
+   "Dalen links to Ludo."
+  ],
+  "query": "Tilda reaches in two hops",
+  "candidates": [
+   " Brin.",
+   " Dalen.",
+   " Elif.",
+   " Ludo.",
+   " Quinn.",
+   " Tilda."
+  ],
+  "answer": " Ludo.",
+  "seen": true
+ },
+ {
+  "id": "hop2-13",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Odessa links to Falk.",
+   "Falk links to Kira."
+  ],
+  "query": "Odessa reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Falk.",
+   " Kira.",
+   " Nils.",
+   " Odessa.",
+   " Pell."
+  ],
+  "answer": " Kira.",
+  "seen": false
+ },
+ {
+  "id": "hop2-14",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Quinn links to Wren.",
+   "Wren links to Corda."
+  ],
+  "query": "Quinn reaches in two hops",
+  "candidates": [
+   " Brin.",
+   " Corda.",
+   " Dalen.",
+   " Ludo.",
+   " Quinn.",
+   " Wren."
+  ],
+  "answer": " Corda.",
+  "seen": true
+ },
+ {
+  "id": "hop2-15",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Brin links to Alba.",
+   "Alba links to Pell."
+  ],
+  "query": "Brin reaches in two hops",
+  "candidates": [
+   " Alba.",
+   " Brin.",
+   " Ilsa.",
+   " Kira.",
+   " Pell.",
+   " Quinn."
+  ],
+  "answer": " Pell.",
+  "seen": false
+ },
+ {
+  "id": "hop2-16",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Dain links to Corda.",
+   "Corda links to Dalen."
+  ],
+  "query": "Dain reaches in two hops",
+  "candidates": [
+   " Cleo.",
+   " Corda.",
+   " Dain.",
+   " Dalen.",
+   " Ilsa.",
+   " Ludo."
+  ],
+  "answer": " Dalen.",
+  "seen": true
+ },
+ {
+  "id": "hop2-17",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Bram links to Wren.",
+   "Wren links to Fenn."
+  ],
+  "query": "Bram reaches in two hops",
+  "candidates": [
+   " Bram.",
+   " Corda.",
+   " Fenn.",
+   " Quinn.",
+   " Rosa.",
+   " Wren."
+  ],
+  "answer": " Fenn.",
+  "seen": false
+ },
+ {
+  "id": "hop2-18",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Bram links to Ilsa.",
+   "Ilsa links to Rosa."
+  ],
+  "query": "Bram reaches in two hops",
+  "candidates": [
+   " Alba.",
+   " Bram.",
+   " Dalen.",
+   " Falk.",
+   " Ilsa.",
+   " Rosa."
+  ],
+  "answer": " Rosa.",
+  "seen": true
+ },
+ {
+  "id": "hop2-19",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Aster links to Ludo.",
+   "Ludo links to Ilsa."
+  ],
+  "query": "Aster reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Dain.",
+   " Fenn.",
+   " Ilsa.",
+   " Ludo.",
+   " Yara."
+  ],
+  "answer": " Ilsa.",
+  "seen": false
+ },
+ {
+  "id": "hop2-20",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Nils links to Brin.",
+   "Brin links to Pell."
+  ],
+  "query": "Nils reaches in two hops",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Nils.",
+   " Pell.",
+   " Quinn.",
+   " Rosa."
+  ],
+  "answer": " Pell.",
+  "seen": true
+ },
+ {
+  "id": "hop2-21",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Ulf links to Bram.",
+   "Bram links to Tilda."
+  ],
+  "query": "Ulf reaches in two hops",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Elif.",
+   " Rosa.",
+   " Tilda.",
+   " Ulf."
+  ],
+  "answer": " Tilda.",
+  "seen": false
+ },
+ {
+  "id": "hop2-22",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Dain links to Hob.",
+   "Hob links to Fenn."
+  ],
+  "query": "Dain reaches in two hops",
+  "candidates": [
+   " Bram.",
+   " Dain.",
+   " Fenn.",
+   " Hob.",
+   " Wren.",
+   " Yara."
+  ],
+  "answer": " Fenn.",
+  "seen": true
+ },
+ {
+  "id": "hop2-23",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Cleo links to Alba.",
+   "Alba links to Kira."
+  ],
+  "query": "Cleo reaches in two hops",
+  "candidates": [
+   " Alba.",
+   " Cleo.",
+   " Falk.",
+   " Ilsa.",
+   " Kira.",
+   " Wren."
+  ],
+  "answer": " Kira.",
+  "seen": false
+ },
+ {
+  "id": "hop2-24",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Kira links to Ulf.",
+   "Ulf links to Cleo."
+  ],
+  "query": "Kira reaches in two hops",
+  "candidates": [
+   " Cleo.",
+   " Corda.",
+   " Dalen.",
+   " Ilsa.",
+   " Kira.",
+   " Ulf."
+  ],
+  "answer": " Cleo.",
+  "seen": true
+ },
+ {
+  "id": "hop2-25",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Aster links to Wren.",
+   "Wren links to Falk."
+  ],
+  "query": "Aster reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Cleo.",
+   " Falk.",
+   " Ilsa.",
+   " Wren."
+  ],
+  "answer": " Falk.",
+  "seen": false
+ },
+ {
+  "id": "hop2-26",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Odessa links to Yara.",
+   "Yara links to Kira."
+  ],
+  "query": "Odessa reaches in two hops",
+  "candidates": [
+   " Dain.",
+   " Ilsa.",
+   " Kira.",
+   " Nils.",
+   " Odessa.",
+   " Yara."
+  ],
+  "answer": " Kira.",
+  "seen": true
+ },
+ {
+  "id": "hop2-27",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Rosa links to Ludo.",
+   "Ludo links to Cleo."
+  ],
+  "query": "Rosa reaches in two hops",
+  "candidates": [
+   " Cleo.",
+   " Corda.",
+   " Dain.",
+   " Dalen.",
+   " Ludo.",
+   " Rosa."
+  ],
+  "answer": " Cleo.",
+  "seen": false
+ },
+ {
+  "id": "hop2-28",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Ulf links to Quinn.",
+   "Quinn links to Bram."
+  ],
+  "query": "Ulf reaches in two hops",
+  "candidates": [
+   " Bram.",
+   " Ilsa.",
+   " Nils.",
+   " Quinn.",
+   " Ulf.",
+   " Wren."
+  ],
+  "answer": " Bram.",
+  "seen": true
+ },
+ {
+  "id": "hop2-29",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Tilda links to Falk.",
+   "Falk links to Aster."
+  ],
+  "query": "Tilda reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Dain.",
+   " Falk.",
+   " Ilsa.",
+   " Quinn.",
+   " Tilda."
+  ],
+  "answer": " Aster.",
+  "seen": false
+ },
+ {
+  "id": "hop2-30",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Ilsa links to Dain.",
+   "Dain links to Yara."
+  ],
+  "query": "Ilsa reaches in two hops",
+  "candidates": [
+   " Corda.",
+   " Dain.",
+   " Fenn.",
+   " Ilsa.",
+   " Wren.",
+   " Yara."
+  ],
+  "answer": " Yara.",
+  "seen": true
+ },
+ {
+  "id": "hop2-31",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Tilda links to Bram.",
+   "Bram links to Ulf."
+  ],
+  "query": "Tilda reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Cleo.",
+   " Quinn.",
+   " Tilda.",
+   " Ulf."
+  ],
+  "answer": " Ulf.",
+  "seen": false
+ },
+ {
+  "id": "hop2-32",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Wren links to Dain.",
+   "Dain links to Aster."
+  ],
+  "query": "Wren reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Dain.",
+   " Dalen.",
+   " Falk.",
+   " Nils.",
+   " Wren."
+  ],
+  "answer": " Aster.",
+  "seen": true
+ },
+ {
+  "id": "hop2-33",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Tilda links to Dain.",
+   "Dain links to Ludo."
+  ],
+  "query": "Tilda reaches in two hops",
+  "candidates": [
+   " Dain.",
+   " Dalen.",
+   " Falk.",
+   " Ludo.",
+   " Tilda.",
+   " Wren."
+  ],
+  "answer": " Ludo.",
+  "seen": false
+ },
+ {
+  "id": "hop2-34",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Wren links to Dalen.",
+   "Dalen links to Ilsa."
+  ],
+  "query": "Wren reaches in two hops",
+  "candidates": [
+   " Dalen.",
+   " Elif.",
+   " Fenn.",
+   " Hob.",
+   " Ilsa.",
+   " Wren."
+  ],
+  "answer": " Ilsa.",
+  "seen": true
+ },
+ {
+  "id": "hop2-35",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Alba links to Corda.",
+   "Corda links to Dalen."
+  ],
+  "query": "Alba reaches in two hops",
+  "candidates": [
+   " Alba.",
+   " Corda.",
+   " Dalen.",
+   " Ilsa.",
+   " Pell.",
+   " Yara."
+  ],
+  "answer": " Dalen.",
+  "seen": false
+ },
+ {
+  "id": "hop2-36",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Alba links to Ilsa.",
+   "Ilsa links to Quinn."
+  ],
+  "query": "Alba reaches in two hops",
+  "candidates": [
+   " Alba.",
+   " Brin.",
+   " Ilsa.",
+   " Ludo.",
+   " Odessa.",
+   " Quinn."
+  ],
+  "answer": " Quinn.",
+  "seen": true
+ },
+ {
+  "id": "hop2-37",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Dalen links to Nils.",
+   "Nils links to Aster."
+  ],
+  "query": "Dalen reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Dain.",
+   " Dalen.",
+   " Elif.",
+   " Nils.",
+   " Ulf."
+  ],
+  "answer": " Aster.",
+  "seen": false
+ },
+ {
+  "id": "hop2-38",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Tilda links to Aster.",
+   "Aster links to Quinn."
+  ],
+  "query": "Tilda reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Fenn.",
+   " Nils.",
+   " Quinn.",
+   " Tilda.",
+   " Yara."
+  ],
+  "answer": " Quinn.",
+  "seen": true
+ },
+ {
+  "id": "hop2-39",
+  "task": "multihop",
+  "depth": 2,
+  "premises": [
+   "Brin links to Ilsa.",
+   "Ilsa links to Quinn."
+  ],
+  "query": "Brin reaches in two hops",
+  "candidates": [
+   " Brin.",
+   " Dalen.",
+   " Ilsa.",
+   " Quinn.",
+   " Rosa.",
+   " Yara."
+  ],
+  "answer": " Quinn.",
+  "seen": false
+ },
+ {
+  "id": "hop3-0",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Nils links to Brin.",
+   "Brin links to Tilda.",
+   "Tilda links to Wren."
+  ],
+  "query": "Nils reaches in three hops",
+  "candidates": [
+   " Brin.",
+   " Fenn.",
+   " Nils.",
+   " Quinn.",
+   " Tilda.",
+   " Wren."
+  ],
+  "answer": " Wren.",
+  "seen": true
+ },
+ {
+  "id": "hop3-1",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Alba links to Tilda.",
+   "Tilda links to Kira.",
+   "Kira links to Ludo."
+  ],
+  "query": "Alba reaches in three hops",
+  "candidates": [
+   " Alba.",
+   " Hob.",
+   " Kira.",
+   " Ludo.",
+   " Odessa.",
+   " Tilda."
+  ],
+  "answer": " Ludo.",
+  "seen": false
+ },
+ {
+  "id": "hop3-2",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Yara links to Bram.",
+   "Bram links to Pell.",
+   "Pell links to Cleo."
+  ],
+  "query": "Yara reaches in three hops",
+  "candidates": [
+   " Bram.",
+   " Cleo.",
+   " Dain.",
+   " Pell.",
+   " Quinn.",
+   " Yara."
+  ],
+  "answer": " Cleo.",
+  "seen": true
+ },
+ {
+  "id": "hop3-3",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Aster links to Pell.",
+   "Pell links to Hob.",
+   "Hob links to Alba."
+  ],
+  "query": "Aster reaches in three hops",
+  "candidates": [
+   " Alba.",
+   " Aster.",
+   " Cleo.",
+   " Hob.",
+   " Kira.",
+   " Pell."
+  ],
+  "answer": " Alba.",
+  "seen": false
+ },
+ {
+  "id": "hop3-4",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Ilsa links to Nils.",
+   "Nils links to Dain.",
+   "Dain links to Odessa."
+  ],
+  "query": "Ilsa reaches in three hops",
+  "candidates": [
+   " Dain.",
+   " Falk.",
+   " Ilsa.",
+   " Nils.",
+   " Odessa.",
+   " Ulf."
+  ],
+  "answer": " Odessa.",
+  "seen": true
+ },
+ {
+  "id": "hop3-5",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Elif links to Quinn.",
+   "Quinn links to Rosa.",
+   "Rosa links to Hob."
+  ],
+  "query": "Elif reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Elif.",
+   " Hob.",
+   " Ludo.",
+   " Quinn.",
+   " Rosa."
+  ],
+  "answer": " Hob.",
+  "seen": false
+ },
+ {
+  "id": "hop3-6",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Aster links to Falk.",
+   "Falk links to Elif.",
+   "Elif links to Odessa."
+  ],
+  "query": "Aster reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Elif.",
+   " Falk.",
+   " Nils.",
+   " Odessa."
+  ],
+  "answer": " Odessa.",
+  "seen": true
+ },
+ {
+  "id": "hop3-7",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Cleo links to Nils.",
+   "Nils links to Odessa.",
+   "Odessa links to Ilsa."
+  ],
+  "query": "Cleo reaches in three hops",
+  "candidates": [
+   " Cleo.",
+   " Corda.",
+   " Ilsa.",
+   " Nils.",
+   " Odessa.",
+   " Pell."
+  ],
+  "answer": " Ilsa.",
+  "seen": false
+ },
+ {
+  "id": "hop3-8",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Fenn links to Pell.",
+   "Pell links to Ilsa.",
+   "Ilsa links to Tilda."
+  ],
+  "query": "Fenn reaches in three hops",
+  "candidates": [
+   " Dalen.",
+   " Fenn.",
+   " Hob.",
+   " Ilsa.",
+   " Pell.",
+   " Tilda."
+  ],
+  "answer": " Tilda.",
+  "seen": true
+ },
+ {
+  "id": "hop3-9",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Quinn links to Brin.",
+   "Brin links to Fenn.",
+   "Fenn links to Elif."
+  ],
+  "query": "Quinn reaches in three hops",
+  "candidates": [
+   " Brin.",
+   " Cleo.",
+   " Elif.",
+   " Fenn.",
+   " Quinn.",
+   " Wren."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "hop3-10",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Dalen links to Ilsa.",
+   "Ilsa links to Alba.",
+   "Alba links to Nils."
+  ],
+  "query": "Dalen reaches in three hops",
+  "candidates": [
+   " Alba.",
+   " Dalen.",
+   " Elif.",
+   " Ilsa.",
+   " Nils.",
+   " Yara."
+  ],
+  "answer": " Nils.",
+  "seen": true
+ },
+ {
+  "id": "hop3-11",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Alba links to Aster.",
+   "Aster links to Pell.",
+   "Pell links to Elif."
+  ],
+  "query": "Alba reaches in three hops",
+  "candidates": [
+   " Alba.",
+   " Aster.",
+   " Corda.",
+   " Elif.",
+   " Nils.",
+   " Pell."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "hop3-12",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Yara links to Corda.",
+   "Corda links to Hob.",
+   "Hob links to Pell."
+  ],
+  "query": "Yara reaches in three hops",
+  "candidates": [
+   " Corda.",
+   " Hob.",
+   " Kira.",
+   " Pell.",
+   " Ulf.",
+   " Yara."
+  ],
+  "answer": " Pell.",
+  "seen": true
+ },
+ {
+  "id": "hop3-13",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Corda links to Tilda.",
+   "Tilda links to Bram.",
+   "Bram links to Quinn."
+  ],
+  "query": "Corda reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Corda.",
+   " Nils.",
+   " Quinn.",
+   " Tilda."
+  ],
+  "answer": " Quinn.",
+  "seen": false
+ },
+ {
+  "id": "hop3-14",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Elif links to Falk.",
+   "Falk links to Corda.",
+   "Corda links to Tilda."
+  ],
+  "query": "Elif reaches in three hops",
+  "candidates": [
+   " Corda.",
+   " Dain.",
+   " Elif.",
+   " Falk.",
+   " Ludo.",
+   " Tilda."
+  ],
+  "answer": " Tilda.",
+  "seen": true
+ },
+ {
+  "id": "hop3-15",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Dalen links to Bram.",
+   "Bram links to Elif.",
+   "Elif links to Tilda."
+  ],
+  "query": "Dalen reaches in three hops",
+  "candidates": [
+   " Bram.",
+   " Dalen.",
+   " Elif.",
+   " Pell.",
+   " Quinn.",
+   " Tilda."
+  ],
+  "answer": " Tilda.",
+  "seen": false
+ },
+ {
+  "id": "hop3-16",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Kira links to Aster.",
+   "Aster links to Dalen.",
+   "Dalen links to Dain."
+  ],
+  "query": "Kira reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Dain.",
+   " Dalen.",
+   " Hob.",
+   " Kira.",
+   " Rosa."
+  ],
+  "answer": " Dain.",
+  "seen": true
+ },
+ {
+  "id": "hop3-17",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Kira links to Ludo.",
+   "Ludo links to Wren.",
+   "Wren links to Corda."
+  ],
+  "query": "Kira reaches in three hops",
+  "candidates": [
+   " Cleo.",
+   " Corda.",
+   " Elif.",
+   " Kira.",
+   " Ludo.",
+   " Wren."
+  ],
+  "answer": " Corda.",
+  "seen": false
+ },
+ {
+  "id": "hop3-18",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Dalen links to Pell.",
+   "Pell links to Fenn.",
+   "Fenn links to Alba."
+  ],
+  "query": "Dalen reaches in three hops",
+  "candidates": [
+   " Alba.",
+   " Dalen.",
+   " Fenn.",
+   " Odessa.",
+   " Pell.",
+   " Tilda."
+  ],
+  "answer": " Alba.",
+  "seen": true
+ },
+ {
+  "id": "hop3-19",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Ilsa links to Quinn.",
+   "Quinn links to Nils.",
+   "Nils links to Elif."
+  ],
+  "query": "Ilsa reaches in three hops",
+  "candidates": [
+   " Alba.",
+   " Elif.",
+   " Ilsa.",
+   " Nils.",
+   " Odessa.",
+   " Quinn."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "hop3-20",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Elif links to Falk.",
+   "Falk links to Corda.",
+   "Corda links to Tilda."
+  ],
+  "query": "Elif reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Elif.",
+   " Falk.",
+   " Tilda.",
+   " Ulf."
+  ],
+  "answer": " Tilda.",
+  "seen": true
+ },
+ {
+  "id": "hop3-21",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Ulf links to Alba.",
+   "Alba links to Corda.",
+   "Corda links to Nils."
+  ],
+  "query": "Ulf reaches in three hops",
+  "candidates": [
+   " Alba.",
+   " Aster.",
+   " Corda.",
+   " Nils.",
+   " Pell.",
+   " Ulf."
+  ],
+  "answer": " Nils.",
+  "seen": false
+ },
+ {
+  "id": "hop3-22",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Ludo links to Fenn.",
+   "Fenn links to Kira.",
+   "Kira links to Nils."
+  ],
+  "query": "Ludo reaches in three hops",
+  "candidates": [
+   " Alba.",
+   " Fenn.",
+   " Ilsa.",
+   " Kira.",
+   " Ludo.",
+   " Nils."
+  ],
+  "answer": " Nils.",
+  "seen": true
+ },
+ {
+  "id": "hop3-23",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Odessa links to Dalen.",
+   "Dalen links to Alba.",
+   "Alba links to Ludo."
+  ],
+  "query": "Odessa reaches in three hops",
+  "candidates": [
+   " Alba.",
+   " Dalen.",
+   " Falk.",
+   " Ilsa.",
+   " Ludo.",
+   " Odessa."
+  ],
+  "answer": " Ludo.",
+  "seen": false
+ },
+ {
+  "id": "hop3-24",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Tilda links to Yara.",
+   "Yara links to Hob.",
+   "Hob links to Ilsa."
+  ],
+  "query": "Tilda reaches in three hops",
+  "candidates": [
+   " Hob.",
+   " Ilsa.",
+   " Quinn.",
+   " Tilda.",
+   " Wren.",
+   " Yara."
+  ],
+  "answer": " Ilsa.",
+  "seen": true
+ },
+ {
+  "id": "hop3-25",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Ilsa links to Odessa.",
+   "Odessa links to Aster.",
+   "Aster links to Cleo."
+  ],
+  "query": "Ilsa reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Cleo.",
+   " Ilsa.",
+   " Nils.",
+   " Odessa.",
+   " Ulf."
+  ],
+  "answer": " Cleo.",
+  "seen": false
+ },
+ {
+  "id": "hop3-26",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Dain links to Alba.",
+   "Alba links to Brin.",
+   "Brin links to Kira."
+  ],
+  "query": "Dain reaches in three hops",
+  "candidates": [
+   " Alba.",
+   " Brin.",
+   " Corda.",
+   " Dain.",
+   " Kira.",
+   " Tilda."
+  ],
+  "answer": " Kira.",
+  "seen": true
+ },
+ {
+  "id": "hop3-27",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Tilda links to Ludo.",
+   "Ludo links to Falk.",
+   "Falk links to Ulf."
+  ],
+  "query": "Tilda reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Elif.",
+   " Falk.",
+   " Ludo.",
+   " Tilda.",
+   " Ulf."
+  ],
+  "answer": " Ulf.",
+  "seen": false
+ },
+ {
+  "id": "hop3-28",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Bram links to Corda.",
+   "Corda links to Odessa.",
+   "Odessa links to Falk."
+  ],
+  "query": "Bram reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Corda.",
+   " Falk.",
+   " Odessa.",
+   " Wren."
+  ],
+  "answer": " Falk.",
+  "seen": true
+ },
+ {
+  "id": "hop3-29",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Aster links to Brin.",
+   "Brin links to Odessa.",
+   "Odessa links to Corda."
+  ],
+  "query": "Aster reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Fenn.",
+   " Odessa.",
+   " Rosa."
+  ],
+  "answer": " Corda.",
+  "seen": false
+ },
+ {
+  "id": "hop3-30",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Pell links to Falk.",
+   "Falk links to Dalen.",
+   "Dalen links to Rosa."
+  ],
+  "query": "Pell reaches in three hops",
+  "candidates": [
+   " Dalen.",
+   " Falk.",
+   " Fenn.",
+   " Ludo.",
+   " Pell.",
+   " Rosa."
+  ],
+  "answer": " Rosa.",
+  "seen": true
+ },
+ {
+  "id": "hop3-31",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Nils links to Bram.",
+   "Bram links to Odessa.",
+   "Odessa links to Dalen."
+  ],
+  "query": "Nils reaches in three hops",
+  "candidates": [
+   " Bram.",
+   " Cleo.",
+   " Dalen.",
+   " Nils.",
+   " Odessa.",
+   " Quinn."
+  ],
+  "answer": " Dalen.",
+  "seen": false
+ },
+ {
+  "id": "hop3-32",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Nils links to Ludo.",
+   "Ludo links to Rosa.",
+   "Rosa links to Fenn."
+  ],
+  "query": "Nils reaches in three hops",
+  "candidates": [
+   " Alba.",
+   " Fenn.",
+   " Ludo.",
+   " Nils.",
+   " Odessa.",
+   " Rosa."
+  ],
+  "answer": " Fenn.",
+  "seen": true
+ },
+ {
+  "id": "hop3-33",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Wren links to Corda.",
+   "Corda links to Cleo.",
+   "Cleo links to Tilda."
+  ],
+  "query": "Wren reaches in three hops",
+  "candidates": [
+   " Cleo.",
+   " Corda.",
+   " Fenn.",
+   " Ludo.",
+   " Tilda.",
+   " Wren."
+  ],
+  "answer": " Tilda.",
+  "seen": false
+ },
+ {
+  "id": "hop3-34",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Pell links to Dain.",
+   "Dain links to Hob.",
+   "Hob links to Ilsa."
+  ],
+  "query": "Pell reaches in three hops",
+  "candidates": [
+   " Alba.",
+   " Dain.",
+   " Dalen.",
+   " Hob.",
+   " Ilsa.",
+   " Pell."
+  ],
+  "answer": " Ilsa.",
+  "seen": true
+ },
+ {
+  "id": "hop3-35",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Elif links to Hob.",
+   "Hob links to Ilsa.",
+   "Ilsa links to Quinn."
+  ],
+  "query": "Elif reaches in three hops",
+  "candidates": [
+   " Cleo.",
+   " Elif.",
+   " Hob.",
+   " Ilsa.",
+   " Nils.",
+   " Quinn."
+  ],
+  "answer": " Quinn.",
+  "seen": false
+ },
+ {
+  "id": "hop3-36",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Yara links to Falk.",
+   "Falk links to Quinn.",
+   "Quinn links to Brin."
+  ],
+  "query": "Yara reaches in three hops",
+  "candidates": [
+   " Bram.",
+   " Brin.",
+   " Falk.",
+   " Quinn.",
+   " Wren.",
+   " Yara."
+  ],
+  "answer": " Brin.",
+  "seen": true
+ },
+ {
+  "id": "hop3-37",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Ludo links to Dain.",
+   "Dain links to Corda.",
+   "Corda links to Hob."
+  ],
+  "query": "Ludo reaches in three hops",
+  "candidates": [
+   " Cleo.",
+   " Corda.",
+   " Dain.",
+   " Hob.",
+   " Ludo.",
+   " Tilda."
+  ],
+  "answer": " Hob.",
+  "seen": false
+ },
+ {
+  "id": "hop3-38",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Pell links to Dain.",
+   "Dain links to Hob.",
+   "Hob links to Ilsa."
+  ],
+  "query": "Pell reaches in three hops",
+  "candidates": [
+   " Bram.",
+   " Dain.",
+   " Hob.",
+   " Ilsa.",
+   " Pell.",
+   " Rosa."
+  ],
+  "answer": " Ilsa.",
+  "seen": true
+ },
+ {
+  "id": "hop3-39",
+  "task": "multihop",
+  "depth": 3,
+  "premises": [
+   "Dalen links to Wren.",
+   "Wren links to Bram.",
+   "Bram links to Corda."
+  ],
+  "query": "Dalen reaches in three hops",
+  "candidates": [
+   " Bram.",
+   " Cleo.",
+   " Corda.",
+   " Dalen.",
+   " Ilsa.",
+   " Wren."
+  ],
+  "answer": " Corda.",
+  "seen": false
+ },
+ {
+  "id": "hop4-0",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Kira links to Bram.",
+   "Bram links to Falk.",
+   "Falk links to Quinn.",
+   "Quinn links to Odessa."
+  ],
+  "query": "Kira reaches in four hops",
+  "candidates": [
+   " Bram.",
+   " Falk.",
+   " Hob.",
+   " Kira.",
+   " Odessa.",
+   " Quinn."
+  ],
+  "answer": " Odessa.",
+  "seen": true
+ },
+ {
+  "id": "hop4-1",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Cleo links to Falk.",
+   "Falk links to Fenn.",
+   "Fenn links to Hob.",
+   "Hob links to Rosa."
+  ],
+  "query": "Cleo reaches in four hops",
+  "candidates": [
+   " Cleo.",
+   " Falk.",
+   " Fenn.",
+   " Hob.",
+   " Nils.",
+   " Rosa."
+  ],
+  "answer": " Rosa.",
+  "seen": false
+ },
+ {
+  "id": "hop4-2",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Alba links to Yara.",
+   "Yara links to Tilda.",
+   "Tilda links to Dain.",
+   "Dain links to Quinn."
+  ],
+  "query": "Alba reaches in four hops",
+  "candidates": [
+   " Alba.",
+   " Dain.",
+   " Kira.",
+   " Quinn.",
+   " Tilda.",
+   " Yara."
+  ],
+  "answer": " Quinn.",
+  "seen": true
+ },
+ {
+  "id": "hop4-3",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Corda links to Ludo.",
+   "Ludo links to Yara.",
+   "Yara links to Brin.",
+   "Brin links to Ilsa."
+  ],
+  "query": "Corda reaches in four hops",
+  "candidates": [
+   " Brin.",
+   " Corda.",
+   " Falk.",
+   " Ilsa.",
+   " Ludo.",
+   " Yara."
+  ],
+  "answer": " Ilsa.",
+  "seen": false
+ },
+ {
+  "id": "hop4-4",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Hob links to Ulf.",
+   "Ulf links to Ilsa.",
+   "Ilsa links to Brin.",
+   "Brin links to Dain."
+  ],
+  "query": "Hob reaches in four hops",
+  "candidates": [
+   " Brin.",
+   " Dain.",
+   " Hob.",
+   " Ilsa.",
+   " Pell.",
+   " Ulf."
+  ],
+  "answer": " Dain.",
+  "seen": true
+ },
+ {
+  "id": "hop4-5",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Cleo links to Kira.",
+   "Kira links to Nils.",
+   "Nils links to Odessa.",
+   "Odessa links to Falk."
+  ],
+  "query": "Cleo reaches in four hops",
+  "candidates": [
+   " Cleo.",
+   " Falk.",
+   " Kira.",
+   " Nils.",
+   " Odessa.",
+   " Quinn."
+  ],
+  "answer": " Falk.",
+  "seen": false
+ },
+ {
+  "id": "hop4-6",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Dalen links to Nils.",
+   "Nils links to Rosa.",
+   "Rosa links to Corda.",
+   "Corda links to Brin."
+  ],
+  "query": "Dalen reaches in four hops",
+  "candidates": [
+   " Brin.",
+   " Corda.",
+   " Dalen.",
+   " Nils.",
+   " Pell.",
+   " Rosa."
+  ],
+  "answer": " Brin.",
+  "seen": true
+ },
+ {
+  "id": "hop4-7",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Corda links to Quinn.",
+   "Quinn links to Dain.",
+   "Dain links to Kira.",
+   "Kira links to Odessa."
+  ],
+  "query": "Corda reaches in four hops",
+  "candidates": [
+   " Corda.",
+   " Dain.",
+   " Falk.",
+   " Kira.",
+   " Odessa.",
+   " Quinn."
+  ],
+  "answer": " Odessa.",
+  "seen": false
+ },
+ {
+  "id": "hop4-8",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Bram links to Odessa.",
+   "Odessa links to Hob.",
+   "Hob links to Dain.",
+   "Dain links to Falk."
+  ],
+  "query": "Bram reaches in four hops",
+  "candidates": [
+   " Bram.",
+   " Dain.",
+   " Falk.",
+   " Hob.",
+   " Kira.",
+   " Odessa."
+  ],
+  "answer": " Falk.",
+  "seen": true
+ },
+ {
+  "id": "hop4-9",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Hob links to Fenn.",
+   "Fenn links to Rosa.",
+   "Rosa links to Quinn.",
+   "Quinn links to Ilsa."
+  ],
+  "query": "Hob reaches in four hops",
+  "candidates": [
+   " Corda.",
+   " Fenn.",
+   " Hob.",
+   " Ilsa.",
+   " Quinn.",
+   " Rosa."
+  ],
+  "answer": " Ilsa.",
+  "seen": false
+ },
+ {
+  "id": "hop4-10",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Ludo links to Nils.",
+   "Nils links to Alba.",
+   "Alba links to Yara.",
+   "Yara links to Elif."
+  ],
+  "query": "Ludo reaches in four hops",
+  "candidates": [
+   " Alba.",
+   " Dain.",
+   " Elif.",
+   " Ludo.",
+   " Nils.",
+   " Yara."
+  ],
+  "answer": " Elif.",
+  "seen": true
+ },
+ {
+  "id": "hop4-11",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Brin links to Ulf.",
+   "Ulf links to Tilda.",
+   "Tilda links to Rosa.",
+   "Rosa links to Elif."
+  ],
+  "query": "Brin reaches in four hops",
+  "candidates": [
+   " Brin.",
+   " Elif.",
+   " Pell.",
+   " Rosa.",
+   " Tilda.",
+   " Ulf."
+  ],
+  "answer": " Elif.",
+  "seen": false
+ },
+ {
+  "id": "hop4-12",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Nils links to Hob.",
+   "Hob links to Kira.",
+   "Kira links to Dalen.",
+   "Dalen links to Ilsa."
+  ],
+  "query": "Nils reaches in four hops",
+  "candidates": [
+   " Dalen.",
+   " Hob.",
+   " Ilsa.",
+   " Kira.",
+   " Nils.",
+   " Yara."
+  ],
+  "answer": " Ilsa.",
+  "seen": true
+ },
+ {
+  "id": "hop4-13",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Rosa links to Alba.",
+   "Alba links to Bram.",
+   "Bram links to Wren.",
+   "Wren links to Dain."
+  ],
+  "query": "Rosa reaches in four hops",
+  "candidates": [
+   " Alba.",
+   " Bram.",
+   " Dain.",
+   " Ludo.",
+   " Rosa.",
+   " Wren."
+  ],
+  "answer": " Dain.",
+  "seen": false
+ },
+ {
+  "id": "hop4-14",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Nils links to Elif.",
+   "Elif links to Alba.",
+   "Alba links to Dalen.",
+   "Dalen links to Falk."
+  ],
+  "query": "Nils reaches in four hops",
+  "candidates": [
+   " Alba.",
+   " Dalen.",
+   " Elif.",
+   " Falk.",
+   " Ludo.",
+   " Nils."
+  ],
+  "answer": " Falk.",
+  "seen": true
+ },
+ {
+  "id": "hop4-15",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Ludo links to Dain.",
+   "Dain links to Hob.",
+   "Hob links to Wren.",
+   "Wren links to Ulf."
+  ],
+  "query": "Ludo reaches in four hops",
+  "candidates": [
+   " Dain.",
+   " Hob.",
+   " Ludo.",
+   " Pell.",
+   " Ulf.",
+   " Wren."
+  ],
+  "answer": " Ulf.",
+  "seen": false
+ },
+ {
+  "id": "hop4-16",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Ulf links to Ilsa.",
+   "Ilsa links to Tilda.",
+   "Tilda links to Dain.",
+   "Dain links to Elif."
+  ],
+  "query": "Ulf reaches in four hops",
+  "candidates": [
+   " Corda.",
+   " Dain.",
+   " Elif.",
+   " Ilsa.",
+   " Tilda.",
+   " Ulf."
+  ],
+  "answer": " Elif.",
+  "seen": true
+ },
+ {
+  "id": "hop4-17",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Rosa links to Yara.",
+   "Yara links to Ilsa.",
+   "Ilsa links to Aster.",
+   "Aster links to Bram."
+  ],
+  "query": "Rosa reaches in four hops",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Ilsa.",
+   " Ludo.",
+   " Rosa.",
+   " Yara."
+  ],
+  "answer": " Bram.",
+  "seen": false
+ },
+ {
+  "id": "hop4-18",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Wren links to Tilda.",
+   "Tilda links to Pell.",
+   "Pell links to Brin.",
+   "Brin links to Yara."
+  ],
+  "query": "Wren reaches in four hops",
+  "candidates": [
+   " Brin.",
+   " Fenn.",
+   " Pell.",
+   " Tilda.",
+   " Wren.",
+   " Yara."
+  ],
+  "answer": " Yara.",
+  "seen": true
+ },
+ {
+  "id": "hop4-19",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Ludo links to Elif.",
+   "Elif links to Falk.",
+   "Falk links to Wren.",
+   "Wren links to Aster."
+  ],
+  "query": "Ludo reaches in four hops",
+  "candidates": [
+   " Aster.",
+   " Elif.",
+   " Falk.",
+   " Hob.",
+   " Ludo.",
+   " Wren."
+  ],
+  "answer": " Aster.",
+  "seen": false
+ },
+ {
+  "id": "hop4-20",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Nils links to Rosa.",
+   "Rosa links to Hob.",
+   "Hob links to Kira.",
+   "Kira links to Fenn."
+  ],
+  "query": "Nils reaches in four hops",
+  "candidates": [
+   " Fenn.",
+   " Hob.",
+   " Kira.",
+   " Nils.",
+   " Rosa.",
+   " Yara."
+  ],
+  "answer": " Fenn.",
+  "seen": true
+ },
+ {
+  "id": "hop4-21",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Alba links to Dain.",
+   "Dain links to Rosa.",
+   "Rosa links to Brin.",
+   "Brin links to Falk."
+  ],
+  "query": "Alba reaches in four hops",
+  "candidates": [
+   " Alba.",
+   " Brin.",
+   " Dain.",
+   " Falk.",
+   " Rosa.",
+   " Wren."
+  ],
+  "answer": " Falk.",
+  "seen": false
+ },
+ {
+  "id": "hop4-22",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Hob links to Pell.",
+   "Pell links to Cleo.",
+   "Cleo links to Elif.",
+   "Elif links to Nils."
+  ],
+  "query": "Hob reaches in four hops",
+  "candidates": [
+   " Alba.",
+   " Cleo.",
+   " Elif.",
+   " Hob.",
+   " Nils.",
+   " Pell."
+  ],
+  "answer": " Nils.",
+  "seen": true
+ },
+ {
+  "id": "hop4-23",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Ulf links to Brin.",
+   "Brin links to Cleo.",
+   "Cleo links to Pell.",
+   "Pell links to Aster."
+  ],
+  "query": "Ulf reaches in four hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Cleo.",
+   " Falk.",
+   " Pell.",
+   " Ulf."
+  ],
+  "answer": " Aster.",
+  "seen": false
+ },
+ {
+  "id": "hop4-24",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Yara links to Brin.",
+   "Brin links to Hob.",
+   "Hob links to Ludo.",
+   "Ludo links to Kira."
+  ],
+  "query": "Yara reaches in four hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Hob.",
+   " Kira.",
+   " Ludo.",
+   " Yara."
+  ],
+  "answer": " Kira.",
+  "seen": true
+ },
+ {
+  "id": "hop4-25",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Wren links to Yara.",
+   "Yara links to Pell.",
+   "Pell links to Dain.",
+   "Dain links to Corda."
+  ],
+  "query": "Wren reaches in four hops",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Dain.",
+   " Pell.",
+   " Wren.",
+   " Yara."
+  ],
+  "answer": " Corda.",
+  "seen": false
+ },
+ {
+  "id": "hop4-26",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Dain links to Rosa.",
+   "Rosa links to Cleo.",
+   "Cleo links to Nils.",
+   "Nils links to Pell."
+  ],
+  "query": "Dain reaches in four hops",
+  "candidates": [
+   " Cleo.",
+   " Dain.",
+   " Nils.",
+   " Odessa.",
+   " Pell.",
+   " Rosa."
+  ],
+  "answer": " Pell.",
+  "seen": true
+ },
+ {
+  "id": "hop4-27",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Ilsa links to Quinn.",
+   "Quinn links to Tilda.",
+   "Tilda links to Corda.",
+   "Corda links to Odessa."
+  ],
+  "query": "Ilsa reaches in four hops",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Ilsa.",
+   " Odessa.",
+   " Quinn.",
+   " Tilda."
+  ],
+  "answer": " Odessa.",
+  "seen": false
+ },
+ {
+  "id": "hop4-28",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Ludo links to Nils.",
+   "Nils links to Dalen.",
+   "Dalen links to Fenn.",
+   "Fenn links to Ulf."
+  ],
+  "query": "Ludo reaches in four hops",
+  "candidates": [
+   " Dalen.",
+   " Fenn.",
+   " Ludo.",
+   " Nils.",
+   " Quinn.",
+   " Ulf."
+  ],
+  "answer": " Ulf.",
+  "seen": true
+ },
+ {
+  "id": "hop4-29",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Ilsa links to Dain.",
+   "Dain links to Hob.",
+   "Hob links to Ulf.",
+   "Ulf links to Yara."
+  ],
+  "query": "Ilsa reaches in four hops",
+  "candidates": [
+   " Dain.",
+   " Hob.",
+   " Ilsa.",
+   " Pell.",
+   " Ulf.",
+   " Yara."
+  ],
+  "answer": " Yara.",
+  "seen": false
+ },
+ {
+  "id": "hop4-30",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Alba links to Corda.",
+   "Corda links to Ilsa.",
+   "Ilsa links to Dain.",
+   "Dain links to Nils."
+  ],
+  "query": "Alba reaches in four hops",
+  "candidates": [
+   " Alba.",
+   " Corda.",
+   " Dain.",
+   " Ilsa.",
+   " Ludo.",
+   " Nils."
+  ],
+  "answer": " Nils.",
+  "seen": true
+ },
+ {
+  "id": "hop4-31",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Alba links to Ilsa.",
+   "Ilsa links to Nils.",
+   "Nils links to Yara.",
+   "Yara links to Dain."
+  ],
+  "query": "Alba reaches in four hops",
+  "candidates": [
+   " Alba.",
+   " Cleo.",
+   " Dain.",
+   " Ilsa.",
+   " Nils.",
+   " Yara."
+  ],
+  "answer": " Dain.",
+  "seen": false
+ },
+ {
+  "id": "hop4-32",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Fenn links to Falk.",
+   "Falk links to Yara.",
+   "Yara links to Corda.",
+   "Corda links to Dalen."
+  ],
+  "query": "Fenn reaches in four hops",
+  "candidates": [
+   " Corda.",
+   " Dalen.",
+   " Falk.",
+   " Fenn.",
+   " Kira.",
+   " Yara."
+  ],
+  "answer": " Dalen.",
+  "seen": true
+ },
+ {
+  "id": "hop4-33",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Nils links to Aster.",
+   "Aster links to Bram.",
+   "Bram links to Tilda.",
+   "Tilda links to Wren."
+  ],
+  "query": "Nils reaches in four hops",
+  "candidates": [
+   " Aster.",
+   " Bram.",
+   " Ilsa.",
+   " Nils.",
+   " Tilda.",
+   " Wren."
+  ],
+  "answer": " Wren.",
+  "seen": false
+ },
+ {
+  "id": "hop4-34",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Pell links to Odessa.",
+   "Odessa links to Cleo.",
+   "Cleo links to Fenn.",
+   "Fenn links to Dain."
+  ],
+  "query": "Pell reaches in four hops",
+  "candidates": [
+   " Cleo.",
+   " Dain.",
+   " Fenn.",
+   " Kira.",
+   " Odessa.",
+   " Pell."
+  ],
+  "answer": " Dain.",
+  "seen": true
+ },
+ {
+  "id": "hop4-35",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Alba links to Nils.",
+   "Nils links to Cleo.",
+   "Cleo links to Bram.",
+   "Bram links to Aster."
+  ],
+  "query": "Alba reaches in four hops",
+  "candidates": [
+   " Alba.",
+   " Aster.",
+   " Bram.",
+   " Cleo.",
+   " Dalen.",
+   " Nils."
+  ],
+  "answer": " Aster.",
+  "seen": false
+ },
+ {
+  "id": "hop4-36",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Cleo links to Corda.",
+   "Corda links to Dain.",
+   "Dain links to Ludo.",
+   "Ludo links to Wren."
+  ],
+  "query": "Cleo reaches in four hops",
+  "candidates": [
+   " Cleo.",
+   " Corda.",
+   " Dain.",
+   " Ludo.",
+   " Ulf.",
+   " Wren."
+  ],
+  "answer": " Wren.",
+  "seen": true
+ },
+ {
+  "id": "hop4-37",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Kira links to Quinn.",
+   "Quinn links to Odessa.",
+   "Odessa links to Brin.",
+   "Brin links to Hob."
+  ],
+  "query": "Kira reaches in four hops",
+  "candidates": [
+   " Brin.",
+   " Cleo.",
+   " Hob.",
+   " Kira.",
+   " Odessa.",
+   " Quinn."
+  ],
+  "answer": " Hob.",
+  "seen": false
+ },
+ {
+  "id": "hop4-38",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Aster links to Corda.",
+   "Corda links to Dain.",
+   "Dain links to Odessa.",
+   "Odessa links to Hob."
+  ],
+  "query": "Aster reaches in four hops",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Dain.",
+   " Hob.",
+   " Kira.",
+   " Odessa."
+  ],
+  "answer": " Hob.",
+  "seen": true
+ },
+ {
+  "id": "hop4-39",
+  "task": "multihop",
+  "depth": 4,
+  "premises": [
+   "Quinn links to Nils.",
+   "Nils links to Aster.",
+   "Aster links to Ludo.",
+   "Ludo links to Rosa."
+  ],
+  "query": "Quinn reaches in four hops",
+  "candidates": [
+   " Aster.",
+   " Cleo.",
+   " Ludo.",
+   " Nils.",
+   " Quinn.",
+   " Rosa."
+  ],
+  "answer": " Rosa.",
+  "seen": false
+ }
+]

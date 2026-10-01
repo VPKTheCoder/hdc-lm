@@ -1,0 +1,14 @@
+# Shared evaluation + data settings for the v0.2 ablation suite.
+evaluation:
+  batch_size: 32
+  reasoning_depths: [1, 2, 3, 4]
+  multiple_seeds: 3
+  seeds: [42, 43, 44]
+
+data:
+  synthetic_dir: data/synthetic
+  synthetic_seed: 42
+  relational_train: 500
+  compositional_train: 500
+  sequence_train: 300
+  multihop_chains: 400
