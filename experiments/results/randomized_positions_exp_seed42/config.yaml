@@ -1,0 +1,46 @@
+data:
+  synthetic_dir: data/synthetic
+  synthetic_seed: 42
+  validation_split: 0.1
+evaluation:
+  batch_size: 32
+  multiple_seeds: 3
+  reasoning_depths:
+  - 1
+  - 2
+  - 3
+  - 4
+experiment:
+  ablation: randomized_positions
+  name: randomized_positions_exp
+  seed: 42
+model:
+  ablations:
+    fixed_decay: null
+    frozen_embeddings: false
+    no_binding: false
+    no_permutation: false
+    no_recurrence: false
+    randomized_positions: true
+  binding: elementwise
+  bundling: sum
+  context_length: 128
+  dimension: 128
+  dropout: 0.0
+  memory_size: 256
+  num_layers: 2
+  positional_encoding: permutation
+  reasoning_steps: 1
+  type: hdc
+system:
+  device: auto
+  precision: fp32
+training:
+  batch_size: 16
+  checkpoint_interval: 400
+  eval_interval: 100
+  learning_rate: 0.002
+  max_grad_norm: 1.0
+  max_steps: 400
+  seed: 42
+  weight_decay: 0.01

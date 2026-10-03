@@ -1,0 +1,29 @@
+{
+ "experiment": "fixed_decay_05_exp",
+ "architecture": "hdc",
+ "ablation": "fixed_decay_05",
+ "seed": 43,
+ "parameters": 147458,
+ "trainable_parameters": 147456,
+ "training_tokens": 819200,
+ "training_time": 66.9,
+ "tokens_per_second": 12249.0,
+ "validation_loss": 0.6851,
+ "perplexity": 1.98,
+ "accuracy": 0.1375,
+ "seen_accuracy": 0.18333333333333332,
+ "unseen_accuracy": 0.11,
+ "one_hop_accuracy": 0.13701431492842536,
+ "two_hop_accuracy": 0.12,
+ "three_hop_accuracy": 0.09615384615384616,
+ "four_hop_accuracy": 0.20408163265306123,
+ "peak_memory": "n/a",
+ "device": "cpu",
+ "by_task": {
+  "compositional": 0.25,
+  "generalization": 0.075,
+  "multihop": 0.14375,
+  "relational": 0.1,
+  "sequence": 0.1375
+ }
+}

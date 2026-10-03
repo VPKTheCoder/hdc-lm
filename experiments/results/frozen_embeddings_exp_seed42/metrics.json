@@ -1,0 +1,29 @@
+{
+ "experiment": "frozen_embeddings_exp",
+ "architecture": "hdc",
+ "ablation": "frozen_embeddings",
+ "seed": 42,
+ "parameters": 147458,
+ "trainable_parameters": 140418,
+ "training_tokens": 819200,
+ "training_time": 84.2,
+ "tokens_per_second": 9729.0,
+ "validation_loss": 1.0422,
+ "perplexity": 2.84,
+ "accuracy": 0.1765625,
+ "seen_accuracy": 0.18333333333333332,
+ "unseen_accuracy": 0.1725,
+ "one_hop_accuracy": 0.17995910020449898,
+ "two_hop_accuracy": 0.16,
+ "three_hop_accuracy": 0.1346153846153846,
+ "four_hop_accuracy": 0.20408163265306123,
+ "peak_memory": "n/a",
+ "device": "cpu",
+ "by_task": {
+  "compositional": 0.21666666666666667,
+  "generalization": 0.15,
+  "multihop": 0.16875,
+  "relational": 0.11666666666666667,
+  "sequence": 0.275
+ }
+}

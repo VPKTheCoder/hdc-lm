@@ -160,8 +160,11 @@ perplexity; accuracy overall, by task, by depth (1–4), seen vs unseen.
 `no_recurrence` (per-position `s_t`, still causal), `fixed_decay` (constant
 γ ∈ {0.5, 0.9, 0.99}), `frozen_embeddings`, `randomized_positions` (fixed
 seed-0 random codes instead of rolls). Selected via `model.ablations` in YAML;
-9 configs in `configs/ablations/`. Param differences are reported, not hidden
-(fixed decay: −1 trainable/layer; frozen embeddings: −vocab×D trainable).
+9 configs in `configs/ablations/`, all run (27 runs: 9 variants × 3 seeds).
+Param differences are reported, not hidden
+(fixed decay: −2 trainable total, one/​layer; frozen embeddings: −7040
+trainable = 55×128 embedding matrix; randomized positions: buffers, no
+param change).
 
 ### Fairness
 
@@ -179,26 +182,43 @@ Results layout: `experiments/results/<exp>_seed<seed>/{config.yaml,
 metrics.json, evaluation.json, checkpoint.pt, history.json}` plus
 `summary.csv`.
 
-### Measured findings (147K-param configs, 400 steps, 3 seeds, chance ≈ 0.167)
+### Measured findings (147K-param configs, 400 steps, 819K tokens, 3 seeds, chance ≈ 0.167)
 
 | variant | val loss | accuracy | seen / unseen |
 |---|---|---|---|
 | full | 0.618 ± 0.004 | 0.155 ± 0.009 | 0.181 / 0.140 |
 | no_binding | 1.168 ± 0.015 | 0.158 ± 0.015 | 0.206 / 0.130 |
 | no_permutation | 0.346 ± 0.003 | 0.135 ± 0.006 | 0.172 / 0.113 |
-| no_recurrence | 1.832 ± 0.001 | 0.186 ± 0.004 | 0.175 / 0.193 |
+| no_recurrence | 1.832 ± 0.001 | 0.187 ± 0.004 | 0.175 / 0.193 |
+| fixed_decay_0.5 | 0.688 ± 0.002 | 0.141 ± 0.011 | 0.193 / 0.110 |
+| fixed_decay_0.9 | 0.862 ± 0.027 | 0.157 ± 0.026 | 0.200 / 0.131 |
+| fixed_decay_0.99 | 1.995 ± 0.046 | 0.164 ± 0.020 | 0.172 / 0.158 |
+| frozen_embeddings | 1.091 ± 0.042 | 0.186 ± 0.021 | 0.176 / 0.193 |
+| randomized_positions | 0.381 ± 0.002 | 0.130 ± 0.025 | 0.163 / 0.111 |
+
+SDs are population SDs over 3 seeds — descriptive only, no significance claims.
+Full per-seed numbers: `experiments/results/ablation_report_v02_complete.md`
+(per-run details in each `<exp>_seed<seed>/{config.yaml, metrics.json,
+evaluation.json, checkpoint.pt, history.json}`); plots in
+`experiments/results/plots/`; aggregates in `summary.csv` (27 rows).
 
 Demonstrated functionality: the full pipeline (generation → training →
 structured eval → ablations → plots) works; binding and recurrence strongly
 affect language-model fit (val loss 0.62 → 1.17 / 1.83 without them).
 
 Measured (with uncertainty): reasoning accuracy sits at chance for all
-variants with no depth degradation pattern — i.e. **no evidence of multi-hop
+nine variants with no depth degradation pattern — i.e. **no evidence of multi-hop
 or compositional reasoning at this scale**; seen > unseen shows a
-memorization signal only. The `no_permutation` val-loss win and the
-`no_recurrence` sequence-task bump (0.425) are hypotheses for follow-up, not
-conclusions.
+memorization signal only (exceptions: frozen-embedding and no_recurrence
+variants, where unseen ≥ seen — single-suite observations at n=3, not
+interpreted further). The `no_permutation` val-loss win extends to
+`randomized_positions` (0.38), while learned decay beats every fixed value
+(0.62 vs 0.69 / 0.86 / 1.99) and freezing embeddings hurts fit (1.09);
+none of these fit differences move reasoning accuracy off chance.
+The `no_recurrence` sequence-task bump (0.425) and the frozen-embedding
+seed-43 spike (sequence 0.51, accuracy 0.216) are single-seed observations
+and hypotheses for follow-up, not conclusions.
 
-Untested: fixed-decay / frozen / randomized-position suites (configs ready,
-not yet run); any Transformer comparison; larger scales.
+Complete: the 9-variant × 3-seed matrix (27 runs) is finished; no missing
+ablations remain. Untested: any Transformer comparison; larger scales.
 

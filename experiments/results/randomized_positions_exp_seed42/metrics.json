@@ -1,0 +1,29 @@
+{
+ "experiment": "randomized_positions_exp",
+ "architecture": "hdc",
+ "ablation": "randomized_positions",
+ "seed": 42,
+ "parameters": 147458,
+ "trainable_parameters": 147458,
+ "training_tokens": 819200,
+ "training_time": 49.8,
+ "tokens_per_second": 16453.0,
+ "validation_loss": 0.3819,
+ "perplexity": 1.47,
+ "accuracy": 0.14375,
+ "seen_accuracy": 0.1625,
+ "unseen_accuracy": 0.1325,
+ "one_hop_accuracy": 0.130879345603272,
+ "two_hop_accuracy": 0.2,
+ "three_hop_accuracy": 0.1346153846153846,
+ "four_hop_accuracy": 0.22448979591836735,
+ "peak_memory": "n/a",
+ "device": "cpu",
+ "by_task": {
+  "compositional": 0.13333333333333333,
+  "generalization": 0.1,
+  "multihop": 0.19375,
+  "relational": 0.19166666666666668,
+  "sequence": 0.075
+ }
+}
