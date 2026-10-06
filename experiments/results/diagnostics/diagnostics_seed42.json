@@ -1,0 +1,1999 @@
+{
+ "seed": 42,
+ "A_entity": {
+  "task": "A_token_identity",
+  "n": 40,
+  "n_classes": 16,
+  "n_train": 24,
+  "n_test": 16,
+  "by_stage": {
+   "token_hv": {
+    "centroid": 0.0625,
+    "ridge": 0.125,
+    "chance": 0.0625,
+    "pairwise_auc": 0.5,
+    "mean_same_cos": 1.0,
+    "mean_diff_cos": 1.0
+   },
+   "block0.position_hv": {
+    "centroid": 0.25,
+    "ridge": 0.1875,
+    "chance": 0.0625,
+    "pairwise_auc": 0.6379,
+    "mean_same_cos": 0.5161,
+    "mean_diff_cos": 0.2731
+   },
+   "block0.bound_hv": {
+    "centroid": 0.25,
+    "ridge": 0.3125,
+    "chance": 0.0625,
+    "pairwise_auc": 0.6484,
+    "mean_same_cos": 0.5561,
+    "mean_diff_cos": 0.3098
+   },
+   "block0.trace": {
+    "centroid": 0.25,
+    "ridge": 0.25,
+    "chance": 0.0625,
+    "pairwise_auc": 0.5749,
+    "mean_same_cos": 0.517,
+    "mean_diff_cos": 0.3117
+   },
+   "block1.trace": {
+    "centroid": 0.1875,
+    "ridge": 0.25,
+    "chance": 0.0625,
+    "pairwise_auc": 0.5966,
+    "mean_same_cos": 0.5866,
+    "mean_diff_cos": 0.4269
+   },
+   "block1.memory_output": {
+    "centroid": 0.1875,
+    "ridge": 0.1875,
+    "chance": 0.0625,
+    "pairwise_auc": 0.7176,
+    "mean_same_cos": 0.8649,
+    "mean_diff_cos": 0.738
+   },
+   "block1.residual": {
+    "centroid": 0.1875,
+    "ridge": 0.1875,
+    "chance": 0.0625,
+    "pairwise_auc": 0.7109,
+    "mean_same_cos": 0.8269,
+    "mean_diff_cos": 0.7103
+   },
+   "final_normed": {
+    "centroid": 0.125,
+    "ridge": 0.1875,
+    "chance": 0.0625,
+    "pairwise_auc": 0.7088,
+    "mean_same_cos": 0.8305,
+    "mean_diff_cos": 0.7156
+   }
+  }
+ },
+ "A_entity_heldout": {
+  "task": "A_token_identity_heldout",
+  "n_train": 20,
+  "n_test": 20,
+  "by_stage": {
+   "token_hv": {
+    "centroid": 0.0,
+    "ridge": 0.0,
+    "chance": 0.1,
+    "novel_pairwise_auc": 0.5219,
+    "novel_mean_same_cos": 1.0,
+    "novel_mean_diff_cos": 1.0
+   },
+   "block0.position_hv": {
+    "centroid": 0.0,
+    "ridge": 0.0,
+    "chance": 0.1,
+    "novel_pairwise_auc": 0.6978,
+    "novel_mean_same_cos": 0.6467,
+    "novel_mean_diff_cos": 0.3751
+   },
+   "block0.bound_hv": {
+    "centroid": 0.0,
+    "ridge": 0.0,
+    "chance": 0.1,
+    "novel_pairwise_auc": 0.6864,
+    "novel_mean_same_cos": 0.6746,
+    "novel_mean_diff_cos": 0.4069
+   },
+   "block0.trace": {
+    "centroid": 0.0,
+    "ridge": 0.0,
+    "chance": 0.1,
+    "novel_pairwise_auc": 0.5969,
+    "novel_mean_same_cos": 0.64,
+    "novel_mean_diff_cos": 0.416
+   },
+   "block1.trace": {
+    "centroid": 0.0,
+    "ridge": 0.0,
+    "chance": 0.1,
+    "novel_pairwise_auc": 0.6519,
+    "novel_mean_same_cos": 0.6912,
+    "novel_mean_diff_cos": 0.5078
+   },
+   "block1.memory_output": {
+    "centroid": 0.0,
+    "ridge": 0.0,
+    "chance": 0.1,
+    "novel_pairwise_auc": 0.7745,
+    "novel_mean_same_cos": 0.9208,
+    "novel_mean_diff_cos": 0.7964
+   },
+   "block1.residual": {
+    "centroid": 0.0,
+    "ridge": 0.0,
+    "chance": 0.1,
+    "novel_pairwise_auc": 0.761,
+    "novel_mean_same_cos": 0.8866,
+    "novel_mean_diff_cos": 0.7566
+   },
+   "final_normed": {
+    "centroid": 0.0,
+    "ridge": 0.0,
+    "chance": 0.1,
+    "novel_pairwise_auc": 0.7524,
+    "novel_mean_same_cos": 0.8891,
+    "novel_mean_diff_cos": 0.7602
+   }
+  }
+ },
+ "B_entity": {
+  "task": "B_entity",
+  "n": 40,
+  "n_classes": 14,
+  "n_train": 25,
+  "n_test": 15,
+  "by_stage": {
+   "token_hv": {
+    "centroid": 0.1333,
+    "ridge": 0.1333,
+    "chance": 0.0714,
+    "pairwise_auc": 0.5,
+    "mean_same_cos": 1.0,
+    "mean_diff_cos": 1.0
+   },
+   "block0.position_hv": {
+    "centroid": 0.0667,
+    "ridge": 0.1333,
+    "chance": 0.0714,
+    "pairwise_auc": 0.5103,
+    "mean_same_cos": 0.1402,
+    "mean_diff_cos": 0.1084
+   },
+   "block0.bound_hv": {
+    "centroid": 0.0667,
+    "ridge": 0.2,
+    "chance": 0.0714,
+    "pairwise_auc": 0.4657,
+    "mean_same_cos": 0.1219,
+    "mean_diff_cos": 0.1049
+   },
+   "block0.trace": {
+    "centroid": 0.0667,
+    "ridge": 0.2,
+    "chance": 0.0714,
+    "pairwise_auc": 0.4478,
+    "mean_same_cos": 0.1467,
+    "mean_diff_cos": 0.1483
+   },
+   "block1.trace": {
+    "centroid": 0.0667,
+    "ridge": 0.1333,
+    "chance": 0.0714,
+    "pairwise_auc": 0.5685,
+    "mean_same_cos": 0.4232,
+    "mean_diff_cos": 0.3779
+   },
+   "block1.memory_output": {
+    "centroid": 0.1333,
+    "ridge": 0.2667,
+    "chance": 0.0714,
+    "pairwise_auc": 0.5979,
+    "mean_same_cos": 0.581,
+    "mean_diff_cos": 0.5219
+   },
+   "block1.residual": {
+    "centroid": 0.1333,
+    "ridge": 0.2,
+    "chance": 0.0714,
+    "pairwise_auc": 0.5356,
+    "mean_same_cos": 0.5472,
+    "mean_diff_cos": 0.5237
+   },
+   "final_normed": {
+    "centroid": 0.1333,
+    "ridge": 0.2667,
+    "chance": 0.0714,
+    "pairwise_auc": 0.5358,
+    "mean_same_cos": 0.5588,
+    "mean_diff_cos": 0.5356
+   }
+  }
+ },
+ "B_role": {
+  "task": "B_role",
+  "n": 40,
+  "n_classes": 4,
+  "n_train": 21,
+  "n_test": 19,
+  "by_stage": {
+   "token_hv": {
+    "centroid": 0.3158,
+    "ridge": 0.3158,
+    "chance": 0.25,
+    "pairwise_auc": 0.5,
+    "mean_same_cos": 1.0,
+    "mean_diff_cos": 1.0
+   },
+   "block0.position_hv": {
+    "centroid": 0.3158,
+    "ridge": 0.3158,
+    "chance": 0.25,
+    "pairwise_auc": 0.5,
+    "mean_same_cos": 0.1848,
+    "mean_diff_cos": 0.0875
+   },
+   "block0.bound_hv": {
+    "centroid": 0.3158,
+    "ridge": 0.3158,
+    "chance": 0.25,
+    "pairwise_auc": 0.5634,
+    "mean_same_cos": 0.1941,
+    "mean_diff_cos": 0.0784
+   },
+   "block0.trace": {
+    "centroid": 0.4211,
+    "ridge": 0.4211,
+    "chance": 0.25,
+    "pairwise_auc": 0.5956,
+    "mean_same_cos": 0.2601,
+    "mean_diff_cos": 0.1129
+   },
+   "block1.trace": {
+    "centroid": 0.5789,
+    "ridge": 0.6842,
+    "chance": 0.25,
+    "pairwise_auc": 0.6224,
+    "mean_same_cos": 0.4899,
+    "mean_diff_cos": 0.3471
+   },
+   "block1.memory_output": {
+    "centroid": 0.5263,
+    "ridge": 0.7895,
+    "chance": 0.25,
+    "pairwise_auc": 0.6065,
+    "mean_same_cos": 0.607,
+    "mean_diff_cos": 0.501
+   },
+   "block1.residual": {
+    "centroid": 0.5263,
+    "ridge": 0.9474,
+    "chance": 0.25,
+    "pairwise_auc": 0.6516,
+    "mean_same_cos": 0.6188,
+    "mean_diff_cos": 0.4961
+   },
+   "final_normed": {
+    "centroid": 0.5263,
+    "ridge": 0.8947,
+    "chance": 0.25,
+    "pairwise_auc": 0.6487,
+    "mean_same_cos": 0.6278,
+    "mean_diff_cos": 0.5089
+   }
+  }
+ },
+ "B_joint": {
+  "task": "B_joint",
+  "n": 40,
+  "n_classes": 28,
+  "n_train": 31,
+  "n_test": 9,
+  "by_stage": {
+   "token_hv": {
+    "centroid": 0.1111,
+    "ridge": 0.1111,
+    "chance": 0.0357,
+    "pairwise_auc": 0.5,
+    "mean_same_cos": 1.0,
+    "mean_diff_cos": 1.0
+   },
+   "block0.position_hv": {
+    "centroid": 0.1111,
+    "ridge": 0.1111,
+    "chance": 0.0357,
+    "pairwise_auc": 0.4106,
+    "mean_same_cos": 0.0422,
+    "mean_diff_cos": 0.1121
+   },
+   "block0.bound_hv": {
+    "centroid": 0.1111,
+    "ridge": 0.1111,
+    "chance": 0.0357,
+    "pairwise_auc": 0.4863,
+    "mean_same_cos": 0.0653,
+    "mean_diff_cos": 0.107
+   },
+   "block0.trace": {
+    "centroid": 0.1111,
+    "ridge": 0.1111,
+    "chance": 0.0357,
+    "pairwise_auc": 0.4515,
+    "mean_same_cos": 0.1099,
+    "mean_diff_cos": 0.1489
+   },
+   "block1.trace": {
+    "centroid": 0.0,
+    "ridge": 0.2222,
+    "chance": 0.0357,
+    "pairwise_auc": 0.5597,
+    "mean_same_cos": 0.4181,
+    "mean_diff_cos": 0.3806
+   },
+   "block1.memory_output": {
+    "centroid": 0.0,
+    "ridge": 0.1111,
+    "chance": 0.0357,
+    "pairwise_auc": 0.6315,
+    "mean_same_cos": 0.5976,
+    "mean_diff_cos": 0.525
+   },
+   "block1.residual": {
+    "centroid": 0.0,
+    "ridge": 0.1111,
+    "chance": 0.0357,
+    "pairwise_auc": 0.6207,
+    "mean_same_cos": 0.5822,
+    "mean_diff_cos": 0.5244
+   },
+   "final_normed": {
+    "centroid": 0.0,
+    "ridge": 0.1111,
+    "chance": 0.0357,
+    "pairwise_auc": 0.6231,
+    "mean_same_cos": 0.5937,
+    "mean_diff_cos": 0.5363
+   }
+  }
+ },
+ "C_answer": {
+  "task": "C_answer_entity",
+  "n": 40,
+  "n_classes": 12,
+  "n_train": 23,
+  "n_test": 17,
+  "by_stage": {
+   "token_hv": {
+    "centroid": 0.0588,
+    "ridge": 0.1765,
+    "chance": 0.0833,
+    "pairwise_auc": 0.5,
+    "mean_same_cos": 1.0,
+    "mean_diff_cos": 1.0
+   },
+   "block0.position_hv": {
+    "centroid": 0.1176,
+    "ridge": 0.1176,
+    "chance": 0.0833,
+    "pairwise_auc": 0.5593,
+    "mean_same_cos": 0.1769,
+    "mean_diff_cos": 0.1241
+   },
+   "block0.bound_hv": {
+    "centroid": 0.1176,
+    "ridge": 0.1765,
+    "chance": 0.0833,
+    "pairwise_auc": 0.4987,
+    "mean_same_cos": 0.1344,
+    "mean_diff_cos": 0.1003
+   },
+   "block0.trace": {
+    "centroid": 0.1176,
+    "ridge": 0.1765,
+    "chance": 0.0833,
+    "pairwise_auc": 0.5045,
+    "mean_same_cos": 0.2466,
+    "mean_diff_cos": 0.2172
+   },
+   "block1.trace": {
+    "centroid": 0.1176,
+    "ridge": 0.2353,
+    "chance": 0.0833,
+    "pairwise_auc": 0.5151,
+    "mean_same_cos": 0.3971,
+    "mean_diff_cos": 0.374
+   },
+   "block1.memory_output": {
+    "centroid": 0.1176,
+    "ridge": 0.1765,
+    "chance": 0.0833,
+    "pairwise_auc": 0.5258,
+    "mean_same_cos": 0.6758,
+    "mean_diff_cos": 0.6604
+   },
+   "block1.residual": {
+    "centroid": 0.1176,
+    "ridge": 0.1765,
+    "chance": 0.0833,
+    "pairwise_auc": 0.5077,
+    "mean_same_cos": 0.6146,
+    "mean_diff_cos": 0.6028
+   },
+   "final_normed": {
+    "centroid": 0.1176,
+    "ridge": 0.2353,
+    "chance": 0.0833,
+    "pairwise_auc": 0.5087,
+    "mean_same_cos": 0.6229,
+    "mean_diff_cos": 0.6107
+   }
+  }
+ },
+ "C_flipped_cosine": {
+  "token_hv": 1.0,
+  "block0.position_hv": 1.0,
+  "block0.bound_hv": 1.0,
+  "block0.trace": 1.0,
+  "block1.trace": 0.999999,
+  "block1.memory_output": 0.999998,
+  "block1.residual": 0.999999,
+  "final_normed": 0.999999,
+  "n_pairs": 10,
+  "same_len": {
+   "token_hv": 1.0,
+   "block0.position_hv": 1.0,
+   "block0.bound_hv": 1.0,
+   "block0.trace": 1.0,
+   "block1.trace": 0.999999,
+   "block1.memory_output": 0.999998,
+   "block1.residual": 0.999999,
+   "final_normed": 0.999999
+  },
+  "n_same_len": 10
+ },
+ "C_triple_flipped_cosine": {
+  "token_hv": 1.0,
+  "block0.position_hv": 1.0,
+  "block0.bound_hv": 1.0,
+  "block0.trace": 0.999996,
+  "block1.trace": 0.999988,
+  "block1.memory_output": 0.999982,
+  "block1.residual": 0.999989,
+  "final_normed": 0.999989,
+  "n_pairs": 10,
+  "same_len": {
+   "token_hv": 1.0,
+   "block0.position_hv": 1.0,
+   "block0.bound_hv": 1.0,
+   "block0.trace": 0.999996,
+   "block1.trace": 0.999988,
+   "block1.memory_output": 0.999982,
+   "block1.residual": 0.999989,
+   "final_normed": 0.999989
+  },
+  "n_same_len": 10
+ },
+ "E_flipped_cosine": {
+  "token_hv": 1.0,
+  "block0.position_hv": 0.175947,
+  "block0.bound_hv": 0.190247,
+  "block0.trace": 0.228604,
+  "block1.trace": 0.531219,
+  "block1.memory_output": 0.644579,
+  "block1.residual": 0.6913,
+  "final_normed": 0.699665,
+  "n_pairs": 16,
+  "same_len": {
+   "token_hv": 1.0,
+   "block0.position_hv": 1.0,
+   "block0.bound_hv": 1.0,
+   "block0.trace": 1.0,
+   "block1.trace": 0.999999,
+   "block1.memory_output": 0.999999,
+   "block1.residual": 0.999999,
+   "final_normed": 0.999999
+  },
+  "n_same_len": 4
+ },
+ "D_target": {
+  "task": "D_target_entity",
+  "n": 48,
+  "n_classes": 15,
+  "n_train": 27,
+  "n_test": 21,
+  "by_stage": {
+   "token_hv": {
+    "centroid": 0.0952,
+    "ridge": 0.1905,
+    "chance": 0.0667,
+    "pairwise_auc": 0.5,
+    "mean_same_cos": 1.0,
+    "mean_diff_cos": 1.0
+   },
+   "block0.position_hv": {
+    "centroid": 0.0476,
+    "ridge": 0.0952,
+    "chance": 0.0667,
+    "pairwise_auc": 0.5403,
+    "mean_same_cos": 0.0449,
+    "mean_diff_cos": 0.0403
+   },
+   "block0.bound_hv": {
+    "centroid": 0.0952,
+    "ridge": 0.0,
+    "chance": 0.0667,
+    "pairwise_auc": 0.5024,
+    "mean_same_cos": 0.0278,
+    "mean_diff_cos": 0.0349
+   },
+   "block0.trace": {
+    "centroid": 0.1429,
+    "ridge": 0.1429,
+    "chance": 0.0667,
+    "pairwise_auc": 0.5327,
+    "mean_same_cos": 0.0774,
+    "mean_diff_cos": 0.056
+   },
+   "block1.trace": {
+    "centroid": 0.1429,
+    "ridge": 0.1429,
+    "chance": 0.0667,
+    "pairwise_auc": 0.5352,
+    "mean_same_cos": 0.2276,
+    "mean_diff_cos": 0.2049
+   },
+   "block1.memory_output": {
+    "centroid": 0.0952,
+    "ridge": 0.1905,
+    "chance": 0.0667,
+    "pairwise_auc": 0.5553,
+    "mean_same_cos": 0.5736,
+    "mean_diff_cos": 0.5367
+   },
+   "block1.residual": {
+    "centroid": 0.1429,
+    "ridge": 0.0952,
+    "chance": 0.0667,
+    "pairwise_auc": 0.5503,
+    "mean_same_cos": 0.533,
+    "mean_diff_cos": 0.5059
+   },
+   "final_normed": {
+    "centroid": 0.1429,
+    "ridge": 0.0952,
+    "chance": 0.0667,
+    "pairwise_auc": 0.5518,
+    "mean_same_cos": 0.5463,
+    "mean_diff_cos": 0.5196
+   }
+  }
+ },
+ "D_by_distance": {
+  "0": {
+   "task": "D_dist0",
+   "n": 24,
+   "n_classes": 14,
+   "n_train": 16,
+   "n_test": 8,
+   "by_stage": {
+    "token_hv": {
+     "centroid": 0.125,
+     "ridge": 0.375,
+     "chance": 0.0714,
+     "pairwise_auc": 0.5344,
+     "mean_same_cos": 1.0,
+     "mean_diff_cos": 1.0
+    },
+    "block0.position_hv": {
+     "centroid": 0.0,
+     "ridge": 0.125,
+     "chance": 0.0714,
+     "pairwise_auc": 0.5108,
+     "mean_same_cos": -0.0303,
+     "mean_diff_cos": 0.0573
+    },
+    "block0.bound_hv": {
+     "centroid": 0.0,
+     "ridge": 0.0,
+     "chance": 0.0714,
+     "pairwise_auc": 0.4582,
+     "mean_same_cos": -0.0787,
+     "mean_diff_cos": 0.0358
+    },
+    "block0.trace": {
+     "centroid": 0.0,
+     "ridge": 0.0,
+     "chance": 0.0714,
+     "pairwise_auc": 0.4376,
+     "mean_same_cos": -0.0193,
+     "mean_diff_cos": 0.0947
+    },
+    "block1.trace": {
+     "centroid": 0.125,
+     "ridge": 0.125,
+     "chance": 0.0714,
+     "pairwise_auc": 0.5499,
+     "mean_same_cos": 0.2471,
+     "mean_diff_cos": 0.2889
+    },
+    "block1.memory_output": {
+     "centroid": 0.0,
+     "ridge": 0.125,
+     "chance": 0.0714,
+     "pairwise_auc": 0.5562,
+     "mean_same_cos": 0.5277,
+     "mean_diff_cos": 0.5197
+    },
+    "block1.residual": {
+     "centroid": 0.125,
+     "ridge": 0.25,
+     "chance": 0.0714,
+     "pairwise_auc": 0.5851,
+     "mean_same_cos": 0.5321,
+     "mean_diff_cos": 0.5327
+    },
+    "final_normed": {
+     "centroid": 0.125,
+     "ridge": 0.25,
+     "chance": 0.0714,
+     "pairwise_auc": 0.5807,
+     "mean_same_cos": 0.5444,
+     "mean_diff_cos": 0.5446
+    }
+   }
+  },
+  "2": {
+   "task": "D_dist2",
+   "n": 12,
+   "n_classes": 6,
+   "n_train": 7,
+   "n_test": 5,
+   "by_stage": {
+    "token_hv": {
+     "centroid": 0.2,
+     "ridge": 0.4,
+     "chance": 0.1667,
+     "pairwise_auc": 0.5,
+     "mean_same_cos": 1.0,
+     "mean_diff_cos": 1.0
+    },
+    "block0.position_hv": {
+     "centroid": 0.2,
+     "ridge": 0.2,
+     "chance": 0.1667,
+     "pairwise_auc": 0.6092,
+     "mean_same_cos": 0.1499,
+     "mean_diff_cos": 0.0976
+    },
+    "block0.bound_hv": {
+     "centroid": 0.2,
+     "ridge": 0.4,
+     "chance": 0.1667,
+     "pairwise_auc": 0.6365,
+     "mean_same_cos": 0.1723,
+     "mean_diff_cos": 0.0463
+    },
+    "block0.trace": {
+     "centroid": 0.2,
+     "ridge": 0.2,
+     "chance": 0.1667,
+     "pairwise_auc": 0.501,
+     "mean_same_cos": 0.3006,
+     "mean_diff_cos": 0.2596
+    },
+    "block1.trace": {
+     "centroid": 0.2,
+     "ridge": 0.2,
+     "chance": 0.1667,
+     "pairwise_auc": 0.4006,
+     "mean_same_cos": 0.4576,
+     "mean_diff_cos": 0.4791
+    },
+    "block1.memory_output": {
+     "centroid": 0.2,
+     "ridge": 0.2,
+     "chance": 0.1667,
+     "pairwise_auc": 0.575,
+     "mean_same_cos": 0.7348,
+     "mean_diff_cos": 0.7043
+    },
+    "block1.residual": {
+     "centroid": 0.2,
+     "ridge": 0.2,
+     "chance": 0.1667,
+     "pairwise_auc": 0.5429,
+     "mean_same_cos": 0.6644,
+     "mean_diff_cos": 0.6378
+    },
+    "final_normed": {
+     "centroid": 0.2,
+     "ridge": 0.2,
+     "chance": 0.1667,
+     "pairwise_auc": 0.5487,
+     "mean_same_cos": 0.673,
+     "mean_diff_cos": 0.6496
+    }
+   }
+  },
+  "3": {
+   "task": "D_dist3",
+   "n": 12,
+   "n_classes": 8,
+   "n_train": 8,
+   "n_test": 4,
+   "by_stage": {
+    "token_hv": {
+     "centroid": 0.25,
+     "ridge": 0.0,
+     "chance": 0.125,
+     "pairwise_auc": 0.5,
+     "mean_same_cos": 1.0,
+     "mean_diff_cos": 1.0
+    },
+    "block0.position_hv": {
+     "centroid": 0.25,
+     "ridge": 0.5,
+     "chance": 0.125,
+     "pairwise_auc": 0.6109,
+     "mean_same_cos": 0.4406,
+     "mean_diff_cos": 0.0978
+    },
+    "block0.bound_hv": {
+     "centroid": 0.25,
+     "ridge": 0.0,
+     "chance": 0.125,
+     "pairwise_auc": 0.5645,
+     "mean_same_cos": 0.4166,
+     "mean_diff_cos": 0.115
+    },
+    "block0.trace": {
+     "centroid": 0.25,
+     "ridge": 0.0,
+     "chance": 0.125,
+     "pairwise_auc": 0.6976,
+     "mean_same_cos": 0.5229,
+     "mean_diff_cos": 0.1425
+    },
+    "block1.trace": {
+     "centroid": 0.0,
+     "ridge": 0.25,
+     "chance": 0.125,
+     "pairwise_auc": 0.6895,
+     "mean_same_cos": 0.5921,
+     "mean_diff_cos": 0.3258
+    },
+    "block1.memory_output": {
+     "centroid": 0.25,
+     "ridge": 0.0,
+     "chance": 0.125,
+     "pairwise_auc": 0.6774,
+     "mean_same_cos": 0.864,
+     "mean_diff_cos": 0.7539
+    },
+    "block1.residual": {
+     "centroid": 0.0,
+     "ridge": 0.0,
+     "chance": 0.125,
+     "pairwise_auc": 0.7601,
+     "mean_same_cos": 0.8425,
+     "mean_diff_cos": 0.658
+    },
+    "final_normed": {
+     "centroid": 0.0,
+     "ridge": 0.25,
+     "chance": 0.125,
+     "pairwise_auc": 0.7843,
+     "mean_same_cos": 0.848,
+     "mean_diff_cos": 0.6649
+    }
+   }
+  }
+ },
+ "E_relation": {
+  "task": "E_relation",
+  "n": 32,
+  "n_classes": 4,
+  "n_train": 16,
+  "n_test": 16,
+  "by_stage": {
+   "token_hv": {
+    "centroid": 0.25,
+    "ridge": 0.25,
+    "chance": 0.25,
+    "pairwise_auc": 0.4918,
+    "mean_same_cos": 1.0,
+    "mean_diff_cos": 1.0
+   },
+   "block0.position_hv": {
+    "centroid": 0.5,
+    "ridge": 0.5625,
+    "chance": 0.25,
+    "pairwise_auc": 0.4785,
+    "mean_same_cos": 0.1494,
+    "mean_diff_cos": 0.0239
+   },
+   "block0.bound_hv": {
+    "centroid": 0.375,
+    "ridge": 0.4375,
+    "chance": 0.25,
+    "pairwise_auc": 0.5193,
+    "mean_same_cos": 0.1684,
+    "mean_diff_cos": 0.0369
+   },
+   "block0.trace": {
+    "centroid": 0.5,
+    "ridge": 0.5,
+    "chance": 0.25,
+    "pairwise_auc": 0.5979,
+    "mean_same_cos": 0.1675,
+    "mean_diff_cos": 0.0478
+   },
+   "block1.trace": {
+    "centroid": 0.375,
+    "ridge": 0.375,
+    "chance": 0.25,
+    "pairwise_auc": 0.5366,
+    "mean_same_cos": 0.3118,
+    "mean_diff_cos": 0.2536
+   },
+   "block1.memory_output": {
+    "centroid": 0.3125,
+    "ridge": 0.1875,
+    "chance": 0.25,
+    "pairwise_auc": 0.512,
+    "mean_same_cos": 0.4035,
+    "mean_diff_cos": 0.3908
+   },
+   "block1.residual": {
+    "centroid": 0.4375,
+    "ridge": 0.4375,
+    "chance": 0.25,
+    "pairwise_auc": 0.5155,
+    "mean_same_cos": 0.5112,
+    "mean_diff_cos": 0.4918
+   },
+   "final_normed": {
+    "centroid": 0.4375,
+    "ridge": 0.4375,
+    "chance": 0.25,
+    "pairwise_auc": 0.5157,
+    "mean_same_cos": 0.5214,
+    "mean_diff_cos": 0.5023
+   }
+  }
+ },
+ "E_relation_samelen": {
+  "task": "E_relation_samelen",
+  "n": 8,
+  "n_classes": 2,
+  "n_train": 4,
+  "n_test": 4,
+  "by_stage": {
+   "token_hv": {
+    "centroid": 0.5,
+    "ridge": 0.5,
+    "chance": 0.5,
+    "pairwise_auc": 0.5312,
+    "mean_same_cos": 1.0,
+    "mean_diff_cos": 1.0
+   },
+   "block0.position_hv": {
+    "centroid": 0.5,
+    "ridge": 0.5,
+    "chance": 0.5,
+    "pairwise_auc": 0.375,
+    "mean_same_cos": -0.0881,
+    "mean_diff_cos": 0.1839
+   },
+   "block0.bound_hv": {
+    "centroid": 0.5,
+    "ridge": 0.5,
+    "chance": 0.5,
+    "pairwise_auc": 0.375,
+    "mean_same_cos": -0.1079,
+    "mean_diff_cos": 0.169
+   },
+   "block0.trace": {
+    "centroid": 0.5,
+    "ridge": 0.5,
+    "chance": 0.5,
+    "pairwise_auc": 0.375,
+    "mean_same_cos": -0.0532,
+    "mean_diff_cos": 0.2101
+   },
+   "block1.trace": {
+    "centroid": 0.5,
+    "ridge": 0.5,
+    "chance": 0.5,
+    "pairwise_auc": 0.375,
+    "mean_same_cos": 0.1542,
+    "mean_diff_cos": 0.3657
+   },
+   "block1.memory_output": {
+    "centroid": 0.5,
+    "ridge": 0.5,
+    "chance": 0.5,
+    "pairwise_auc": 0.375,
+    "mean_same_cos": 0.2624,
+    "mean_diff_cos": 0.4468
+   },
+   "block1.residual": {
+    "centroid": 0.5,
+    "ridge": 0.5,
+    "chance": 0.5,
+    "pairwise_auc": 0.375,
+    "mean_same_cos": 0.3712,
+    "mean_diff_cos": 0.5284
+   },
+   "final_normed": {
+    "centroid": 0.5,
+    "ridge": 0.5,
+    "chance": 0.5,
+    "pairwise_auc": 0.375,
+    "mean_same_cos": 0.3833,
+    "mean_diff_cos": 0.5375
+   }
+  }
+ },
+ "F_final": {
+  "task": "F_final",
+  "n": 32,
+  "n_classes": 16,
+  "n_train": 21,
+  "n_test": 11,
+  "by_stage": {
+   "token_hv": {
+    "centroid": 0.1818,
+    "ridge": 0.1818,
+    "chance": 0.0625,
+    "pairwise_auc": 0.5413,
+    "mean_same_cos": 1.0,
+    "mean_diff_cos": 1.0
+   },
+   "block0.position_hv": {
+    "centroid": 0.0909,
+    "ridge": 0.0909,
+    "chance": 0.0625,
+    "pairwise_auc": 0.4909,
+    "mean_same_cos": 0.163,
+    "mean_diff_cos": 0.1451
+   },
+   "block0.bound_hv": {
+    "centroid": 0.1818,
+    "ridge": 0.2727,
+    "chance": 0.0625,
+    "pairwise_auc": 0.4735,
+    "mean_same_cos": 0.1693,
+    "mean_diff_cos": 0.1353
+   },
+   "block0.trace": {
+    "centroid": 0.1818,
+    "ridge": 0.2727,
+    "chance": 0.0625,
+    "pairwise_auc": 0.5156,
+    "mean_same_cos": 0.1912,
+    "mean_diff_cos": 0.1421
+   },
+   "block1.trace": {
+    "centroid": 0.0,
+    "ridge": 0.1818,
+    "chance": 0.0625,
+    "pairwise_auc": 0.5575,
+    "mean_same_cos": 0.5015,
+    "mean_diff_cos": 0.4486
+   },
+   "block1.memory_output": {
+    "centroid": 0.1818,
+    "ridge": 0.1818,
+    "chance": 0.0625,
+    "pairwise_auc": 0.6305,
+    "mean_same_cos": 0.7709,
+    "mean_diff_cos": 0.7021
+   },
+   "block1.residual": {
+    "centroid": 0.0909,
+    "ridge": 0.1818,
+    "chance": 0.0625,
+    "pairwise_auc": 0.6454,
+    "mean_same_cos": 0.6801,
+    "mean_diff_cos": 0.6166
+   },
+   "final_normed": {
+    "centroid": 0.1818,
+    "ridge": 0.1818,
+    "chance": 0.0625,
+    "pairwise_auc": 0.6377,
+    "mean_same_cos": 0.6847,
+    "mean_diff_cos": 0.6209
+   }
+  }
+ },
+ "F_intermediate": {
+  "task": "F_intermediate",
+  "n": 32,
+  "n_classes": 17,
+  "n_train": 22,
+  "n_test": 10,
+  "by_stage": {
+   "token_hv": {
+    "centroid": 0.0,
+    "ridge": 0.1,
+    "chance": 0.0588,
+    "pairwise_auc": 0.4421,
+    "mean_same_cos": 1.0,
+    "mean_diff_cos": 1.0
+   },
+   "block0.position_hv": {
+    "centroid": 0.1,
+    "ridge": 0.2,
+    "chance": 0.0588,
+    "pairwise_auc": 0.5474,
+    "mean_same_cos": 0.2297,
+    "mean_diff_cos": 0.1421
+   },
+   "block0.bound_hv": {
+    "centroid": 0.1,
+    "ridge": 0.2,
+    "chance": 0.0588,
+    "pairwise_auc": 0.4955,
+    "mean_same_cos": 0.2092,
+    "mean_diff_cos": 0.1336
+   },
+   "block0.trace": {
+    "centroid": 0.1,
+    "ridge": 0.0,
+    "chance": 0.0588,
+    "pairwise_auc": 0.4577,
+    "mean_same_cos": 0.175,
+    "mean_diff_cos": 0.1431
+   },
+   "block1.trace": {
+    "centroid": 0.1,
+    "ridge": 0.1,
+    "chance": 0.0588,
+    "pairwise_auc": 0.5014,
+    "mean_same_cos": 0.4976,
+    "mean_diff_cos": 0.4491
+   },
+   "block1.memory_output": {
+    "centroid": 0.1,
+    "ridge": 0.1,
+    "chance": 0.0588,
+    "pairwise_auc": 0.6108,
+    "mean_same_cos": 0.7345,
+    "mean_diff_cos": 0.7043
+   },
+   "block1.residual": {
+    "centroid": 0.1,
+    "ridge": 0.1,
+    "chance": 0.0588,
+    "pairwise_auc": 0.529,
+    "mean_same_cos": 0.6485,
+    "mean_diff_cos": 0.6184
+   },
+   "final_normed": {
+    "centroid": 0.1,
+    "ridge": 0.1,
+    "chance": 0.0588,
+    "pairwise_auc": 0.5398,
+    "mean_same_cos": 0.6534,
+    "mean_diff_cos": 0.6227
+   }
+  }
+ },
+ "G_by_depth": {
+  "1": {
+   "final": {
+    "task": "G_d1_final",
+    "n": 12,
+    "n_classes": 9,
+    "n_train": 10,
+    "n_test": 2,
+    "by_stage": {
+     "token_hv": {
+      "centroid": 0.5,
+      "ridge": 0.5,
+      "chance": 0.1111,
+      "pairwise_auc": 0.5,
+      "mean_same_cos": 1.0,
+      "mean_diff_cos": 1.0
+     },
+     "block0.position_hv": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.1111,
+      "pairwise_auc": 0.5181,
+      "mean_same_cos": 0.2477,
+      "mean_diff_cos": 0.2238
+     },
+     "block0.bound_hv": {
+      "centroid": 0.0,
+      "ridge": 0.5,
+      "chance": 0.1111,
+      "pairwise_auc": 0.4113,
+      "mean_same_cos": 0.1771,
+      "mean_diff_cos": 0.2287
+     },
+     "block0.trace": {
+      "centroid": 0.0,
+      "ridge": 0.5,
+      "chance": 0.1111,
+      "pairwise_auc": 0.3669,
+      "mean_same_cos": 0.1532,
+      "mean_diff_cos": 0.1676
+     },
+     "block1.trace": {
+      "centroid": 0.0,
+      "ridge": 0.5,
+      "chance": 0.1111,
+      "pairwise_auc": 0.7056,
+      "mean_same_cos": 0.4542,
+      "mean_diff_cos": 0.3255
+     },
+     "block1.memory_output": {
+      "centroid": 0.0,
+      "ridge": 0.5,
+      "chance": 0.1111,
+      "pairwise_auc": 0.7863,
+      "mean_same_cos": 0.8085,
+      "mean_diff_cos": 0.6749
+     },
+     "block1.residual": {
+      "centroid": 0.0,
+      "ridge": 0.5,
+      "chance": 0.1111,
+      "pairwise_auc": 0.5444,
+      "mean_same_cos": 0.6247,
+      "mean_diff_cos": 0.5835
+     },
+     "final_normed": {
+      "centroid": 0.0,
+      "ridge": 0.5,
+      "chance": 0.1111,
+      "pairwise_auc": 0.6512,
+      "mean_same_cos": 0.6354,
+      "mean_diff_cos": 0.5924
+     }
+    }
+   },
+   "hop1": {
+    "task": "G_d1_hop1",
+    "n": 12,
+    "n_classes": 9,
+    "n_train": 10,
+    "n_test": 2,
+    "by_stage": {
+     "token_hv": {
+      "centroid": 0.5,
+      "ridge": 0.5,
+      "chance": 0.1111,
+      "pairwise_auc": 0.5,
+      "mean_same_cos": 1.0,
+      "mean_diff_cos": 1.0
+     },
+     "block0.position_hv": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.1111,
+      "pairwise_auc": 0.5181,
+      "mean_same_cos": 0.2477,
+      "mean_diff_cos": 0.2238
+     },
+     "block0.bound_hv": {
+      "centroid": 0.0,
+      "ridge": 0.5,
+      "chance": 0.1111,
+      "pairwise_auc": 0.4113,
+      "mean_same_cos": 0.1771,
+      "mean_diff_cos": 0.2287
+     },
+     "block0.trace": {
+      "centroid": 0.0,
+      "ridge": 0.5,
+      "chance": 0.1111,
+      "pairwise_auc": 0.3669,
+      "mean_same_cos": 0.1532,
+      "mean_diff_cos": 0.1676
+     },
+     "block1.trace": {
+      "centroid": 0.0,
+      "ridge": 0.5,
+      "chance": 0.1111,
+      "pairwise_auc": 0.7056,
+      "mean_same_cos": 0.4542,
+      "mean_diff_cos": 0.3255
+     },
+     "block1.memory_output": {
+      "centroid": 0.0,
+      "ridge": 0.5,
+      "chance": 0.1111,
+      "pairwise_auc": 0.7863,
+      "mean_same_cos": 0.8085,
+      "mean_diff_cos": 0.6749
+     },
+     "block1.residual": {
+      "centroid": 0.0,
+      "ridge": 0.5,
+      "chance": 0.1111,
+      "pairwise_auc": 0.5444,
+      "mean_same_cos": 0.6247,
+      "mean_diff_cos": 0.5835
+     },
+     "final_normed": {
+      "centroid": 0.0,
+      "ridge": 0.5,
+      "chance": 0.1111,
+      "pairwise_auc": 0.6512,
+      "mean_same_cos": 0.6354,
+      "mean_diff_cos": 0.5924
+     }
+    }
+   },
+   "n": 12
+  },
+  "2": {
+   "final": {
+    "task": "G_d2_final",
+    "n": 12,
+    "n_classes": 11,
+    "n_train": 11,
+    "n_test": 1,
+    "by_stage": {
+     "token_hv": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.0909,
+      "pairwise_auc": 0.5,
+      "mean_same_cos": 1.0,
+      "mean_diff_cos": 1.0
+     },
+     "block0.position_hv": {
+      "centroid": 1.0,
+      "ridge": 0.0,
+      "chance": 0.0909,
+      "pairwise_auc": 0.9308,
+      "mean_same_cos": 1.0,
+      "mean_diff_cos": 0.1586
+     },
+     "block0.bound_hv": {
+      "centroid": 1.0,
+      "ridge": 0.0,
+      "chance": 0.0909,
+      "pairwise_auc": 0.9538,
+      "mean_same_cos": 1.0,
+      "mean_diff_cos": 0.1672
+     },
+     "block0.trace": {
+      "centroid": 1.0,
+      "ridge": 1.0,
+      "chance": 0.0909,
+      "pairwise_auc": 0.9308,
+      "mean_same_cos": 1.0,
+      "mean_diff_cos": 0.1861
+     },
+     "block1.trace": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.0909,
+      "pairwise_auc": 0.8769,
+      "mean_same_cos": 1.0,
+      "mean_diff_cos": 0.4738
+     },
+     "block1.memory_output": {
+      "centroid": 0.0,
+      "ridge": 1.0,
+      "chance": 0.0909,
+      "pairwise_auc": 0.9231,
+      "mean_same_cos": 1.0,
+      "mean_diff_cos": 0.7534
+     },
+     "block1.residual": {
+      "centroid": 1.0,
+      "ridge": 0.0,
+      "chance": 0.0909,
+      "pairwise_auc": 0.9846,
+      "mean_same_cos": 1.0,
+      "mean_diff_cos": 0.6532
+     },
+     "final_normed": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.0909,
+      "pairwise_auc": 0.8923,
+      "mean_same_cos": 1.0,
+      "mean_diff_cos": 0.6571
+     }
+    }
+   },
+   "hop1": {
+    "task": "G_d2_hop1",
+    "n": 12,
+    "n_classes": 10,
+    "n_train": 10,
+    "n_test": 2,
+    "by_stage": {
+     "token_hv": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.1,
+      "pairwise_auc": 0.5,
+      "mean_same_cos": 1.0,
+      "mean_diff_cos": 1.0
+     },
+     "block0.position_hv": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.1,
+      "pairwise_auc": 0.4688,
+      "mean_same_cos": 0.4321,
+      "mean_diff_cos": 0.1632
+     },
+     "block0.bound_hv": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.1,
+      "pairwise_auc": 0.4805,
+      "mean_same_cos": 0.378,
+      "mean_diff_cos": 0.1736
+     },
+     "block0.trace": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.1,
+      "pairwise_auc": 0.5469,
+      "mean_same_cos": 0.414,
+      "mean_diff_cos": 0.1917
+     },
+     "block1.trace": {
+      "centroid": 0.5,
+      "ridge": 0.0,
+      "chance": 0.1,
+      "pairwise_auc": 0.75,
+      "mean_same_cos": 0.7106,
+      "mean_diff_cos": 0.4746
+     },
+     "block1.memory_output": {
+      "centroid": 0.5,
+      "ridge": 1.0,
+      "chance": 0.1,
+      "pairwise_auc": 0.8516,
+      "mean_same_cos": 0.8862,
+      "mean_diff_cos": 0.7531
+     },
+     "block1.residual": {
+      "centroid": 0.5,
+      "ridge": 0.5,
+      "chance": 0.1,
+      "pairwise_auc": 0.7422,
+      "mean_same_cos": 0.8046,
+      "mean_diff_cos": 0.6539
+     },
+     "final_normed": {
+      "centroid": 0.5,
+      "ridge": 0.5,
+      "chance": 0.1,
+      "pairwise_auc": 0.7812,
+      "mean_same_cos": 0.8076,
+      "mean_diff_cos": 0.6578
+     }
+    }
+   },
+   "n": 12
+  },
+  "3": {
+   "final": {
+    "task": "G_d3_final",
+    "n": 12,
+    "n_classes": 9,
+    "n_train": 9,
+    "n_test": 3,
+    "by_stage": {
+     "token_hv": {
+      "centroid": 0.3333,
+      "ridge": 0.3333,
+      "chance": 0.1111,
+      "pairwise_auc": 0.5,
+      "mean_same_cos": 1.0,
+      "mean_diff_cos": 1.0
+     },
+     "block0.position_hv": {
+      "centroid": 0.3333,
+      "ridge": 0.0,
+      "chance": 0.1111,
+      "pairwise_auc": 0.5159,
+      "mean_same_cos": 0.287,
+      "mean_diff_cos": 0.1088
+     },
+     "block0.bound_hv": {
+      "centroid": 0.3333,
+      "ridge": 0.3333,
+      "chance": 0.1111,
+      "pairwise_auc": 0.6481,
+      "mean_same_cos": 0.3409,
+      "mean_diff_cos": 0.1292
+     },
+     "block0.trace": {
+      "centroid": 0.0,
+      "ridge": 0.3333,
+      "chance": 0.1111,
+      "pairwise_auc": 0.5635,
+      "mean_same_cos": 0.24,
+      "mean_diff_cos": 0.0746
+     },
+     "block1.trace": {
+      "centroid": 0.0,
+      "ridge": 0.3333,
+      "chance": 0.1111,
+      "pairwise_auc": 0.6799,
+      "mean_same_cos": 0.5473,
+      "mean_diff_cos": 0.395
+     },
+     "block1.memory_output": {
+      "centroid": 0.3333,
+      "ridge": 0.3333,
+      "chance": 0.1111,
+      "pairwise_auc": 0.545,
+      "mean_same_cos": 0.7842,
+      "mean_diff_cos": 0.7516
+     },
+     "block1.residual": {
+      "centroid": 0.0,
+      "ridge": 0.3333,
+      "chance": 0.1111,
+      "pairwise_auc": 0.5556,
+      "mean_same_cos": 0.7124,
+      "mean_diff_cos": 0.6279
+     },
+     "final_normed": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.1111,
+      "pairwise_auc": 0.5556,
+      "mean_same_cos": 0.721,
+      "mean_diff_cos": 0.637
+     }
+    }
+   },
+   "hop1": {
+    "task": "G_d3_hop1",
+    "n": 12,
+    "n_classes": 9,
+    "n_train": 9,
+    "n_test": 3,
+    "by_stage": {
+     "token_hv": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.1111,
+      "pairwise_auc": 0.5,
+      "mean_same_cos": 1.0,
+      "mean_diff_cos": 1.0
+     },
+     "block0.position_hv": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.1111,
+      "pairwise_auc": 0.5926,
+      "mean_same_cos": 0.3037,
+      "mean_diff_cos": 0.108
+     },
+     "block0.bound_hv": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.1111,
+      "pairwise_auc": 0.672,
+      "mean_same_cos": 0.3528,
+      "mean_diff_cos": 0.1287
+     },
+     "block0.trace": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.1111,
+      "pairwise_auc": 0.4947,
+      "mean_same_cos": 0.2346,
+      "mean_diff_cos": 0.0749
+     },
+     "block1.trace": {
+      "centroid": 0.0,
+      "ridge": 0.3333,
+      "chance": 0.1111,
+      "pairwise_auc": 0.5159,
+      "mean_same_cos": 0.5169,
+      "mean_diff_cos": 0.3964
+     },
+     "block1.memory_output": {
+      "centroid": 0.3333,
+      "ridge": 0.0,
+      "chance": 0.1111,
+      "pairwise_auc": 0.7037,
+      "mean_same_cos": 0.8634,
+      "mean_diff_cos": 0.7478
+     },
+     "block1.residual": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.1111,
+      "pairwise_auc": 0.6243,
+      "mean_same_cos": 0.7328,
+      "mean_diff_cos": 0.6269
+     },
+     "final_normed": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.1111,
+      "pairwise_auc": 0.6296,
+      "mean_same_cos": 0.742,
+      "mean_diff_cos": 0.636
+     }
+    }
+   },
+   "n": 12
+  },
+  "4": {
+   "final": {
+    "task": "G_d4_final",
+    "n": 12,
+    "n_classes": 9,
+    "n_train": 10,
+    "n_test": 2,
+    "by_stage": {
+     "token_hv": {
+      "centroid": 0.0,
+      "ridge": 0.5,
+      "chance": 0.1111,
+      "pairwise_auc": 0.5,
+      "mean_same_cos": 1.0,
+      "mean_diff_cos": 1.0
+     },
+     "block0.position_hv": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.1111,
+      "pairwise_auc": 0.2863,
+      "mean_same_cos": -0.0781,
+      "mean_diff_cos": 0.0259
+     },
+     "block0.bound_hv": {
+      "centroid": 0.0,
+      "ridge": 0.5,
+      "chance": 0.1111,
+      "pairwise_auc": 0.5262,
+      "mean_same_cos": -0.0014,
+      "mean_diff_cos": 0.005
+     },
+     "block0.trace": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.1111,
+      "pairwise_auc": 0.5565,
+      "mean_same_cos": -0.0241,
+      "mean_diff_cos": 0.0051
+     },
+     "block1.trace": {
+      "centroid": 0.5,
+      "ridge": 0.0,
+      "chance": 0.1111,
+      "pairwise_auc": 0.5444,
+      "mean_same_cos": 0.3244,
+      "mean_diff_cos": 0.2978
+     },
+     "block1.memory_output": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.1111,
+      "pairwise_auc": 0.4073,
+      "mean_same_cos": 0.6957,
+      "mean_diff_cos": 0.7248
+     },
+     "block1.residual": {
+      "centroid": 0.5,
+      "ridge": 0.5,
+      "chance": 0.1111,
+      "pairwise_auc": 0.4758,
+      "mean_same_cos": 0.5977,
+      "mean_diff_cos": 0.6021
+     },
+     "final_normed": {
+      "centroid": 0.5,
+      "ridge": 0.5,
+      "chance": 0.1111,
+      "pairwise_auc": 0.4919,
+      "mean_same_cos": 0.6088,
+      "mean_diff_cos": 0.6115
+     }
+    }
+   },
+   "hop1": {
+    "task": "G_d4_hop1",
+    "n": 12,
+    "n_classes": 11,
+    "n_train": 11,
+    "n_test": 1,
+    "by_stage": {
+     "token_hv": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.0909,
+      "pairwise_auc": 0.5,
+      "mean_same_cos": 1.0,
+      "mean_diff_cos": 1.0
+     },
+     "block0.position_hv": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.0909,
+      "pairwise_auc": 0.5769,
+      "mean_same_cos": -0.0092,
+      "mean_diff_cos": 0.0201
+     },
+     "block0.bound_hv": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.0909,
+      "pairwise_auc": 0.6077,
+      "mean_same_cos": 0.0372,
+      "mean_diff_cos": 0.0041
+     },
+     "block0.trace": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.0909,
+      "pairwise_auc": 0.4923,
+      "mean_same_cos": -0.0319,
+      "mean_diff_cos": 0.0039
+     },
+     "block1.trace": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.0909,
+      "pairwise_auc": 0.5846,
+      "mean_same_cos": 0.3112,
+      "mean_diff_cos": 0.2993
+     },
+     "block1.memory_output": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.0909,
+      "pairwise_auc": 0.7692,
+      "mean_same_cos": 0.8234,
+      "mean_diff_cos": 0.7215
+     },
+     "block1.residual": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.0909,
+      "pairwise_auc": 0.7538,
+      "mean_same_cos": 0.6641,
+      "mean_diff_cos": 0.6008
+     },
+     "final_normed": {
+      "centroid": 0.0,
+      "ridge": 0.0,
+      "chance": 0.0909,
+      "pairwise_auc": 0.7077,
+      "mean_same_cos": 0.6678,
+      "mean_diff_cos": 0.6105
+     }
+    }
+   },
+   "n": 12
+  }
+ },
+ "P_entity_separation": {
+  "token_hv": {
+   "within_mean": 0.0,
+   "across_mean": 0.0,
+   "separability_ratio": 0.0,
+   "n_within": 5,
+   "n_across": 115
+  },
+  "block0.position_hv": {
+   "within_mean": 3.3586822509765626,
+   "across_mean": 12.619744790118673,
+   "separability_ratio": 3.7573500102456507,
+   "n_within": 5,
+   "n_across": 115
+  },
+  "block0.bound_hv": {
+   "within_mean": 0.33799784183502196,
+   "across_mean": 1.3636869078097136,
+   "separability_ratio": 4.0346024116785175,
+   "n_within": 5,
+   "n_across": 115
+  },
+  "block0.trace": {
+   "within_mean": 0.4698783397674561,
+   "across_mean": 1.7471559104863958,
+   "separability_ratio": 3.718315492795577,
+   "n_within": 5,
+   "n_across": 115
+  },
+  "block1.trace": {
+   "within_mean": 0.4044530391693115,
+   "across_mean": 1.4369287553825416,
+   "separability_ratio": 3.5527703249153153,
+   "n_within": 5,
+   "n_across": 115
+  },
+  "block1.memory_output": {
+   "within_mean": 2.1341915130615234,
+   "across_mean": 9.202500408341217,
+   "separability_ratio": 4.311937495778024,
+   "n_within": 5,
+   "n_across": 115
+  },
+  "block1.residual": {
+   "within_mean": 3.842232894897461,
+   "across_mean": 15.468665109307546,
+   "separability_ratio": 4.02595717970406,
+   "n_within": 5,
+   "n_across": 115
+  },
+  "final_normed": {
+   "within_mean": 2.3568897247314453,
+   "across_mean": 9.896316718225084,
+   "separability_ratio": 4.198888312160093,
+   "n_within": 5,
+   "n_across": 115
+  }
+ },
+ "P_sim_matrices": {
+  "token_hv": [
+   [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "final_normed": [
+   [
+    1.0,
+    0.666,
+    1.0,
+    0.496,
+    1.0,
+    0.666,
+    0.666,
+    0.496
+   ],
+   [
+    0.666,
+    1.0,
+    0.668,
+    0.53,
+    0.666,
+    1.0,
+    1.0,
+    0.53
+   ],
+   [
+    1.0,
+    0.668,
+    1.0,
+    0.497,
+    1.0,
+    0.668,
+    0.668,
+    0.497
+   ],
+   [
+    0.496,
+    0.53,
+    0.497,
+    1.0,
+    0.496,
+    0.53,
+    0.529,
+    1.0
+   ],
+   [
+    1.0,
+    0.666,
+    1.0,
+    0.496,
+    1.0,
+    0.666,
+    0.666,
+    0.496
+   ],
+   [
+    0.666,
+    1.0,
+    0.668,
+    0.53,
+    0.666,
+    1.0,
+    1.0,
+    0.53
+   ],
+   [
+    0.666,
+    1.0,
+    0.668,
+    0.529,
+    0.666,
+    1.0,
+    1.0,
+    0.529
+   ],
+   [
+    0.496,
+    0.53,
+    0.497,
+    1.0,
+    0.496,
+    0.53,
+    0.529,
+    1.0
+   ]
+  ]
+ },
+ "P_sim_labels": [
+  "Kira",
+  "Ember",
+  "Dalen",
+  "Zephyr",
+  "Brin",
+  "Pixie",
+  "Corda",
+  "Zephyr"
+ ],
+ "interventions": {
+  "entity_swap@block0.trace": {
+   "switch_rate": 0.1667,
+   "n": 6,
+   "mean_abs_nll_delta_answer": 1.6192
+  },
+  "entity_swap@block1.trace": {
+   "switch_rate": 0.3333,
+   "n": 6,
+   "mean_abs_nll_delta_answer": 1.7858
+  },
+  "entity_swap@block1.memory_output": {
+   "switch_rate": 1.0,
+   "n": 6,
+   "mean_abs_nll_delta_answer": 1.5357
+  },
+  "entity_swap@block1.residual": {
+   "switch_rate": 0.0,
+   "n": 6,
+   "mean_abs_nll_delta_answer": 0.0
+  },
+  "entity_swap@final_normed": {
+   "switch_rate": 0.0,
+   "n": 6,
+   "mean_abs_nll_delta_answer": 0.0
+  },
+  "zero_memory_b1": {
+   "switch_rate": 0.6667,
+   "n": 6,
+   "mean_abs_nll_delta_answer": 0.5862
+  },
+  "zero_trace_b1": {
+   "switch_rate": 1.0,
+   "n": 6,
+   "mean_abs_nll_delta_answer": 2.6051
+  },
+  "no_recurrence_b0": {
+   "switch_rate": 0.3333,
+   "n": 6,
+   "mean_abs_nll_delta_answer": 0.2475
+  },
+  "no_recurrence_b1": {
+   "switch_rate": 0.5,
+   "n": 6,
+   "mean_abs_nll_delta_answer": 0.4213
+  }
+ },
+ "R_sample": {
+  "n": 240,
+  "n_success": 35,
+  "n_fail": 205
+ },
+ "R_success_fail": {
+  "mean_within_success_cos": 0.3626,
+  "mean_within_fail_cos": 0.3544,
+  "mean_success_fail_cos": 0.3459
+ },
+ "R_v02_metrics": {
+  "n": 640,
+  "accuracy": 0.1515625,
+  "by_task": {
+   "compositional": 0.25,
+   "generalization": 0.1,
+   "multihop": 0.1375,
+   "relational": 0.14166666666666666,
+   "sequence": 0.15
+  },
+  "by_depth": {
+   "1": 0.16155419222903886,
+   "2": 0.12,
+   "3": 0.1346153846153846,
+   "4": 0.10204081632653061
+  },
+  "seen_accuracy": 0.2,
+  "unseen_accuracy": 0.1225
+ }
+}

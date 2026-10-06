@@ -37,6 +37,15 @@ ABLATION_DEFAULTS = {
     "randomized_positions": False,  # fixed random positional codes instead of roll
 }
 
+#: Diagnostic stage keys exposed by the staged forward pass.
+#: Per-layer keys use the ``block{i}.<stage>`` prefix; globals are unprefixed.
+DIAGNOSTIC_STAGES = (
+    "token_hv",
+    "position_hv", "bound_hv", "trace", "trace_norm",
+    "memory_input", "memory_output", "residual",
+    "final_normed", "logits",
+)
+
 MAX_RAND_POS = 512  # length of the fixed random-code table (sliced to T)
 
 
@@ -119,6 +128,74 @@ class HDCBlock(nn.Module):
             s[:, i, :] = acc
         return s
 
+    def bound_sequence(self, p: torch.Tensor) -> torch.Tensor:
+        """Per-position bound vectors without recurrence. p: [B,T,D] -> [B,T,D]."""
+        out = torch.empty_like(p)
+        for i in range(p.size(1)):
+            out[:, i, :] = self._bind_step(p[:, i, :])
+        return out
+
+    @staticmethod
+    def _apply_override(stages: dict, overrides: dict | None, key: str,
+                        value: torch.Tensor) -> torch.Tensor:
+        if overrides is not None and key in overrides:
+            ov = overrides[key]
+            value = ov(value) if callable(ov) else ov
+        return value
+
+    def forward_staged(self, x: torch.Tensor, overrides: dict | None = None,
+                       prefix: str = "block0") -> tuple[torch.Tensor, dict]:
+        """Block forward that also returns diagnostic stages.
+
+        Keys (prefixed): ``{prefix}.position_hv``, ``{prefix}.bound_hv``,
+        ``{prefix}.trace``, ``{prefix}.trace_norm``, ``{prefix}.memory_input``,
+        ``{prefix}.memory_output``, ``{prefix}.residual``.
+
+        ``overrides`` maps a stage key to a replacement tensor (same shape) or
+        a callable ``fn(old) -> new``. Mathematically meaningful interventions:
+        replacing ``trace``/``memory_output``/``position_hv``/``bound_hv`` and
+        continuing the forward pass. No parameters are added or changed.
+        """
+        ov = overrides or {}
+        p = self._position_encode(self.norm1(x))
+        p = self._apply_override({}, ov, f"{prefix}.position_hv", p)
+        bnd = self.bound_sequence(p)
+        bound_overridden = f"{prefix}.bound_hv" in ov
+        bnd = self._apply_override({}, ov, f"{prefix}.bound_hv", bnd)
+        if bound_overridden and not self.ablations["no_recurrence"]:
+            # Honor a bound_hv intervention inside the recurrence: discount-bundle
+            # the (possibly replaced) bound vectors instead of rebinding p.
+            g = self.gamma
+            s = torch.empty_like(bnd)
+            acc = torch.zeros(bnd.size(0), bnd.size(2),
+                              device=bnd.device, dtype=bnd.dtype)
+            for i in range(bnd.size(1)):
+                acc = g * acc + bnd[:, i, :]
+                s[:, i, :] = acc
+        elif bound_overridden:
+            s = bnd
+        else:
+            s = self.causal_bundle_trace(p)
+        s = self._apply_override({}, ov, f"{prefix}.trace", s)
+        stages = {
+            f"{prefix}.position_hv": p.detach() if not p.requires_grad else p,
+            f"{prefix}.bound_hv": bnd.detach() if not bnd.requires_grad else bnd,
+        }
+        # normalize bundle magnitude so depth is stable
+        s_n = F.normalize(s, p=2, dim=-1, eps=1e-8) * math.sqrt(self.dimension)
+        stages[f"{prefix}.trace"] = s.detach() if not s.requires_grad else s
+        stages[f"{prefix}.trace_norm"] = s_n.detach() if not s_n.requires_grad else s_n
+        h = x + s_n
+        mem_in = self.norm2(h)
+        stages[f"{prefix}.memory_input"] = mem_in.detach() if not mem_in.requires_grad else mem_in
+        mem_out = self.memory(mem_in)
+        mem_out = self._apply_override({}, ov, f"{prefix}.memory_output", mem_out)
+        stages[f"{prefix}.memory_output"] = (
+            mem_out.detach() if not mem_out.requires_grad else mem_out)
+        out = h + mem_out
+        stages[f"{prefix}.residual"] = out.detach() if not out.requires_grad else out
+        return out, stages
+
     def forward(self, x: torch.Tensor) -> torch.Tensor:
         # 1. absolute position via permutation (HDC order encoding;
         #    ablatable: identity under no_permutation, random codes control)
@@ -175,14 +252,50 @@ class HDCLanguageModel(nn.Module):
             f"{k}={v}" if not isinstance(v, bool) else k for k, v in
             sorted(self.ablations.items()) if v is not False and v is not None)
 
-    def forward(self, input_ids: torch.Tensor) -> torch.Tensor:
-        """input_ids: [B,T] -> logits: [B,T,V]. Logit t predicts token t+1."""
+    def forward(self, input_ids: torch.Tensor, return_diagnostics: bool = False,
+                interventions: dict | None = None) -> torch.Tensor:
+        """input_ids: [B,T] -> logits: [B,T,V]. Logit t predicts token t+1.
+
+        Diagnostic mode (``return_diagnostics=True``) also returns a dict of
+        internal stages without changing numerics: ``(logits, stages)`` where
+        stages contains ``token_hv`` plus per-block ``block{i}.<stage>`` keys
+        (see :data:`DIAGNOSTIC_STAGES`), ``final_normed`` and ``logits``.
+
+        ``interventions`` maps a stage key to a replacement tensor (same shape)
+        or ``fn(old) -> new``; the forward pass continues from the replaced
+        value. Default (``None``/``False``) is byte-identical to v0.2.
+        No parameters are added; checkpoints remain loadable.
+        """
         if input_ids.dim() != 2:
             raise ValueError(f"expected [B,T], got {tuple(input_ids.shape)}")
+        if not return_diagnostics and not interventions:
+            # Fast default path: exactly the v0.2 computation.
+            x = self.token_hv(input_ids) * math.sqrt(self.config["dimension"])
+            for blk in self.blocks:
+                x = blk(x)
+            return self.lm_head(self.final_norm(x))
+        return self.forward_staged(input_ids, interventions=interventions)
+
+    def forward_staged(self, input_ids: torch.Tensor,
+                       interventions: dict | None = None) -> tuple[torch.Tensor, dict]:
+        """Staged forward returning ``(logits, stages)`` with optional overrides."""
+        if input_ids.dim() != 2:
+            raise ValueError(f"expected [B,T], got {tuple(input_ids.shape)}")
+        ov = interventions or {}
+        stages: dict = {}
         x = self.token_hv(input_ids) * math.sqrt(self.config["dimension"])
-        for blk in self.blocks:
-            x = blk(x)
-        return self.lm_head(self.final_norm(x))
+        if "token_hv" in ov:
+            repl = ov["token_hv"]
+            x = repl(x) if callable(repl) else repl
+        stages["token_hv"] = x.detach() if not x.requires_grad else x
+        for i, blk in enumerate(self.blocks):
+            x, bdiag = blk.forward_staged(x, overrides=ov, prefix=f"block{i}")
+            stages.update(bdiag)
+        final = self.final_norm(x)
+        stages["final_normed"] = final.detach() if not final.requires_grad else final
+        logits = self.lm_head(final)
+        stages["logits"] = logits.detach() if not logits.requires_grad else logits
+        return logits, stages
 
     @staticmethod
     def causal_loss(logits: torch.Tensor, targets: torch.Tensor,

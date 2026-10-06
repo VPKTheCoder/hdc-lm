@@ -1,0 +1,8606 @@
+[
+ {
+  "id": "tokid-0",
+  "suite": "token_identity",
+  "premises": [
+   "Kira arrived."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Kira."
+  ],
+  "answer": " Kira.",
+  "metadata": {
+   "entities": [
+    "Kira"
+   ],
+   "target": "Kira",
+   "carrier": "{e} arrived.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-1",
+  "suite": "token_identity",
+  "premises": [
+   "Ember is here."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Ember.",
+   " Zephyr."
+  ],
+  "answer": " Ember.",
+  "metadata": {
+   "entities": [
+    "Ember"
+   ],
+   "target": "Ember",
+   "carrier": "{e} is here.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "tokid-2",
+  "suite": "token_identity",
+  "premises": [
+   "We saw Dalen."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Greta."
+  ],
+  "answer": " Dalen.",
+  "metadata": {
+   "entities": [
+    "Dalen"
+   ],
+   "target": "Dalen",
+   "carrier": "We saw {e}.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-3",
+  "suite": "token_identity",
+  "premises": [
+   "Zephyr is here."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Ember.",
+   " Zephyr."
+  ],
+  "answer": " Zephyr.",
+  "metadata": {
+   "entities": [
+    "Zephyr"
+   ],
+   "target": "Zephyr",
+   "carrier": "{e} is here.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "tokid-4",
+  "suite": "token_identity",
+  "premises": [
+   "Brin arrived."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda."
+  ],
+  "answer": " Brin.",
+  "metadata": {
+   "entities": [
+    "Brin"
+   ],
+   "target": "Brin",
+   "carrier": "{e} arrived.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-5",
+  "suite": "token_identity",
+  "premises": [
+   "Pixie is here."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Pixie.",
+   " Zephyr."
+  ],
+  "answer": " Pixie.",
+  "metadata": {
+   "entities": [
+    "Pixie"
+   ],
+   "target": "Pixie",
+   "carrier": "{e} is here.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "tokid-6",
+  "suite": "token_identity",
+  "premises": [
+   "Corda arrived."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Joren."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Corda"
+   ],
+   "target": "Corda",
+   "carrier": "{e} arrived.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-7",
+  "suite": "token_identity",
+  "premises": [
+   "Zephyr is here."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Ember.",
+   " Zephyr."
+  ],
+  "answer": " Zephyr.",
+  "metadata": {
+   "entities": [
+    "Zephyr"
+   ],
+   "target": "Zephyr",
+   "carrier": "{e} is here.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "tokid-8",
+  "suite": "token_identity",
+  "premises": [
+   "We saw Hob."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Hob.",
+   " Ludo."
+  ],
+  "answer": " Hob.",
+  "metadata": {
+   "entities": [
+    "Hob"
+   ],
+   "target": "Hob",
+   "carrier": "We saw {e}.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-9",
+  "suite": "token_identity",
+  "premises": [
+   "We saw Drift."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift.",
+   " Zephyr."
+  ],
+  "answer": " Drift.",
+  "metadata": {
+   "entities": [
+    "Drift"
+   ],
+   "target": "Drift",
+   "carrier": "We saw {e}.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "tokid-10",
+  "suite": "token_identity",
+  "premises": [
+   "Mira is here."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Mira."
+  ],
+  "answer": " Mira.",
+  "metadata": {
+   "entities": [
+    "Mira"
+   ],
+   "target": "Mira",
+   "carrier": "{e} is here.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-11",
+  "suite": "token_identity",
+  "premises": [
+   "Zephyr is here."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Ember.",
+   " Zephyr."
+  ],
+  "answer": " Zephyr.",
+  "metadata": {
+   "entities": [
+    "Zephyr"
+   ],
+   "target": "Zephyr",
+   "carrier": "{e} is here.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "tokid-12",
+  "suite": "token_identity",
+  "premises": [
+   "Joren is here."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Greta.",
+   " Joren."
+  ],
+  "answer": " Joren.",
+  "metadata": {
+   "entities": [
+    "Joren"
+   ],
+   "target": "Joren",
+   "carrier": "{e} is here.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-13",
+  "suite": "token_identity",
+  "premises": [
+   "We saw Drift."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift.",
+   " Zephyr."
+  ],
+  "answer": " Drift.",
+  "metadata": {
+   "entities": [
+    "Drift"
+   ],
+   "target": "Drift",
+   "carrier": "We saw {e}.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "tokid-14",
+  "suite": "token_identity",
+  "premises": [
+   "We saw Joren."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Ilsa.",
+   " Joren."
+  ],
+  "answer": " Joren.",
+  "metadata": {
+   "entities": [
+    "Joren"
+   ],
+   "target": "Joren",
+   "carrier": "We saw {e}.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-15",
+  "suite": "token_identity",
+  "premises": [
+   "We saw Quasar."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Quasar.",
+   " Zephyr."
+  ],
+  "answer": " Quasar.",
+  "metadata": {
+   "entities": [
+    "Quasar"
+   ],
+   "target": "Quasar",
+   "carrier": "We saw {e}.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "tokid-16",
+  "suite": "token_identity",
+  "premises": [
+   "Greta is here."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Fenn.",
+   " Greta."
+  ],
+  "answer": " Greta.",
+  "metadata": {
+   "entities": [
+    "Greta"
+   ],
+   "target": "Greta",
+   "carrier": "{e} is here.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-17",
+  "suite": "token_identity",
+  "premises": [
+   "We saw Drift."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift.",
+   " Zephyr."
+  ],
+  "answer": " Drift.",
+  "metadata": {
+   "entities": [
+    "Drift"
+   ],
+   "target": "Drift",
+   "carrier": "We saw {e}.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "tokid-18",
+  "suite": "token_identity",
+  "premises": [
+   "Brin is here."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Kira."
+  ],
+  "answer": " Brin.",
+  "metadata": {
+   "entities": [
+    "Brin"
+   ],
+   "target": "Brin",
+   "carrier": "{e} is here.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-19",
+  "suite": "token_identity",
+  "premises": [
+   "Pixie arrived."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Ember.",
+   " Pixie."
+  ],
+  "answer": " Pixie.",
+  "metadata": {
+   "entities": [
+    "Pixie"
+   ],
+   "target": "Pixie",
+   "carrier": "{e} arrived.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "tokid-20",
+  "suite": "token_identity",
+  "premises": [
+   "We saw Kira."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Hob.",
+   " Kira."
+  ],
+  "answer": " Kira.",
+  "metadata": {
+   "entities": [
+    "Kira"
+   ],
+   "target": "Kira",
+   "carrier": "We saw {e}.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-21",
+  "suite": "token_identity",
+  "premises": [
+   "Pixie arrived."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Nomad.",
+   " Pixie."
+  ],
+  "answer": " Pixie.",
+  "metadata": {
+   "entities": [
+    "Pixie"
+   ],
+   "target": "Pixie",
+   "carrier": "{e} arrived.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "tokid-22",
+  "suite": "token_identity",
+  "premises": [
+   "Hob is here."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Hob.",
+   " Nils."
+  ],
+  "answer": " Hob.",
+  "metadata": {
+   "entities": [
+    "Hob"
+   ],
+   "target": "Hob",
+   "carrier": "{e} is here.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-23",
+  "suite": "token_identity",
+  "premises": [
+   "Ember is here."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Ember.",
+   " Quasar."
+  ],
+  "answer": " Ember.",
+  "metadata": {
+   "entities": [
+    "Ember"
+   ],
+   "target": "Ember",
+   "carrier": "{e} is here.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "tokid-24",
+  "suite": "token_identity",
+  "premises": [
+   "Joren arrived."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Ilsa.",
+   " Joren."
+  ],
+  "answer": " Joren.",
+  "metadata": {
+   "entities": [
+    "Joren"
+   ],
+   "target": "Joren",
+   "carrier": "{e} arrived.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-25",
+  "suite": "token_identity",
+  "premises": [
+   "Nomad arrived."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift.",
+   " Nomad."
+  ],
+  "answer": " Nomad.",
+  "metadata": {
+   "entities": [
+    "Nomad"
+   ],
+   "target": "Nomad",
+   "carrier": "{e} arrived.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "tokid-26",
+  "suite": "token_identity",
+  "premises": [
+   "We saw Corda."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Corda"
+   ],
+   "target": "Corda",
+   "carrier": "We saw {e}.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-27",
+  "suite": "token_identity",
+  "premises": [
+   "Pixie arrived."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Pixie.",
+   " Quasar."
+  ],
+  "answer": " Pixie.",
+  "metadata": {
+   "entities": [
+    "Pixie"
+   ],
+   "target": "Pixie",
+   "carrier": "{e} arrived.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "tokid-28",
+  "suite": "token_identity",
+  "premises": [
+   "Evara arrived."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Evara.",
+   " Pell."
+  ],
+  "answer": " Evara.",
+  "metadata": {
+   "entities": [
+    "Evara"
+   ],
+   "target": "Evara",
+   "carrier": "{e} arrived.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-29",
+  "suite": "token_identity",
+  "premises": [
+   "We saw Pixie."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Pixie.",
+   " Zephyr."
+  ],
+  "answer": " Pixie.",
+  "metadata": {
+   "entities": [
+    "Pixie"
+   ],
+   "target": "Pixie",
+   "carrier": "We saw {e}.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "tokid-30",
+  "suite": "token_identity",
+  "premises": [
+   "We saw Corda."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Nils."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Corda"
+   ],
+   "target": "Corda",
+   "carrier": "We saw {e}.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-31",
+  "suite": "token_identity",
+  "premises": [
+   "Drift arrived."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift.",
+   " Nomad."
+  ],
+  "answer": " Drift.",
+  "metadata": {
+   "entities": [
+    "Drift"
+   ],
+   "target": "Drift",
+   "carrier": "{e} arrived.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "tokid-32",
+  "suite": "token_identity",
+  "premises": [
+   "Ludo arrived."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Joren.",
+   " Ludo."
+  ],
+  "answer": " Ludo.",
+  "metadata": {
+   "entities": [
+    "Ludo"
+   ],
+   "target": "Ludo",
+   "carrier": "{e} arrived.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-33",
+  "suite": "token_identity",
+  "premises": [
+   "Drift is here."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift.",
+   " Pixie."
+  ],
+  "answer": " Drift.",
+  "metadata": {
+   "entities": [
+    "Drift"
+   ],
+   "target": "Drift",
+   "carrier": "{e} is here.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "tokid-34",
+  "suite": "token_identity",
+  "premises": [
+   "Corda arrived."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Fenn."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Corda"
+   ],
+   "target": "Corda",
+   "carrier": "{e} arrived.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-35",
+  "suite": "token_identity",
+  "premises": [
+   "Ember is here."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Ember.",
+   " Zephyr."
+  ],
+  "answer": " Ember.",
+  "metadata": {
+   "entities": [
+    "Ember"
+   ],
+   "target": "Ember",
+   "carrier": "{e} is here.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "tokid-36",
+  "suite": "token_identity",
+  "premises": [
+   "We saw Joren."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Joren.",
+   " Ludo."
+  ],
+  "answer": " Joren.",
+  "metadata": {
+   "entities": [
+    "Joren"
+   ],
+   "target": "Joren",
+   "carrier": "We saw {e}.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-37",
+  "suite": "token_identity",
+  "premises": [
+   "Ember arrived."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Ember.",
+   " Pixie."
+  ],
+  "answer": " Ember.",
+  "metadata": {
+   "entities": [
+    "Ember"
+   ],
+   "target": "Ember",
+   "carrier": "{e} arrived.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "tokid-38",
+  "suite": "token_identity",
+  "premises": [
+   "We saw Mira."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Mira.",
+   " Pell."
+  ],
+  "answer": " Mira.",
+  "metadata": {
+   "entities": [
+    "Mira"
+   ],
+   "target": "Mira",
+   "carrier": "We saw {e}.",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "tokid-39",
+  "suite": "token_identity",
+  "premises": [
+   "Nomad arrived."
+  ],
+  "query": "Who is here?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Nomad.",
+   " Zephyr."
+  ],
+  "answer": " Nomad.",
+  "metadata": {
+   "entities": [
+    "Nomad"
+   ],
+   "target": "Nomad",
+   "carrier": "{e} arrived.",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-0",
+  "suite": "binding",
+  "premises": [
+   "Fenn is the guard.",
+   "Corda is the painter."
+  ],
+  "query": "Who is the guard?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Fenn."
+  ],
+  "answer": " Fenn.",
+  "metadata": {
+   "entities": [
+    "Fenn",
+    "Corda"
+   ],
+   "roles": [
+    "guard",
+    "painter"
+   ],
+   "target_entity": "Fenn",
+   "target_role": "guard",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-1",
+  "suite": "binding",
+  "premises": [
+   "Zephyr is the carver.",
+   "Pixie is the guard."
+  ],
+  "query": "Who is the carver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Pixie.",
+   " Zephyr."
+  ],
+  "answer": " Zephyr.",
+  "metadata": {
+   "entities": [
+    "Zephyr",
+    "Pixie"
+   ],
+   "roles": [
+    "carver",
+    "guard"
+   ],
+   "target_entity": "Zephyr",
+   "target_role": "carver",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-2",
+  "suite": "binding",
+  "premises": [
+   "Ludo is the weaver.",
+   "Dalen is the painter."
+  ],
+  "query": "Who is the weaver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Ludo."
+  ],
+  "answer": " Ludo.",
+  "metadata": {
+   "entities": [
+    "Ludo",
+    "Dalen"
+   ],
+   "roles": [
+    "weaver",
+    "painter"
+   ],
+   "target_entity": "Ludo",
+   "target_role": "weaver",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-3",
+  "suite": "binding",
+  "premises": [
+   "Brin is the painter.",
+   "Quasar is the weaver."
+  ],
+  "query": "Who is the painter?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Quasar."
+  ],
+  "answer": " Brin.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Quasar"
+   ],
+   "roles": [
+    "painter",
+    "weaver"
+   ],
+   "target_entity": "Brin",
+   "target_role": "painter",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-4",
+  "suite": "binding",
+  "premises": [
+   "Greta is the carver.",
+   "Ilsa is the guard."
+  ],
+  "query": "Who is the carver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Greta.",
+   " Ilsa."
+  ],
+  "answer": " Greta.",
+  "metadata": {
+   "entities": [
+    "Greta",
+    "Ilsa"
+   ],
+   "roles": [
+    "carver",
+    "guard"
+   ],
+   "target_entity": "Greta",
+   "target_role": "carver",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-5",
+  "suite": "binding",
+  "premises": [
+   "Aster is the carver.",
+   "Corda is the weaver."
+  ],
+  "query": "Who is the carver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda."
+  ],
+  "answer": " Aster.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Corda"
+   ],
+   "roles": [
+    "carver",
+    "weaver"
+   ],
+   "target_entity": "Aster",
+   "target_role": "carver",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-6",
+  "suite": "binding",
+  "premises": [
+   "Greta is the weaver.",
+   "Fenn is the guard."
+  ],
+  "query": "Who is the weaver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Fenn.",
+   " Greta."
+  ],
+  "answer": " Greta.",
+  "metadata": {
+   "entities": [
+    "Greta",
+    "Fenn"
+   ],
+   "roles": [
+    "weaver",
+    "guard"
+   ],
+   "target_entity": "Greta",
+   "target_role": "weaver",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-7",
+  "suite": "binding",
+  "premises": [
+   "Nomad is the painter.",
+   "Quasar is the guard."
+  ],
+  "query": "Who is the painter?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Nomad.",
+   " Quasar."
+  ],
+  "answer": " Nomad.",
+  "metadata": {
+   "entities": [
+    "Nomad",
+    "Quasar"
+   ],
+   "roles": [
+    "painter",
+    "guard"
+   ],
+   "target_entity": "Nomad",
+   "target_role": "painter",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-8",
+  "suite": "binding",
+  "premises": [
+   "Dalen is the painter.",
+   "Kira is the guard."
+  ],
+  "query": "Who is the painter?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Kira."
+  ],
+  "answer": " Dalen.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Kira"
+   ],
+   "roles": [
+    "painter",
+    "guard"
+   ],
+   "target_entity": "Dalen",
+   "target_role": "painter",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-9",
+  "suite": "binding",
+  "premises": [
+   "Brin is the carver.",
+   "Nomad is the painter."
+  ],
+  "query": "Who is the carver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Nomad."
+  ],
+  "answer": " Brin.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Nomad"
+   ],
+   "roles": [
+    "carver",
+    "painter"
+   ],
+   "target_entity": "Brin",
+   "target_role": "carver",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-10",
+  "suite": "binding",
+  "premises": [
+   "Aster is the weaver.",
+   "Corda is the carver."
+  ],
+  "query": "Who is the weaver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda."
+  ],
+  "answer": " Aster.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Corda"
+   ],
+   "roles": [
+    "weaver",
+    "carver"
+   ],
+   "target_entity": "Aster",
+   "target_role": "weaver",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-11",
+  "suite": "binding",
+  "premises": [
+   "Ember is the painter.",
+   "Dalen is the carver."
+  ],
+  "query": "Who is the painter?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Ember."
+  ],
+  "answer": " Ember.",
+  "metadata": {
+   "entities": [
+    "Ember",
+    "Dalen"
+   ],
+   "roles": [
+    "painter",
+    "carver"
+   ],
+   "target_entity": "Ember",
+   "target_role": "painter",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-12",
+  "suite": "binding",
+  "premises": [
+   "Ilsa is the guard.",
+   "Joren is the painter."
+  ],
+  "query": "Who is the guard?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Ilsa.",
+   " Joren."
+  ],
+  "answer": " Ilsa.",
+  "metadata": {
+   "entities": [
+    "Ilsa",
+    "Joren"
+   ],
+   "roles": [
+    "guard",
+    "painter"
+   ],
+   "target_entity": "Ilsa",
+   "target_role": "guard",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-13",
+  "suite": "binding",
+  "premises": [
+   "Corda is the weaver.",
+   "Aster is the painter."
+  ],
+  "query": "Who is the weaver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Aster"
+   ],
+   "roles": [
+    "weaver",
+    "painter"
+   ],
+   "target_entity": "Corda",
+   "target_role": "weaver",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-14",
+  "suite": "binding",
+  "premises": [
+   "Greta is the weaver.",
+   "Brin is the carver."
+  ],
+  "query": "Who is the weaver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Greta."
+  ],
+  "answer": " Greta.",
+  "metadata": {
+   "entities": [
+    "Greta",
+    "Brin"
+   ],
+   "roles": [
+    "weaver",
+    "carver"
+   ],
+   "target_entity": "Greta",
+   "target_role": "weaver",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-15",
+  "suite": "binding",
+  "premises": [
+   "Aster is the painter.",
+   "Zephyr is the guard."
+  ],
+  "query": "Who is the painter?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Zephyr."
+  ],
+  "answer": " Aster.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Zephyr"
+   ],
+   "roles": [
+    "painter",
+    "guard"
+   ],
+   "target_entity": "Aster",
+   "target_role": "painter",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-16",
+  "suite": "binding",
+  "premises": [
+   "Dalen is the painter.",
+   "Hob is the guard."
+  ],
+  "query": "Who is the painter?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Hob."
+  ],
+  "answer": " Dalen.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Hob"
+   ],
+   "roles": [
+    "painter",
+    "guard"
+   ],
+   "target_entity": "Dalen",
+   "target_role": "painter",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-17",
+  "suite": "binding",
+  "premises": [
+   "Ember is the guard.",
+   "Zephyr is the weaver."
+  ],
+  "query": "Who is the guard?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Ember.",
+   " Zephyr."
+  ],
+  "answer": " Ember.",
+  "metadata": {
+   "entities": [
+    "Ember",
+    "Zephyr"
+   ],
+   "roles": [
+    "guard",
+    "weaver"
+   ],
+   "target_entity": "Ember",
+   "target_role": "guard",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-18",
+  "suite": "binding",
+  "premises": [
+   "Joren is the guard.",
+   "Corda is the painter."
+  ],
+  "query": "Who is the guard?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Joren."
+  ],
+  "answer": " Joren.",
+  "metadata": {
+   "entities": [
+    "Joren",
+    "Corda"
+   ],
+   "roles": [
+    "guard",
+    "painter"
+   ],
+   "target_entity": "Joren",
+   "target_role": "guard",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-19",
+  "suite": "binding",
+  "premises": [
+   "Dalen is the guard.",
+   "Zephyr is the weaver."
+  ],
+  "query": "Who is the guard?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Zephyr."
+  ],
+  "answer": " Dalen.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Zephyr"
+   ],
+   "roles": [
+    "guard",
+    "weaver"
+   ],
+   "target_entity": "Dalen",
+   "target_role": "guard",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-20",
+  "suite": "binding",
+  "premises": [
+   "Joren is the painter.",
+   "Greta is the carver."
+  ],
+  "query": "Who is the painter?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Greta.",
+   " Joren."
+  ],
+  "answer": " Joren.",
+  "metadata": {
+   "entities": [
+    "Joren",
+    "Greta"
+   ],
+   "roles": [
+    "painter",
+    "carver"
+   ],
+   "target_entity": "Joren",
+   "target_role": "painter",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-21",
+  "suite": "binding",
+  "premises": [
+   "Drift is the carver.",
+   "Ember is the painter."
+  ],
+  "query": "Who is the carver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift.",
+   " Ember."
+  ],
+  "answer": " Drift.",
+  "metadata": {
+   "entities": [
+    "Drift",
+    "Ember"
+   ],
+   "roles": [
+    "carver",
+    "painter"
+   ],
+   "target_entity": "Drift",
+   "target_role": "carver",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-22",
+  "suite": "binding",
+  "premises": [
+   "Brin is the weaver.",
+   "Ludo is the painter."
+  ],
+  "query": "Who is the weaver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Ludo."
+  ],
+  "answer": " Brin.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Ludo"
+   ],
+   "roles": [
+    "weaver",
+    "painter"
+   ],
+   "target_entity": "Brin",
+   "target_role": "weaver",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-23",
+  "suite": "binding",
+  "premises": [
+   "Brin is the carver.",
+   "Dalen is the guard."
+  ],
+  "query": "Who is the carver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen."
+  ],
+  "answer": " Brin.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Dalen"
+   ],
+   "roles": [
+    "carver",
+    "guard"
+   ],
+   "target_entity": "Brin",
+   "target_role": "carver",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-24",
+  "suite": "binding",
+  "premises": [
+   "Corda is the carver.",
+   "Brin is the weaver."
+  ],
+  "query": "Who is the carver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Brin"
+   ],
+   "roles": [
+    "carver",
+    "weaver"
+   ],
+   "target_entity": "Corda",
+   "target_role": "carver",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-25",
+  "suite": "binding",
+  "premises": [
+   "Drift is the painter.",
+   "Brin is the carver."
+  ],
+  "query": "Who is the painter?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift."
+  ],
+  "answer": " Drift.",
+  "metadata": {
+   "entities": [
+    "Drift",
+    "Brin"
+   ],
+   "roles": [
+    "painter",
+    "carver"
+   ],
+   "target_entity": "Drift",
+   "target_role": "painter",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-26",
+  "suite": "binding",
+  "premises": [
+   "Aster is the carver.",
+   "Dalen is the guard."
+  ],
+  "query": "Who is the carver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen."
+  ],
+  "answer": " Aster.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Dalen"
+   ],
+   "roles": [
+    "carver",
+    "guard"
+   ],
+   "target_entity": "Aster",
+   "target_role": "carver",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-27",
+  "suite": "binding",
+  "premises": [
+   "Corda is the carver.",
+   "Zephyr is the weaver."
+  ],
+  "query": "Who is the carver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Zephyr."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Zephyr"
+   ],
+   "roles": [
+    "carver",
+    "weaver"
+   ],
+   "target_entity": "Corda",
+   "target_role": "carver",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-28",
+  "suite": "binding",
+  "premises": [
+   "Brin is the carver.",
+   "Evara is the guard."
+  ],
+  "query": "Who is the carver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Evara."
+  ],
+  "answer": " Brin.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Evara"
+   ],
+   "roles": [
+    "carver",
+    "guard"
+   ],
+   "target_entity": "Brin",
+   "target_role": "carver",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-29",
+  "suite": "binding",
+  "premises": [
+   "Ember is the carver.",
+   "Pixie is the weaver."
+  ],
+  "query": "Who is the carver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Ember.",
+   " Pixie."
+  ],
+  "answer": " Ember.",
+  "metadata": {
+   "entities": [
+    "Ember",
+    "Pixie"
+   ],
+   "roles": [
+    "carver",
+    "weaver"
+   ],
+   "target_entity": "Ember",
+   "target_role": "carver",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-30",
+  "suite": "binding",
+  "premises": [
+   "Dalen is the painter.",
+   "Joren is the guard."
+  ],
+  "query": "Who is the painter?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Joren."
+  ],
+  "answer": " Dalen.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Joren"
+   ],
+   "roles": [
+    "painter",
+    "guard"
+   ],
+   "target_entity": "Dalen",
+   "target_role": "painter",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-31",
+  "suite": "binding",
+  "premises": [
+   "Aster is the painter.",
+   "Pixie is the carver."
+  ],
+  "query": "Who is the painter?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Pixie."
+  ],
+  "answer": " Aster.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Pixie"
+   ],
+   "roles": [
+    "painter",
+    "carver"
+   ],
+   "target_entity": "Aster",
+   "target_role": "painter",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-32",
+  "suite": "binding",
+  "premises": [
+   "Hob is the guard.",
+   "Fenn is the weaver."
+  ],
+  "query": "Who is the guard?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Fenn.",
+   " Hob."
+  ],
+  "answer": " Hob.",
+  "metadata": {
+   "entities": [
+    "Hob",
+    "Fenn"
+   ],
+   "roles": [
+    "guard",
+    "weaver"
+   ],
+   "target_entity": "Hob",
+   "target_role": "guard",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-33",
+  "suite": "binding",
+  "premises": [
+   "Drift is the carver.",
+   "Brin is the guard."
+  ],
+  "query": "Who is the carver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift."
+  ],
+  "answer": " Drift.",
+  "metadata": {
+   "entities": [
+    "Drift",
+    "Brin"
+   ],
+   "roles": [
+    "carver",
+    "guard"
+   ],
+   "target_entity": "Drift",
+   "target_role": "carver",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-34",
+  "suite": "binding",
+  "premises": [
+   "Ludo is the carver.",
+   "Joren is the painter."
+  ],
+  "query": "Who is the carver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Joren.",
+   " Ludo."
+  ],
+  "answer": " Ludo.",
+  "metadata": {
+   "entities": [
+    "Ludo",
+    "Joren"
+   ],
+   "roles": [
+    "carver",
+    "painter"
+   ],
+   "target_entity": "Ludo",
+   "target_role": "carver",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-35",
+  "suite": "binding",
+  "premises": [
+   "Ember is the guard.",
+   "Dalen is the weaver."
+  ],
+  "query": "Who is the guard?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Ember."
+  ],
+  "answer": " Ember.",
+  "metadata": {
+   "entities": [
+    "Ember",
+    "Dalen"
+   ],
+   "roles": [
+    "guard",
+    "weaver"
+   ],
+   "target_entity": "Ember",
+   "target_role": "guard",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-36",
+  "suite": "binding",
+  "premises": [
+   "Brin is the weaver.",
+   "Dalen is the guard."
+  ],
+  "query": "Who is the weaver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen."
+  ],
+  "answer": " Brin.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Dalen"
+   ],
+   "roles": [
+    "weaver",
+    "guard"
+   ],
+   "target_entity": "Brin",
+   "target_role": "weaver",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-37",
+  "suite": "binding",
+  "premises": [
+   "Ember is the weaver.",
+   "Pixie is the carver."
+  ],
+  "query": "Who is the weaver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Ember.",
+   " Pixie."
+  ],
+  "answer": " Ember.",
+  "metadata": {
+   "entities": [
+    "Ember",
+    "Pixie"
+   ],
+   "roles": [
+    "weaver",
+    "carver"
+   ],
+   "target_entity": "Ember",
+   "target_role": "weaver",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "bind-38",
+  "suite": "binding",
+  "premises": [
+   "Joren is the weaver.",
+   "Aster is the carver."
+  ],
+  "query": "Who is the weaver?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Joren."
+  ],
+  "answer": " Joren.",
+  "metadata": {
+   "entities": [
+    "Joren",
+    "Aster"
+   ],
+   "roles": [
+    "weaver",
+    "carver"
+   ],
+   "target_entity": "Joren",
+   "target_role": "weaver",
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "bind-39",
+  "suite": "binding",
+  "premises": [
+   "Ember is the guard.",
+   "Quasar is the painter."
+  ],
+  "query": "Who is the guard?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Ember.",
+   " Quasar."
+  ],
+  "answer": " Ember.",
+  "metadata": {
+   "entities": [
+    "Ember",
+    "Quasar"
+   ],
+   "roles": [
+    "guard",
+    "painter"
+   ],
+   "target_entity": "Ember",
+   "target_role": "guard",
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "order-0",
+  "suite": "order",
+  "premises": [
+   "Ludo follows Dalen."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Ludo."
+  ],
+  "answer": " Ludo.",
+  "metadata": {
+   "entities": [
+    "Ludo",
+    "Dalen"
+   ],
+   "order": [
+    "Ludo",
+    "Dalen"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-0",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-1",
+  "suite": "order",
+  "premises": [
+   "Dalen follows Ludo."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Ludo."
+  ],
+  "answer": " Dalen.",
+  "metadata": {
+   "entities": [
+    "Ludo",
+    "Dalen"
+   ],
+   "order": [
+    "Dalen",
+    "Ludo"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-0",
+   "flip": 1
+  }
+ },
+ {
+  "id": "order-2",
+  "suite": "order",
+  "premises": [
+   "Hob then Corda then Greta."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Greta.",
+   " Hob."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Hob",
+    "Corda",
+    "Greta"
+   ],
+   "order": [
+    "Hob",
+    "Corda",
+    "Greta"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-1",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-3",
+  "suite": "order",
+  "premises": [
+   "Hob then Greta then Corda."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Greta.",
+   " Hob."
+  ],
+  "answer": " Greta.",
+  "metadata": {
+   "entities": [
+    "Hob",
+    "Corda",
+    "Greta"
+   ],
+   "order": [
+    "Hob",
+    "Greta",
+    "Corda"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-1",
+   "flip": 1
+  }
+ },
+ {
+  "id": "order-4",
+  "suite": "order",
+  "premises": [
+   "Kira follows Fenn."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Fenn.",
+   " Kira."
+  ],
+  "answer": " Kira.",
+  "metadata": {
+   "entities": [
+    "Kira",
+    "Fenn"
+   ],
+   "order": [
+    "Kira",
+    "Fenn"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-2",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-5",
+  "suite": "order",
+  "premises": [
+   "Fenn follows Kira."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Fenn.",
+   " Kira."
+  ],
+  "answer": " Fenn.",
+  "metadata": {
+   "entities": [
+    "Kira",
+    "Fenn"
+   ],
+   "order": [
+    "Fenn",
+    "Kira"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-2",
+   "flip": 1
+  }
+ },
+ {
+  "id": "order-6",
+  "suite": "order",
+  "premises": [
+   "Brin then Greta then Hob."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Greta.",
+   " Hob."
+  ],
+  "answer": " Greta.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Greta",
+    "Hob"
+   ],
+   "order": [
+    "Brin",
+    "Greta",
+    "Hob"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-3",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-7",
+  "suite": "order",
+  "premises": [
+   "Brin then Hob then Greta."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Greta.",
+   " Hob."
+  ],
+  "answer": " Hob.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Greta",
+    "Hob"
+   ],
+   "order": [
+    "Brin",
+    "Hob",
+    "Greta"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-3",
+   "flip": 1
+  }
+ },
+ {
+  "id": "order-8",
+  "suite": "order",
+  "premises": [
+   "Greta follows Brin."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Greta."
+  ],
+  "answer": " Greta.",
+  "metadata": {
+   "entities": [
+    "Greta",
+    "Brin"
+   ],
+   "order": [
+    "Greta",
+    "Brin"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-4",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-9",
+  "suite": "order",
+  "premises": [
+   "Brin follows Greta."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Greta."
+  ],
+  "answer": " Brin.",
+  "metadata": {
+   "entities": [
+    "Greta",
+    "Brin"
+   ],
+   "order": [
+    "Brin",
+    "Greta"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-4",
+   "flip": 1
+  }
+ },
+ {
+  "id": "order-10",
+  "suite": "order",
+  "premises": [
+   "Ludo then Corda then Kira."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Kira.",
+   " Ludo."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Ludo",
+    "Corda",
+    "Kira"
+   ],
+   "order": [
+    "Ludo",
+    "Corda",
+    "Kira"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-5",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-11",
+  "suite": "order",
+  "premises": [
+   "Ludo then Kira then Corda."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Kira.",
+   " Ludo."
+  ],
+  "answer": " Kira.",
+  "metadata": {
+   "entities": [
+    "Ludo",
+    "Corda",
+    "Kira"
+   ],
+   "order": [
+    "Ludo",
+    "Kira",
+    "Corda"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-5",
+   "flip": 1
+  }
+ },
+ {
+  "id": "order-12",
+  "suite": "order",
+  "premises": [
+   "Corda follows Aster."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Aster"
+   ],
+   "order": [
+    "Corda",
+    "Aster"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-6",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-13",
+  "suite": "order",
+  "premises": [
+   "Aster follows Corda."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda."
+  ],
+  "answer": " Aster.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Aster"
+   ],
+   "order": [
+    "Aster",
+    "Corda"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-6",
+   "flip": 1
+  }
+ },
+ {
+  "id": "order-14",
+  "suite": "order",
+  "premises": [
+   "Corda then Joren then Hob."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Hob.",
+   " Joren."
+  ],
+  "answer": " Joren.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Joren",
+    "Hob"
+   ],
+   "order": [
+    "Corda",
+    "Joren",
+    "Hob"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-7",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-15",
+  "suite": "order",
+  "premises": [
+   "Corda then Hob then Joren."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Hob.",
+   " Joren."
+  ],
+  "answer": " Hob.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Joren",
+    "Hob"
+   ],
+   "order": [
+    "Corda",
+    "Hob",
+    "Joren"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-7",
+   "flip": 1
+  }
+ },
+ {
+  "id": "order-16",
+  "suite": "order",
+  "premises": [
+   "Kira follows Corda."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Kira."
+  ],
+  "answer": " Kira.",
+  "metadata": {
+   "entities": [
+    "Kira",
+    "Corda"
+   ],
+   "order": [
+    "Kira",
+    "Corda"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-8",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-17",
+  "suite": "order",
+  "premises": [
+   "Corda follows Kira."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Kira."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Kira",
+    "Corda"
+   ],
+   "order": [
+    "Corda",
+    "Kira"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-8",
+   "flip": 1
+  }
+ },
+ {
+  "id": "order-18",
+  "suite": "order",
+  "premises": [
+   "Joren then Ludo then Hob."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Hob.",
+   " Joren.",
+   " Ludo."
+  ],
+  "answer": " Ludo.",
+  "metadata": {
+   "entities": [
+    "Joren",
+    "Ludo",
+    "Hob"
+   ],
+   "order": [
+    "Joren",
+    "Ludo",
+    "Hob"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-9",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-19",
+  "suite": "order",
+  "premises": [
+   "Joren then Hob then Ludo."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Hob.",
+   " Joren.",
+   " Ludo."
+  ],
+  "answer": " Hob.",
+  "metadata": {
+   "entities": [
+    "Joren",
+    "Ludo",
+    "Hob"
+   ],
+   "order": [
+    "Joren",
+    "Hob",
+    "Ludo"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-9",
+   "flip": 1
+  }
+ },
+ {
+  "id": "order-20",
+  "suite": "order",
+  "premises": [
+   "Kira follows Fenn."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Fenn.",
+   " Kira."
+  ],
+  "answer": " Kira.",
+  "metadata": {
+   "entities": [
+    "Kira",
+    "Fenn"
+   ],
+   "order": [
+    "Kira",
+    "Fenn"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-10",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-21",
+  "suite": "order",
+  "premises": [
+   "Fenn follows Kira."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Fenn.",
+   " Kira."
+  ],
+  "answer": " Fenn.",
+  "metadata": {
+   "entities": [
+    "Kira",
+    "Fenn"
+   ],
+   "order": [
+    "Fenn",
+    "Kira"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-10",
+   "flip": 1
+  }
+ },
+ {
+  "id": "order-22",
+  "suite": "order",
+  "premises": [
+   "Corda then Ilsa then Kira."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Ilsa.",
+   " Kira."
+  ],
+  "answer": " Ilsa.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Ilsa",
+    "Kira"
+   ],
+   "order": [
+    "Corda",
+    "Ilsa",
+    "Kira"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-11",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-23",
+  "suite": "order",
+  "premises": [
+   "Corda then Kira then Ilsa."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Ilsa.",
+   " Kira."
+  ],
+  "answer": " Kira.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Ilsa",
+    "Kira"
+   ],
+   "order": [
+    "Corda",
+    "Kira",
+    "Ilsa"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-11",
+   "flip": 1
+  }
+ },
+ {
+  "id": "order-24",
+  "suite": "order",
+  "premises": [
+   "Corda follows Aster."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Aster"
+   ],
+   "order": [
+    "Corda",
+    "Aster"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-12",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-25",
+  "suite": "order",
+  "premises": [
+   "Aster follows Corda."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda."
+  ],
+  "answer": " Aster.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Aster"
+   ],
+   "order": [
+    "Aster",
+    "Corda"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-12",
+   "flip": 1
+  }
+ },
+ {
+  "id": "order-26",
+  "suite": "order",
+  "premises": [
+   "Aster then Kira then Brin."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Kira."
+  ],
+  "answer": " Kira.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Kira",
+    "Brin"
+   ],
+   "order": [
+    "Aster",
+    "Kira",
+    "Brin"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-13",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-27",
+  "suite": "order",
+  "premises": [
+   "Aster then Brin then Kira."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Kira."
+  ],
+  "answer": " Brin.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Kira",
+    "Brin"
+   ],
+   "order": [
+    "Aster",
+    "Brin",
+    "Kira"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-13",
+   "flip": 1
+  }
+ },
+ {
+  "id": "order-28",
+  "suite": "order",
+  "premises": [
+   "Ilsa follows Corda."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Ilsa."
+  ],
+  "answer": " Ilsa.",
+  "metadata": {
+   "entities": [
+    "Ilsa",
+    "Corda"
+   ],
+   "order": [
+    "Ilsa",
+    "Corda"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-14",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-29",
+  "suite": "order",
+  "premises": [
+   "Corda follows Ilsa."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Ilsa."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Ilsa",
+    "Corda"
+   ],
+   "order": [
+    "Corda",
+    "Ilsa"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-14",
+   "flip": 1
+  }
+ },
+ {
+  "id": "order-30",
+  "suite": "order",
+  "premises": [
+   "Greta then Dalen then Kira."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Greta.",
+   " Kira."
+  ],
+  "answer": " Dalen.",
+  "metadata": {
+   "entities": [
+    "Greta",
+    "Dalen",
+    "Kira"
+   ],
+   "order": [
+    "Greta",
+    "Dalen",
+    "Kira"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-15",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-31",
+  "suite": "order",
+  "premises": [
+   "Greta then Kira then Dalen."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Greta.",
+   " Kira."
+  ],
+  "answer": " Kira.",
+  "metadata": {
+   "entities": [
+    "Greta",
+    "Dalen",
+    "Kira"
+   ],
+   "order": [
+    "Greta",
+    "Kira",
+    "Dalen"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-15",
+   "flip": 1
+  }
+ },
+ {
+  "id": "order-32",
+  "suite": "order",
+  "premises": [
+   "Aster follows Evara."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Evara."
+  ],
+  "answer": " Aster.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Evara"
+   ],
+   "order": [
+    "Aster",
+    "Evara"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-16",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-33",
+  "suite": "order",
+  "premises": [
+   "Evara follows Aster."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Evara."
+  ],
+  "answer": " Evara.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Evara"
+   ],
+   "order": [
+    "Evara",
+    "Aster"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-16",
+   "flip": 1
+  }
+ },
+ {
+  "id": "order-34",
+  "suite": "order",
+  "premises": [
+   "Dalen then Evara then Ilsa."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Evara.",
+   " Ilsa."
+  ],
+  "answer": " Evara.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Evara",
+    "Ilsa"
+   ],
+   "order": [
+    "Dalen",
+    "Evara",
+    "Ilsa"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-17",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-35",
+  "suite": "order",
+  "premises": [
+   "Dalen then Ilsa then Evara."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Evara.",
+   " Ilsa."
+  ],
+  "answer": " Ilsa.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Evara",
+    "Ilsa"
+   ],
+   "order": [
+    "Dalen",
+    "Ilsa",
+    "Evara"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-17",
+   "flip": 1
+  }
+ },
+ {
+  "id": "order-36",
+  "suite": "order",
+  "premises": [
+   "Dalen follows Joren."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Joren."
+  ],
+  "answer": " Dalen.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Joren"
+   ],
+   "order": [
+    "Dalen",
+    "Joren"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-18",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-37",
+  "suite": "order",
+  "premises": [
+   "Joren follows Dalen."
+  ],
+  "query": "Who follows whom?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Joren."
+  ],
+  "answer": " Joren.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Joren"
+   ],
+   "order": [
+    "Joren",
+    "Dalen"
+   ],
+   "variant": "pair",
+   "seen": true,
+   "pair_id": "pair-18",
+   "flip": 1
+  }
+ },
+ {
+  "id": "order-38",
+  "suite": "order",
+  "premises": [
+   "Fenn then Evara then Ilsa."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Evara.",
+   " Fenn.",
+   " Ilsa."
+  ],
+  "answer": " Evara.",
+  "metadata": {
+   "entities": [
+    "Fenn",
+    "Evara",
+    "Ilsa"
+   ],
+   "order": [
+    "Fenn",
+    "Evara",
+    "Ilsa"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-19",
+   "flip": 0
+  }
+ },
+ {
+  "id": "order-39",
+  "suite": "order",
+  "premises": [
+   "Fenn then Ilsa then Evara."
+  ],
+  "query": "Who is second?",
+  "candidates": [
+   " Aster.",
+   " Evara.",
+   " Fenn.",
+   " Ilsa."
+  ],
+  "answer": " Ilsa.",
+  "metadata": {
+   "entities": [
+    "Fenn",
+    "Evara",
+    "Ilsa"
+   ],
+   "order": [
+    "Fenn",
+    "Ilsa",
+    "Evara"
+   ],
+   "variant": "triple",
+   "seen": true,
+   "pair_id": "triple-19",
+   "flip": 1
+  }
+ },
+ {
+  "id": "rec-0",
+  "suite": "recency",
+  "premises": [
+   "Nils came.",
+   "Pell came.",
+   "Corda came.",
+   "Aster came."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Nils.",
+   " Pell."
+  ],
+  "answer": " Aster.",
+  "metadata": {
+   "entities": [
+    "Nils",
+    "Pell",
+    "Corda",
+    "Aster"
+   ],
+   "order": [
+    "Nils",
+    "Pell",
+    "Corda",
+    "Aster"
+   ],
+   "kind": "last",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-1",
+  "suite": "recency",
+  "premises": [
+   "Ludo waited.",
+   "Odessa waited.",
+   "Hob waited.",
+   "Kira waited."
+  ],
+  "query": "Who came first?",
+  "candidates": [
+   " Hob.",
+   " Kira.",
+   " Ludo.",
+   " Odessa."
+  ],
+  "answer": " Ludo.",
+  "metadata": {
+   "entities": [
+    "Ludo",
+    "Odessa",
+    "Hob",
+    "Kira"
+   ],
+   "order": [
+    "Ludo",
+    "Odessa",
+    "Hob",
+    "Kira"
+   ],
+   "kind": "first",
+   "distance": 3,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-2",
+  "suite": "recency",
+  "premises": [
+   "Nils rested.",
+   "Pell rested.",
+   "Ilsa rested.",
+   "Corda rested."
+  ],
+  "query": "Who came second?",
+  "candidates": [
+   " Corda.",
+   " Ilsa.",
+   " Nils.",
+   " Pell."
+  ],
+  "answer": " Pell.",
+  "metadata": {
+   "entities": [
+    "Nils",
+    "Pell",
+    "Ilsa",
+    "Corda"
+   ],
+   "order": [
+    "Nils",
+    "Pell",
+    "Ilsa",
+    "Corda"
+   ],
+   "kind": "second",
+   "distance": 2,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-3",
+  "suite": "recency",
+  "premises": [
+   "Odessa walked.",
+   "Mira walked.",
+   "Odessa walked."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Mira.",
+   " Odessa."
+  ],
+  "answer": " Odessa.",
+  "metadata": {
+   "entities": [
+    "Odessa",
+    "Mira"
+   ],
+   "order": [
+    "Odessa",
+    "Mira",
+    "Odessa"
+   ],
+   "kind": "repeated",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-4",
+  "suite": "recency",
+  "premises": [
+   "Fenn came.",
+   "Joren came.",
+   "Aster came.",
+   "Mira came."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Aster.",
+   " Fenn.",
+   " Joren.",
+   " Mira."
+  ],
+  "answer": " Mira.",
+  "metadata": {
+   "entities": [
+    "Fenn",
+    "Joren",
+    "Aster",
+    "Mira"
+   ],
+   "order": [
+    "Fenn",
+    "Joren",
+    "Aster",
+    "Mira"
+   ],
+   "kind": "last",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-5",
+  "suite": "recency",
+  "premises": [
+   "Evara waited.",
+   "Corda waited.",
+   "Odessa waited.",
+   "Hob waited."
+  ],
+  "query": "Who came first?",
+  "candidates": [
+   " Corda.",
+   " Evara.",
+   " Hob.",
+   " Odessa."
+  ],
+  "answer": " Evara.",
+  "metadata": {
+   "entities": [
+    "Evara",
+    "Corda",
+    "Odessa",
+    "Hob"
+   ],
+   "order": [
+    "Evara",
+    "Corda",
+    "Odessa",
+    "Hob"
+   ],
+   "kind": "first",
+   "distance": 3,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-6",
+  "suite": "recency",
+  "premises": [
+   "Dalen rested.",
+   "Ilsa rested.",
+   "Aster rested.",
+   "Fenn rested."
+  ],
+  "query": "Who came second?",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Fenn.",
+   " Ilsa."
+  ],
+  "answer": " Ilsa.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Ilsa",
+    "Aster",
+    "Fenn"
+   ],
+   "order": [
+    "Dalen",
+    "Ilsa",
+    "Aster",
+    "Fenn"
+   ],
+   "kind": "second",
+   "distance": 2,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-7",
+  "suite": "recency",
+  "premises": [
+   "Brin walked.",
+   "Dalen walked.",
+   "Brin walked."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Brin.",
+   " Dalen."
+  ],
+  "answer": " Brin.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Dalen"
+   ],
+   "order": [
+    "Brin",
+    "Dalen",
+    "Brin"
+   ],
+   "kind": "repeated",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-8",
+  "suite": "recency",
+  "premises": [
+   "Greta came.",
+   "Evara came.",
+   "Aster came.",
+   "Mira came."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Aster.",
+   " Evara.",
+   " Greta.",
+   " Mira."
+  ],
+  "answer": " Mira.",
+  "metadata": {
+   "entities": [
+    "Greta",
+    "Evara",
+    "Aster",
+    "Mira"
+   ],
+   "order": [
+    "Greta",
+    "Evara",
+    "Aster",
+    "Mira"
+   ],
+   "kind": "last",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-9",
+  "suite": "recency",
+  "premises": [
+   "Dalen waited.",
+   "Ilsa waited.",
+   "Hob waited.",
+   "Odessa waited."
+  ],
+  "query": "Who came first?",
+  "candidates": [
+   " Dalen.",
+   " Hob.",
+   " Ilsa.",
+   " Odessa."
+  ],
+  "answer": " Dalen.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Ilsa",
+    "Hob",
+    "Odessa"
+   ],
+   "order": [
+    "Dalen",
+    "Ilsa",
+    "Hob",
+    "Odessa"
+   ],
+   "kind": "first",
+   "distance": 3,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-10",
+  "suite": "recency",
+  "premises": [
+   "Aster rested.",
+   "Mira rested.",
+   "Brin rested.",
+   "Hob rested."
+  ],
+  "query": "Who came second?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Hob.",
+   " Mira."
+  ],
+  "answer": " Mira.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Mira",
+    "Brin",
+    "Hob"
+   ],
+   "order": [
+    "Aster",
+    "Mira",
+    "Brin",
+    "Hob"
+   ],
+   "kind": "second",
+   "distance": 2,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-11",
+  "suite": "recency",
+  "premises": [
+   "Greta walked.",
+   "Ludo walked.",
+   "Greta walked."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Greta.",
+   " Ludo."
+  ],
+  "answer": " Greta.",
+  "metadata": {
+   "entities": [
+    "Greta",
+    "Ludo"
+   ],
+   "order": [
+    "Greta",
+    "Ludo",
+    "Greta"
+   ],
+   "kind": "repeated",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-12",
+  "suite": "recency",
+  "premises": [
+   "Ilsa came.",
+   "Hob came.",
+   "Pell came.",
+   "Nils came."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Hob.",
+   " Ilsa.",
+   " Nils.",
+   " Pell."
+  ],
+  "answer": " Nils.",
+  "metadata": {
+   "entities": [
+    "Ilsa",
+    "Hob",
+    "Pell",
+    "Nils"
+   ],
+   "order": [
+    "Ilsa",
+    "Hob",
+    "Pell",
+    "Nils"
+   ],
+   "kind": "last",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-13",
+  "suite": "recency",
+  "premises": [
+   "Pell waited.",
+   "Ilsa waited.",
+   "Dalen waited.",
+   "Ludo waited."
+  ],
+  "query": "Who came first?",
+  "candidates": [
+   " Dalen.",
+   " Ilsa.",
+   " Ludo.",
+   " Pell."
+  ],
+  "answer": " Pell.",
+  "metadata": {
+   "entities": [
+    "Pell",
+    "Ilsa",
+    "Dalen",
+    "Ludo"
+   ],
+   "order": [
+    "Pell",
+    "Ilsa",
+    "Dalen",
+    "Ludo"
+   ],
+   "kind": "first",
+   "distance": 3,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-14",
+  "suite": "recency",
+  "premises": [
+   "Ilsa rested.",
+   "Odessa rested.",
+   "Pell rested.",
+   "Dalen rested."
+  ],
+  "query": "Who came second?",
+  "candidates": [
+   " Dalen.",
+   " Ilsa.",
+   " Odessa.",
+   " Pell."
+  ],
+  "answer": " Odessa.",
+  "metadata": {
+   "entities": [
+    "Ilsa",
+    "Odessa",
+    "Pell",
+    "Dalen"
+   ],
+   "order": [
+    "Ilsa",
+    "Odessa",
+    "Pell",
+    "Dalen"
+   ],
+   "kind": "second",
+   "distance": 2,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-15",
+  "suite": "recency",
+  "premises": [
+   "Mira walked.",
+   "Hob walked.",
+   "Mira walked."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Hob.",
+   " Mira."
+  ],
+  "answer": " Mira.",
+  "metadata": {
+   "entities": [
+    "Mira",
+    "Hob"
+   ],
+   "order": [
+    "Mira",
+    "Hob",
+    "Mira"
+   ],
+   "kind": "repeated",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-16",
+  "suite": "recency",
+  "premises": [
+   "Kira came.",
+   "Brin came.",
+   "Pell came.",
+   "Dalen came."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Brin.",
+   " Dalen.",
+   " Kira.",
+   " Pell."
+  ],
+  "answer": " Dalen.",
+  "metadata": {
+   "entities": [
+    "Kira",
+    "Brin",
+    "Pell",
+    "Dalen"
+   ],
+   "order": [
+    "Kira",
+    "Brin",
+    "Pell",
+    "Dalen"
+   ],
+   "kind": "last",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-17",
+  "suite": "recency",
+  "premises": [
+   "Nils waited.",
+   "Brin waited.",
+   "Dalen waited.",
+   "Kira waited."
+  ],
+  "query": "Who came first?",
+  "candidates": [
+   " Brin.",
+   " Dalen.",
+   " Kira.",
+   " Nils."
+  ],
+  "answer": " Nils.",
+  "metadata": {
+   "entities": [
+    "Nils",
+    "Brin",
+    "Dalen",
+    "Kira"
+   ],
+   "order": [
+    "Nils",
+    "Brin",
+    "Dalen",
+    "Kira"
+   ],
+   "kind": "first",
+   "distance": 3,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-18",
+  "suite": "recency",
+  "premises": [
+   "Joren rested.",
+   "Mira rested.",
+   "Brin rested.",
+   "Odessa rested."
+  ],
+  "query": "Who came second?",
+  "candidates": [
+   " Brin.",
+   " Joren.",
+   " Mira.",
+   " Odessa."
+  ],
+  "answer": " Mira.",
+  "metadata": {
+   "entities": [
+    "Joren",
+    "Mira",
+    "Brin",
+    "Odessa"
+   ],
+   "order": [
+    "Joren",
+    "Mira",
+    "Brin",
+    "Odessa"
+   ],
+   "kind": "second",
+   "distance": 2,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-19",
+  "suite": "recency",
+  "premises": [
+   "Ludo walked.",
+   "Corda walked.",
+   "Ludo walked."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Corda.",
+   " Ludo."
+  ],
+  "answer": " Ludo.",
+  "metadata": {
+   "entities": [
+    "Ludo",
+    "Corda"
+   ],
+   "order": [
+    "Ludo",
+    "Corda",
+    "Ludo"
+   ],
+   "kind": "repeated",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-20",
+  "suite": "recency",
+  "premises": [
+   "Ilsa came.",
+   "Odessa came.",
+   "Corda came.",
+   "Hob came."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Corda.",
+   " Hob.",
+   " Ilsa.",
+   " Odessa."
+  ],
+  "answer": " Hob.",
+  "metadata": {
+   "entities": [
+    "Ilsa",
+    "Odessa",
+    "Corda",
+    "Hob"
+   ],
+   "order": [
+    "Ilsa",
+    "Odessa",
+    "Corda",
+    "Hob"
+   ],
+   "kind": "last",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-21",
+  "suite": "recency",
+  "premises": [
+   "Hob waited.",
+   "Ludo waited.",
+   "Brin waited.",
+   "Greta waited."
+  ],
+  "query": "Who came first?",
+  "candidates": [
+   " Brin.",
+   " Greta.",
+   " Hob.",
+   " Ludo."
+  ],
+  "answer": " Hob.",
+  "metadata": {
+   "entities": [
+    "Hob",
+    "Ludo",
+    "Brin",
+    "Greta"
+   ],
+   "order": [
+    "Hob",
+    "Ludo",
+    "Brin",
+    "Greta"
+   ],
+   "kind": "first",
+   "distance": 3,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-22",
+  "suite": "recency",
+  "premises": [
+   "Pell rested.",
+   "Corda rested.",
+   "Kira rested.",
+   "Dalen rested."
+  ],
+  "query": "Who came second?",
+  "candidates": [
+   " Corda.",
+   " Dalen.",
+   " Kira.",
+   " Pell."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Pell",
+    "Corda",
+    "Kira",
+    "Dalen"
+   ],
+   "order": [
+    "Pell",
+    "Corda",
+    "Kira",
+    "Dalen"
+   ],
+   "kind": "second",
+   "distance": 2,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-23",
+  "suite": "recency",
+  "premises": [
+   "Mira walked.",
+   "Fenn walked.",
+   "Mira walked."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Fenn.",
+   " Mira."
+  ],
+  "answer": " Mira.",
+  "metadata": {
+   "entities": [
+    "Mira",
+    "Fenn"
+   ],
+   "order": [
+    "Mira",
+    "Fenn",
+    "Mira"
+   ],
+   "kind": "repeated",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-24",
+  "suite": "recency",
+  "premises": [
+   "Nils came.",
+   "Dalen came.",
+   "Fenn came.",
+   "Pell came."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Dalen.",
+   " Fenn.",
+   " Nils.",
+   " Pell."
+  ],
+  "answer": " Pell.",
+  "metadata": {
+   "entities": [
+    "Nils",
+    "Dalen",
+    "Fenn",
+    "Pell"
+   ],
+   "order": [
+    "Nils",
+    "Dalen",
+    "Fenn",
+    "Pell"
+   ],
+   "kind": "last",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-25",
+  "suite": "recency",
+  "premises": [
+   "Corda waited.",
+   "Ludo waited.",
+   "Fenn waited.",
+   "Aster waited."
+  ],
+  "query": "Who came first?",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Fenn.",
+   " Ludo."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Ludo",
+    "Fenn",
+    "Aster"
+   ],
+   "order": [
+    "Corda",
+    "Ludo",
+    "Fenn",
+    "Aster"
+   ],
+   "kind": "first",
+   "distance": 3,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-26",
+  "suite": "recency",
+  "premises": [
+   "Kira rested.",
+   "Ilsa rested.",
+   "Hob rested.",
+   "Nils rested."
+  ],
+  "query": "Who came second?",
+  "candidates": [
+   " Hob.",
+   " Ilsa.",
+   " Kira.",
+   " Nils."
+  ],
+  "answer": " Ilsa.",
+  "metadata": {
+   "entities": [
+    "Kira",
+    "Ilsa",
+    "Hob",
+    "Nils"
+   ],
+   "order": [
+    "Kira",
+    "Ilsa",
+    "Hob",
+    "Nils"
+   ],
+   "kind": "second",
+   "distance": 2,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-27",
+  "suite": "recency",
+  "premises": [
+   "Joren walked.",
+   "Ilsa walked.",
+   "Joren walked."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Ilsa.",
+   " Joren."
+  ],
+  "answer": " Joren.",
+  "metadata": {
+   "entities": [
+    "Joren",
+    "Ilsa"
+   ],
+   "order": [
+    "Joren",
+    "Ilsa",
+    "Joren"
+   ],
+   "kind": "repeated",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-28",
+  "suite": "recency",
+  "premises": [
+   "Corda came.",
+   "Brin came.",
+   "Mira came.",
+   "Dalen came."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Brin.",
+   " Corda.",
+   " Dalen.",
+   " Mira."
+  ],
+  "answer": " Dalen.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Brin",
+    "Mira",
+    "Dalen"
+   ],
+   "order": [
+    "Corda",
+    "Brin",
+    "Mira",
+    "Dalen"
+   ],
+   "kind": "last",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-29",
+  "suite": "recency",
+  "premises": [
+   "Dalen waited.",
+   "Brin waited.",
+   "Evara waited.",
+   "Nils waited."
+  ],
+  "query": "Who came first?",
+  "candidates": [
+   " Brin.",
+   " Dalen.",
+   " Evara.",
+   " Nils."
+  ],
+  "answer": " Dalen.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Brin",
+    "Evara",
+    "Nils"
+   ],
+   "order": [
+    "Dalen",
+    "Brin",
+    "Evara",
+    "Nils"
+   ],
+   "kind": "first",
+   "distance": 3,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-30",
+  "suite": "recency",
+  "premises": [
+   "Brin rested.",
+   "Odessa rested.",
+   "Mira rested.",
+   "Corda rested."
+  ],
+  "query": "Who came second?",
+  "candidates": [
+   " Brin.",
+   " Corda.",
+   " Mira.",
+   " Odessa."
+  ],
+  "answer": " Odessa.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Odessa",
+    "Mira",
+    "Corda"
+   ],
+   "order": [
+    "Brin",
+    "Odessa",
+    "Mira",
+    "Corda"
+   ],
+   "kind": "second",
+   "distance": 2,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-31",
+  "suite": "recency",
+  "premises": [
+   "Ilsa walked.",
+   "Greta walked.",
+   "Ilsa walked."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Greta.",
+   " Ilsa."
+  ],
+  "answer": " Ilsa.",
+  "metadata": {
+   "entities": [
+    "Ilsa",
+    "Greta"
+   ],
+   "order": [
+    "Ilsa",
+    "Greta",
+    "Ilsa"
+   ],
+   "kind": "repeated",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-32",
+  "suite": "recency",
+  "premises": [
+   "Evara came.",
+   "Ilsa came.",
+   "Odessa came.",
+   "Joren came."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Evara.",
+   " Ilsa.",
+   " Joren.",
+   " Odessa."
+  ],
+  "answer": " Joren.",
+  "metadata": {
+   "entities": [
+    "Evara",
+    "Ilsa",
+    "Odessa",
+    "Joren"
+   ],
+   "order": [
+    "Evara",
+    "Ilsa",
+    "Odessa",
+    "Joren"
+   ],
+   "kind": "last",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-33",
+  "suite": "recency",
+  "premises": [
+   "Pell waited.",
+   "Ludo waited.",
+   "Fenn waited.",
+   "Brin waited."
+  ],
+  "query": "Who came first?",
+  "candidates": [
+   " Brin.",
+   " Fenn.",
+   " Ludo.",
+   " Pell."
+  ],
+  "answer": " Pell.",
+  "metadata": {
+   "entities": [
+    "Pell",
+    "Ludo",
+    "Fenn",
+    "Brin"
+   ],
+   "order": [
+    "Pell",
+    "Ludo",
+    "Fenn",
+    "Brin"
+   ],
+   "kind": "first",
+   "distance": 3,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-34",
+  "suite": "recency",
+  "premises": [
+   "Ilsa rested.",
+   "Aster rested.",
+   "Mira rested.",
+   "Ludo rested."
+  ],
+  "query": "Who came second?",
+  "candidates": [
+   " Aster.",
+   " Ilsa.",
+   " Ludo.",
+   " Mira."
+  ],
+  "answer": " Aster.",
+  "metadata": {
+   "entities": [
+    "Ilsa",
+    "Aster",
+    "Mira",
+    "Ludo"
+   ],
+   "order": [
+    "Ilsa",
+    "Aster",
+    "Mira",
+    "Ludo"
+   ],
+   "kind": "second",
+   "distance": 2,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-35",
+  "suite": "recency",
+  "premises": [
+   "Aster walked.",
+   "Kira walked.",
+   "Aster walked."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Aster.",
+   " Kira."
+  ],
+  "answer": " Aster.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Kira"
+   ],
+   "order": [
+    "Aster",
+    "Kira",
+    "Aster"
+   ],
+   "kind": "repeated",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-36",
+  "suite": "recency",
+  "premises": [
+   "Corda came.",
+   "Mira came.",
+   "Evara came.",
+   "Brin came."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Brin.",
+   " Corda.",
+   " Evara.",
+   " Mira."
+  ],
+  "answer": " Brin.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Mira",
+    "Evara",
+    "Brin"
+   ],
+   "order": [
+    "Corda",
+    "Mira",
+    "Evara",
+    "Brin"
+   ],
+   "kind": "last",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-37",
+  "suite": "recency",
+  "premises": [
+   "Hob waited.",
+   "Brin waited.",
+   "Evara waited.",
+   "Odessa waited."
+  ],
+  "query": "Who came first?",
+  "candidates": [
+   " Brin.",
+   " Evara.",
+   " Hob.",
+   " Odessa."
+  ],
+  "answer": " Hob.",
+  "metadata": {
+   "entities": [
+    "Hob",
+    "Brin",
+    "Evara",
+    "Odessa"
+   ],
+   "order": [
+    "Hob",
+    "Brin",
+    "Evara",
+    "Odessa"
+   ],
+   "kind": "first",
+   "distance": 3,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-38",
+  "suite": "recency",
+  "premises": [
+   "Odessa rested.",
+   "Aster rested.",
+   "Fenn rested.",
+   "Ilsa rested."
+  ],
+  "query": "Who came second?",
+  "candidates": [
+   " Aster.",
+   " Fenn.",
+   " Ilsa.",
+   " Odessa."
+  ],
+  "answer": " Aster.",
+  "metadata": {
+   "entities": [
+    "Odessa",
+    "Aster",
+    "Fenn",
+    "Ilsa"
+   ],
+   "order": [
+    "Odessa",
+    "Aster",
+    "Fenn",
+    "Ilsa"
+   ],
+   "kind": "second",
+   "distance": 2,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-39",
+  "suite": "recency",
+  "premises": [
+   "Evara walked.",
+   "Aster walked.",
+   "Evara walked."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Aster.",
+   " Evara."
+  ],
+  "answer": " Evara.",
+  "metadata": {
+   "entities": [
+    "Evara",
+    "Aster"
+   ],
+   "order": [
+    "Evara",
+    "Aster",
+    "Evara"
+   ],
+   "kind": "repeated",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-40",
+  "suite": "recency",
+  "premises": [
+   "Hob came.",
+   "Brin came.",
+   "Corda came.",
+   "Evara came."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Brin.",
+   " Corda.",
+   " Evara.",
+   " Hob."
+  ],
+  "answer": " Evara.",
+  "metadata": {
+   "entities": [
+    "Hob",
+    "Brin",
+    "Corda",
+    "Evara"
+   ],
+   "order": [
+    "Hob",
+    "Brin",
+    "Corda",
+    "Evara"
+   ],
+   "kind": "last",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-41",
+  "suite": "recency",
+  "premises": [
+   "Brin waited.",
+   "Corda waited.",
+   "Dalen waited.",
+   "Evara waited."
+  ],
+  "query": "Who came first?",
+  "candidates": [
+   " Brin.",
+   " Corda.",
+   " Dalen.",
+   " Evara."
+  ],
+  "answer": " Brin.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Corda",
+    "Dalen",
+    "Evara"
+   ],
+   "order": [
+    "Brin",
+    "Corda",
+    "Dalen",
+    "Evara"
+   ],
+   "kind": "first",
+   "distance": 3,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-42",
+  "suite": "recency",
+  "premises": [
+   "Joren rested.",
+   "Ilsa rested.",
+   "Mira rested.",
+   "Dalen rested."
+  ],
+  "query": "Who came second?",
+  "candidates": [
+   " Dalen.",
+   " Ilsa.",
+   " Joren.",
+   " Mira."
+  ],
+  "answer": " Ilsa.",
+  "metadata": {
+   "entities": [
+    "Joren",
+    "Ilsa",
+    "Mira",
+    "Dalen"
+   ],
+   "order": [
+    "Joren",
+    "Ilsa",
+    "Mira",
+    "Dalen"
+   ],
+   "kind": "second",
+   "distance": 2,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-43",
+  "suite": "recency",
+  "premises": [
+   "Fenn walked.",
+   "Evara walked.",
+   "Fenn walked."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Evara.",
+   " Fenn."
+  ],
+  "answer": " Fenn.",
+  "metadata": {
+   "entities": [
+    "Fenn",
+    "Evara"
+   ],
+   "order": [
+    "Fenn",
+    "Evara",
+    "Fenn"
+   ],
+   "kind": "repeated",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-44",
+  "suite": "recency",
+  "premises": [
+   "Ludo came.",
+   "Mira came.",
+   "Aster came.",
+   "Evara came."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Aster.",
+   " Evara.",
+   " Ludo.",
+   " Mira."
+  ],
+  "answer": " Evara.",
+  "metadata": {
+   "entities": [
+    "Ludo",
+    "Mira",
+    "Aster",
+    "Evara"
+   ],
+   "order": [
+    "Ludo",
+    "Mira",
+    "Aster",
+    "Evara"
+   ],
+   "kind": "last",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-45",
+  "suite": "recency",
+  "premises": [
+   "Brin waited.",
+   "Aster waited.",
+   "Odessa waited.",
+   "Ludo waited."
+  ],
+  "query": "Who came first?",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Ludo.",
+   " Odessa."
+  ],
+  "answer": " Brin.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Aster",
+    "Odessa",
+    "Ludo"
+   ],
+   "order": [
+    "Brin",
+    "Aster",
+    "Odessa",
+    "Ludo"
+   ],
+   "kind": "first",
+   "distance": 3,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-46",
+  "suite": "recency",
+  "premises": [
+   "Greta rested.",
+   "Ilsa rested.",
+   "Hob rested.",
+   "Dalen rested."
+  ],
+  "query": "Who came second?",
+  "candidates": [
+   " Dalen.",
+   " Greta.",
+   " Hob.",
+   " Ilsa."
+  ],
+  "answer": " Ilsa.",
+  "metadata": {
+   "entities": [
+    "Greta",
+    "Ilsa",
+    "Hob",
+    "Dalen"
+   ],
+   "order": [
+    "Greta",
+    "Ilsa",
+    "Hob",
+    "Dalen"
+   ],
+   "kind": "second",
+   "distance": 2,
+   "seen": true
+  }
+ },
+ {
+  "id": "rec-47",
+  "suite": "recency",
+  "premises": [
+   "Nils walked.",
+   "Kira walked.",
+   "Nils walked."
+  ],
+  "query": "Who came last?",
+  "candidates": [
+   " Kira.",
+   " Nils."
+  ],
+  "answer": " Nils.",
+  "metadata": {
+   "entities": [
+    "Nils",
+    "Kira"
+   ],
+   "order": [
+    "Nils",
+    "Kira",
+    "Nils"
+   ],
+   "kind": "repeated",
+   "distance": 0,
+   "seen": true
+  }
+ },
+ {
+  "id": "rel-0",
+  "suite": "relation",
+  "premises": [
+   "Hob is above Ilsa."
+  ],
+  "query": "Where is Hob?",
+  "candidates": [
+   " above Ilsa.",
+   " below Ilsa.",
+   " left of Ilsa.",
+   " right of Ilsa."
+  ],
+  "answer": " above Ilsa.",
+  "metadata": {
+   "entities": [
+    "Hob",
+    "Ilsa"
+   ],
+   "relation": "above",
+   "seen": true,
+   "pair_id": "relpair-0",
+   "flip": 0
+  }
+ },
+ {
+  "id": "rel-1",
+  "suite": "relation",
+  "premises": [
+   "Hob is below Ilsa."
+  ],
+  "query": "Where is Hob?",
+  "candidates": [
+   " above Ilsa.",
+   " below Ilsa.",
+   " left of Ilsa.",
+   " right of Ilsa."
+  ],
+  "answer": " below Ilsa.",
+  "metadata": {
+   "entities": [
+    "Hob",
+    "Ilsa"
+   ],
+   "relation": "below",
+   "seen": true,
+   "pair_id": "relpair-0",
+   "flip": 1
+  }
+ },
+ {
+  "id": "rel-2",
+  "suite": "relation",
+  "premises": [
+   "Greta is below Ilsa."
+  ],
+  "query": "Where is Greta?",
+  "candidates": [
+   " above Ilsa.",
+   " below Ilsa.",
+   " left of Ilsa.",
+   " right of Ilsa."
+  ],
+  "answer": " below Ilsa.",
+  "metadata": {
+   "entities": [
+    "Greta",
+    "Ilsa"
+   ],
+   "relation": "below",
+   "seen": true,
+   "pair_id": "relpair-1",
+   "flip": 0
+  }
+ },
+ {
+  "id": "rel-3",
+  "suite": "relation",
+  "premises": [
+   "Greta is left of Ilsa."
+  ],
+  "query": "Where is Greta?",
+  "candidates": [
+   " above Ilsa.",
+   " below Ilsa.",
+   " left of Ilsa.",
+   " right of Ilsa."
+  ],
+  "answer": " left of Ilsa.",
+  "metadata": {
+   "entities": [
+    "Greta",
+    "Ilsa"
+   ],
+   "relation": "left of",
+   "seen": true,
+   "pair_id": "relpair-1",
+   "flip": 1
+  }
+ },
+ {
+  "id": "rel-4",
+  "suite": "relation",
+  "premises": [
+   "Evara is left of Dalen."
+  ],
+  "query": "Where is Evara?",
+  "candidates": [
+   " above Dalen.",
+   " below Dalen.",
+   " left of Dalen.",
+   " right of Dalen."
+  ],
+  "answer": " left of Dalen.",
+  "metadata": {
+   "entities": [
+    "Evara",
+    "Dalen"
+   ],
+   "relation": "left of",
+   "seen": true,
+   "pair_id": "relpair-2",
+   "flip": 0
+  }
+ },
+ {
+  "id": "rel-5",
+  "suite": "relation",
+  "premises": [
+   "Evara is right of Dalen."
+  ],
+  "query": "Where is Evara?",
+  "candidates": [
+   " above Dalen.",
+   " below Dalen.",
+   " left of Dalen.",
+   " right of Dalen."
+  ],
+  "answer": " right of Dalen.",
+  "metadata": {
+   "entities": [
+    "Evara",
+    "Dalen"
+   ],
+   "relation": "right of",
+   "seen": true,
+   "pair_id": "relpair-2",
+   "flip": 1
+  }
+ },
+ {
+  "id": "rel-6",
+  "suite": "relation",
+  "premises": [
+   "Dalen is right of Fenn."
+  ],
+  "query": "Where is Dalen?",
+  "candidates": [
+   " above Fenn.",
+   " below Fenn.",
+   " left of Fenn.",
+   " right of Fenn."
+  ],
+  "answer": " right of Fenn.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Fenn"
+   ],
+   "relation": "right of",
+   "seen": true,
+   "pair_id": "relpair-3",
+   "flip": 0
+  }
+ },
+ {
+  "id": "rel-7",
+  "suite": "relation",
+  "premises": [
+   "Dalen is above Fenn."
+  ],
+  "query": "Where is Dalen?",
+  "candidates": [
+   " above Fenn.",
+   " below Fenn.",
+   " left of Fenn.",
+   " right of Fenn."
+  ],
+  "answer": " above Fenn.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Fenn"
+   ],
+   "relation": "above",
+   "seen": true,
+   "pair_id": "relpair-3",
+   "flip": 1
+  }
+ },
+ {
+  "id": "rel-8",
+  "suite": "relation",
+  "premises": [
+   "Dalen is above Kira."
+  ],
+  "query": "Where is Dalen?",
+  "candidates": [
+   " above Kira.",
+   " below Kira.",
+   " left of Kira.",
+   " right of Kira."
+  ],
+  "answer": " above Kira.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Kira"
+   ],
+   "relation": "above",
+   "seen": true,
+   "pair_id": "relpair-4",
+   "flip": 0
+  }
+ },
+ {
+  "id": "rel-9",
+  "suite": "relation",
+  "premises": [
+   "Dalen is below Kira."
+  ],
+  "query": "Where is Dalen?",
+  "candidates": [
+   " above Kira.",
+   " below Kira.",
+   " left of Kira.",
+   " right of Kira."
+  ],
+  "answer": " below Kira.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Kira"
+   ],
+   "relation": "below",
+   "seen": true,
+   "pair_id": "relpair-4",
+   "flip": 1
+  }
+ },
+ {
+  "id": "rel-10",
+  "suite": "relation",
+  "premises": [
+   "Corda is below Greta."
+  ],
+  "query": "Where is Corda?",
+  "candidates": [
+   " above Greta.",
+   " below Greta.",
+   " left of Greta.",
+   " right of Greta."
+  ],
+  "answer": " below Greta.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Greta"
+   ],
+   "relation": "below",
+   "seen": true,
+   "pair_id": "relpair-5",
+   "flip": 0
+  }
+ },
+ {
+  "id": "rel-11",
+  "suite": "relation",
+  "premises": [
+   "Corda is left of Greta."
+  ],
+  "query": "Where is Corda?",
+  "candidates": [
+   " above Greta.",
+   " below Greta.",
+   " left of Greta.",
+   " right of Greta."
+  ],
+  "answer": " left of Greta.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Greta"
+   ],
+   "relation": "left of",
+   "seen": true,
+   "pair_id": "relpair-5",
+   "flip": 1
+  }
+ },
+ {
+  "id": "rel-12",
+  "suite": "relation",
+  "premises": [
+   "Fenn is left of Aster."
+  ],
+  "query": "Where is Fenn?",
+  "candidates": [
+   " above Aster.",
+   " below Aster.",
+   " left of Aster.",
+   " right of Aster."
+  ],
+  "answer": " left of Aster.",
+  "metadata": {
+   "entities": [
+    "Fenn",
+    "Aster"
+   ],
+   "relation": "left of",
+   "seen": true,
+   "pair_id": "relpair-6",
+   "flip": 0
+  }
+ },
+ {
+  "id": "rel-13",
+  "suite": "relation",
+  "premises": [
+   "Fenn is right of Aster."
+  ],
+  "query": "Where is Fenn?",
+  "candidates": [
+   " above Aster.",
+   " below Aster.",
+   " left of Aster.",
+   " right of Aster."
+  ],
+  "answer": " right of Aster.",
+  "metadata": {
+   "entities": [
+    "Fenn",
+    "Aster"
+   ],
+   "relation": "right of",
+   "seen": true,
+   "pair_id": "relpair-6",
+   "flip": 1
+  }
+ },
+ {
+  "id": "rel-14",
+  "suite": "relation",
+  "premises": [
+   "Corda is right of Aster."
+  ],
+  "query": "Where is Corda?",
+  "candidates": [
+   " above Aster.",
+   " below Aster.",
+   " left of Aster.",
+   " right of Aster."
+  ],
+  "answer": " right of Aster.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Aster"
+   ],
+   "relation": "right of",
+   "seen": true,
+   "pair_id": "relpair-7",
+   "flip": 0
+  }
+ },
+ {
+  "id": "rel-15",
+  "suite": "relation",
+  "premises": [
+   "Corda is above Aster."
+  ],
+  "query": "Where is Corda?",
+  "candidates": [
+   " above Aster.",
+   " below Aster.",
+   " left of Aster.",
+   " right of Aster."
+  ],
+  "answer": " above Aster.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Aster"
+   ],
+   "relation": "above",
+   "seen": true,
+   "pair_id": "relpair-7",
+   "flip": 1
+  }
+ },
+ {
+  "id": "rel-16",
+  "suite": "relation",
+  "premises": [
+   "Brin is above Kira."
+  ],
+  "query": "Where is Brin?",
+  "candidates": [
+   " above Kira.",
+   " below Kira.",
+   " left of Kira.",
+   " right of Kira."
+  ],
+  "answer": " above Kira.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Kira"
+   ],
+   "relation": "above",
+   "seen": true,
+   "pair_id": "relpair-8",
+   "flip": 0
+  }
+ },
+ {
+  "id": "rel-17",
+  "suite": "relation",
+  "premises": [
+   "Brin is below Kira."
+  ],
+  "query": "Where is Brin?",
+  "candidates": [
+   " above Kira.",
+   " below Kira.",
+   " left of Kira.",
+   " right of Kira."
+  ],
+  "answer": " below Kira.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Kira"
+   ],
+   "relation": "below",
+   "seen": true,
+   "pair_id": "relpair-8",
+   "flip": 1
+  }
+ },
+ {
+  "id": "rel-18",
+  "suite": "relation",
+  "premises": [
+   "Ludo is below Evara."
+  ],
+  "query": "Where is Ludo?",
+  "candidates": [
+   " above Evara.",
+   " below Evara.",
+   " left of Evara.",
+   " right of Evara."
+  ],
+  "answer": " below Evara.",
+  "metadata": {
+   "entities": [
+    "Ludo",
+    "Evara"
+   ],
+   "relation": "below",
+   "seen": true,
+   "pair_id": "relpair-9",
+   "flip": 0
+  }
+ },
+ {
+  "id": "rel-19",
+  "suite": "relation",
+  "premises": [
+   "Ludo is left of Evara."
+  ],
+  "query": "Where is Ludo?",
+  "candidates": [
+   " above Evara.",
+   " below Evara.",
+   " left of Evara.",
+   " right of Evara."
+  ],
+  "answer": " left of Evara.",
+  "metadata": {
+   "entities": [
+    "Ludo",
+    "Evara"
+   ],
+   "relation": "left of",
+   "seen": true,
+   "pair_id": "relpair-9",
+   "flip": 1
+  }
+ },
+ {
+  "id": "rel-20",
+  "suite": "relation",
+  "premises": [
+   "Greta is left of Corda."
+  ],
+  "query": "Where is Greta?",
+  "candidates": [
+   " above Corda.",
+   " below Corda.",
+   " left of Corda.",
+   " right of Corda."
+  ],
+  "answer": " left of Corda.",
+  "metadata": {
+   "entities": [
+    "Greta",
+    "Corda"
+   ],
+   "relation": "left of",
+   "seen": true,
+   "pair_id": "relpair-10",
+   "flip": 0
+  }
+ },
+ {
+  "id": "rel-21",
+  "suite": "relation",
+  "premises": [
+   "Greta is right of Corda."
+  ],
+  "query": "Where is Greta?",
+  "candidates": [
+   " above Corda.",
+   " below Corda.",
+   " left of Corda.",
+   " right of Corda."
+  ],
+  "answer": " right of Corda.",
+  "metadata": {
+   "entities": [
+    "Greta",
+    "Corda"
+   ],
+   "relation": "right of",
+   "seen": true,
+   "pair_id": "relpair-10",
+   "flip": 1
+  }
+ },
+ {
+  "id": "rel-22",
+  "suite": "relation",
+  "premises": [
+   "Aster is right of Brin."
+  ],
+  "query": "Where is Aster?",
+  "candidates": [
+   " above Brin.",
+   " below Brin.",
+   " left of Brin.",
+   " right of Brin."
+  ],
+  "answer": " right of Brin.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Brin"
+   ],
+   "relation": "right of",
+   "seen": true,
+   "pair_id": "relpair-11",
+   "flip": 0
+  }
+ },
+ {
+  "id": "rel-23",
+  "suite": "relation",
+  "premises": [
+   "Aster is above Brin."
+  ],
+  "query": "Where is Aster?",
+  "candidates": [
+   " above Brin.",
+   " below Brin.",
+   " left of Brin.",
+   " right of Brin."
+  ],
+  "answer": " above Brin.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Brin"
+   ],
+   "relation": "above",
+   "seen": true,
+   "pair_id": "relpair-11",
+   "flip": 1
+  }
+ },
+ {
+  "id": "rel-24",
+  "suite": "relation",
+  "premises": [
+   "Kira is above Greta."
+  ],
+  "query": "Where is Kira?",
+  "candidates": [
+   " above Greta.",
+   " below Greta.",
+   " left of Greta.",
+   " right of Greta."
+  ],
+  "answer": " above Greta.",
+  "metadata": {
+   "entities": [
+    "Kira",
+    "Greta"
+   ],
+   "relation": "above",
+   "seen": true,
+   "pair_id": "relpair-12",
+   "flip": 0
+  }
+ },
+ {
+  "id": "rel-25",
+  "suite": "relation",
+  "premises": [
+   "Kira is below Greta."
+  ],
+  "query": "Where is Kira?",
+  "candidates": [
+   " above Greta.",
+   " below Greta.",
+   " left of Greta.",
+   " right of Greta."
+  ],
+  "answer": " below Greta.",
+  "metadata": {
+   "entities": [
+    "Kira",
+    "Greta"
+   ],
+   "relation": "below",
+   "seen": true,
+   "pair_id": "relpair-12",
+   "flip": 1
+  }
+ },
+ {
+  "id": "rel-26",
+  "suite": "relation",
+  "premises": [
+   "Ilsa is below Kira."
+  ],
+  "query": "Where is Ilsa?",
+  "candidates": [
+   " above Kira.",
+   " below Kira.",
+   " left of Kira.",
+   " right of Kira."
+  ],
+  "answer": " below Kira.",
+  "metadata": {
+   "entities": [
+    "Ilsa",
+    "Kira"
+   ],
+   "relation": "below",
+   "seen": true,
+   "pair_id": "relpair-13",
+   "flip": 0
+  }
+ },
+ {
+  "id": "rel-27",
+  "suite": "relation",
+  "premises": [
+   "Ilsa is left of Kira."
+  ],
+  "query": "Where is Ilsa?",
+  "candidates": [
+   " above Kira.",
+   " below Kira.",
+   " left of Kira.",
+   " right of Kira."
+  ],
+  "answer": " left of Kira.",
+  "metadata": {
+   "entities": [
+    "Ilsa",
+    "Kira"
+   ],
+   "relation": "left of",
+   "seen": true,
+   "pair_id": "relpair-13",
+   "flip": 1
+  }
+ },
+ {
+  "id": "rel-28",
+  "suite": "relation",
+  "premises": [
+   "Evara is left of Joren."
+  ],
+  "query": "Where is Evara?",
+  "candidates": [
+   " above Joren.",
+   " below Joren.",
+   " left of Joren.",
+   " right of Joren."
+  ],
+  "answer": " left of Joren.",
+  "metadata": {
+   "entities": [
+    "Evara",
+    "Joren"
+   ],
+   "relation": "left of",
+   "seen": true,
+   "pair_id": "relpair-14",
+   "flip": 0
+  }
+ },
+ {
+  "id": "rel-29",
+  "suite": "relation",
+  "premises": [
+   "Evara is right of Joren."
+  ],
+  "query": "Where is Evara?",
+  "candidates": [
+   " above Joren.",
+   " below Joren.",
+   " left of Joren.",
+   " right of Joren."
+  ],
+  "answer": " right of Joren.",
+  "metadata": {
+   "entities": [
+    "Evara",
+    "Joren"
+   ],
+   "relation": "right of",
+   "seen": true,
+   "pair_id": "relpair-14",
+   "flip": 1
+  }
+ },
+ {
+  "id": "rel-30",
+  "suite": "relation",
+  "premises": [
+   "Dalen is right of Evara."
+  ],
+  "query": "Where is Dalen?",
+  "candidates": [
+   " above Evara.",
+   " below Evara.",
+   " left of Evara.",
+   " right of Evara."
+  ],
+  "answer": " right of Evara.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Evara"
+   ],
+   "relation": "right of",
+   "seen": true,
+   "pair_id": "relpair-15",
+   "flip": 0
+  }
+ },
+ {
+  "id": "rel-31",
+  "suite": "relation",
+  "premises": [
+   "Dalen is above Evara."
+  ],
+  "query": "Where is Dalen?",
+  "candidates": [
+   " above Evara.",
+   " below Evara.",
+   " left of Evara.",
+   " right of Evara."
+  ],
+  "answer": " above Evara.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Evara"
+   ],
+   "relation": "above",
+   "seen": true,
+   "pair_id": "relpair-15",
+   "flip": 1
+  }
+ },
+ {
+  "id": "comp-0",
+  "suite": "compositional",
+  "premises": [
+   "Brin links to Hob.",
+   "Hob links to Corda."
+  ],
+  "query": "Brin reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Hob."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Hob",
+    "Corda"
+   ],
+   "facts": [
+    "Brin links to Hob.",
+    "Hob links to Corda."
+   ],
+   "intermediates": [
+    "Hob"
+   ],
+   "final": "Corda",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "comp-1",
+  "suite": "compositional",
+  "premises": [
+   "Nomad links to Drift.",
+   "Drift links to Brin."
+  ],
+  "query": "Nomad reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift.",
+   " Nomad."
+  ],
+  "answer": " Brin.",
+  "metadata": {
+   "entities": [
+    "Nomad",
+    "Drift",
+    "Brin"
+   ],
+   "facts": [
+    "Nomad links to Drift.",
+    "Drift links to Brin."
+   ],
+   "intermediates": [
+    "Drift"
+   ],
+   "final": "Brin",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "comp-2",
+  "suite": "compositional",
+  "premises": [
+   "Aster links to Evara.",
+   "Evara links to Fenn."
+  ],
+  "query": "Aster reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Evara.",
+   " Fenn."
+  ],
+  "answer": " Fenn.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Evara",
+    "Fenn"
+   ],
+   "facts": [
+    "Aster links to Evara.",
+    "Evara links to Fenn."
+   ],
+   "intermediates": [
+    "Evara"
+   ],
+   "final": "Fenn",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "comp-3",
+  "suite": "compositional",
+  "premises": [
+   "Ember links to Corda.",
+   "Corda links to Dalen."
+  ],
+  "query": "Ember reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Dalen.",
+   " Ember."
+  ],
+  "answer": " Dalen.",
+  "metadata": {
+   "entities": [
+    "Ember",
+    "Corda",
+    "Dalen"
+   ],
+   "facts": [
+    "Ember links to Corda.",
+    "Corda links to Dalen."
+   ],
+   "intermediates": [
+    "Corda"
+   ],
+   "final": "Dalen",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "comp-4",
+  "suite": "compositional",
+  "premises": [
+   "Hob links to Aster.",
+   "Aster links to Evara."
+  ],
+  "query": "Hob reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Evara.",
+   " Hob."
+  ],
+  "answer": " Evara.",
+  "metadata": {
+   "entities": [
+    "Hob",
+    "Aster",
+    "Evara"
+   ],
+   "facts": [
+    "Hob links to Aster.",
+    "Aster links to Evara."
+   ],
+   "intermediates": [
+    "Aster"
+   ],
+   "final": "Evara",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "comp-5",
+  "suite": "compositional",
+  "premises": [
+   "Pixie links to Ember.",
+   "Ember links to Nomad."
+  ],
+  "query": "Pixie reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Ember.",
+   " Nomad.",
+   " Pixie."
+  ],
+  "answer": " Nomad.",
+  "metadata": {
+   "entities": [
+    "Pixie",
+    "Ember",
+    "Nomad"
+   ],
+   "facts": [
+    "Pixie links to Ember.",
+    "Ember links to Nomad."
+   ],
+   "intermediates": [
+    "Ember"
+   ],
+   "final": "Nomad",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "comp-6",
+  "suite": "compositional",
+  "premises": [
+   "Aster links to Fenn.",
+   "Fenn links to Greta."
+  ],
+  "query": "Aster reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Fenn.",
+   " Greta."
+  ],
+  "answer": " Greta.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Fenn",
+    "Greta"
+   ],
+   "facts": [
+    "Aster links to Fenn.",
+    "Fenn links to Greta."
+   ],
+   "intermediates": [
+    "Fenn"
+   ],
+   "final": "Greta",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "comp-7",
+  "suite": "compositional",
+  "premises": [
+   "Quasar links to Brin.",
+   "Brin links to Drift."
+  ],
+  "query": "Quasar reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift.",
+   " Quasar."
+  ],
+  "answer": " Drift.",
+  "metadata": {
+   "entities": [
+    "Quasar",
+    "Brin",
+    "Drift"
+   ],
+   "facts": [
+    "Quasar links to Brin.",
+    "Brin links to Drift."
+   ],
+   "intermediates": [
+    "Brin"
+   ],
+   "final": "Drift",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "comp-8",
+  "suite": "compositional",
+  "premises": [
+   "Greta links to Dalen.",
+   "Dalen links to Ilsa."
+  ],
+  "query": "Greta reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Greta.",
+   " Ilsa."
+  ],
+  "answer": " Ilsa.",
+  "metadata": {
+   "entities": [
+    "Greta",
+    "Dalen",
+    "Ilsa"
+   ],
+   "facts": [
+    "Greta links to Dalen.",
+    "Dalen links to Ilsa."
+   ],
+   "intermediates": [
+    "Dalen"
+   ],
+   "final": "Ilsa",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "comp-9",
+  "suite": "compositional",
+  "premises": [
+   "Zephyr links to Quasar.",
+   "Quasar links to Drift."
+  ],
+  "query": "Zephyr reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Drift.",
+   " Quasar.",
+   " Zephyr."
+  ],
+  "answer": " Drift.",
+  "metadata": {
+   "entities": [
+    "Zephyr",
+    "Quasar",
+    "Drift"
+   ],
+   "facts": [
+    "Zephyr links to Quasar.",
+    "Quasar links to Drift."
+   ],
+   "intermediates": [
+    "Quasar"
+   ],
+   "final": "Drift",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "comp-10",
+  "suite": "compositional",
+  "premises": [
+   "Corda links to Pell.",
+   "Pell links to Greta."
+  ],
+  "query": "Corda reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Greta.",
+   " Pell."
+  ],
+  "answer": " Greta.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Pell",
+    "Greta"
+   ],
+   "facts": [
+    "Corda links to Pell.",
+    "Pell links to Greta."
+   ],
+   "intermediates": [
+    "Pell"
+   ],
+   "final": "Greta",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "comp-11",
+  "suite": "compositional",
+  "premises": [
+   "Dalen links to Zephyr.",
+   "Zephyr links to Aster."
+  ],
+  "query": "Dalen reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Zephyr."
+  ],
+  "answer": " Aster.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Zephyr",
+    "Aster"
+   ],
+   "facts": [
+    "Dalen links to Zephyr.",
+    "Zephyr links to Aster."
+   ],
+   "intermediates": [
+    "Zephyr"
+   ],
+   "final": "Aster",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "comp-12",
+  "suite": "compositional",
+  "premises": [
+   "Aster links to Evara.",
+   "Evara links to Odessa."
+  ],
+  "query": "Aster reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Evara.",
+   " Odessa."
+  ],
+  "answer": " Odessa.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Evara",
+    "Odessa"
+   ],
+   "facts": [
+    "Aster links to Evara.",
+    "Evara links to Odessa."
+   ],
+   "intermediates": [
+    "Evara"
+   ],
+   "final": "Odessa",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "comp-13",
+  "suite": "compositional",
+  "premises": [
+   "Pixie links to Quasar.",
+   "Quasar links to Nomad."
+  ],
+  "query": "Pixie reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Nomad.",
+   " Pixie.",
+   " Quasar."
+  ],
+  "answer": " Nomad.",
+  "metadata": {
+   "entities": [
+    "Pixie",
+    "Quasar",
+    "Nomad"
+   ],
+   "facts": [
+    "Pixie links to Quasar.",
+    "Quasar links to Nomad."
+   ],
+   "intermediates": [
+    "Quasar"
+   ],
+   "final": "Nomad",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "comp-14",
+  "suite": "compositional",
+  "premises": [
+   "Mira links to Pell.",
+   "Pell links to Fenn."
+  ],
+  "query": "Mira reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Fenn.",
+   " Mira.",
+   " Pell."
+  ],
+  "answer": " Fenn.",
+  "metadata": {
+   "entities": [
+    "Mira",
+    "Pell",
+    "Fenn"
+   ],
+   "facts": [
+    "Mira links to Pell.",
+    "Pell links to Fenn."
+   ],
+   "intermediates": [
+    "Pell"
+   ],
+   "final": "Fenn",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "comp-15",
+  "suite": "compositional",
+  "premises": [
+   "Brin links to Nomad.",
+   "Nomad links to Drift."
+  ],
+  "query": "Brin reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift.",
+   " Nomad."
+  ],
+  "answer": " Drift.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Nomad",
+    "Drift"
+   ],
+   "facts": [
+    "Brin links to Nomad.",
+    "Nomad links to Drift."
+   ],
+   "intermediates": [
+    "Nomad"
+   ],
+   "final": "Drift",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "comp-16",
+  "suite": "compositional",
+  "premises": [
+   "Evara links to Aster.",
+   "Aster links to Nils."
+  ],
+  "query": "Evara reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Evara.",
+   " Nils."
+  ],
+  "answer": " Nils.",
+  "metadata": {
+   "entities": [
+    "Evara",
+    "Aster",
+    "Nils"
+   ],
+   "facts": [
+    "Evara links to Aster.",
+    "Aster links to Nils."
+   ],
+   "intermediates": [
+    "Aster"
+   ],
+   "final": "Nils",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "comp-17",
+  "suite": "compositional",
+  "premises": [
+   "Corda links to Aster.",
+   "Aster links to Nomad."
+  ],
+  "query": "Corda reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Nomad."
+  ],
+  "answer": " Nomad.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Aster",
+    "Nomad"
+   ],
+   "facts": [
+    "Corda links to Aster.",
+    "Aster links to Nomad."
+   ],
+   "intermediates": [
+    "Aster"
+   ],
+   "final": "Nomad",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "comp-18",
+  "suite": "compositional",
+  "premises": [
+   "Aster links to Nils.",
+   "Nils links to Kira."
+  ],
+  "query": "Aster reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Kira.",
+   " Nils."
+  ],
+  "answer": " Kira.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Nils",
+    "Kira"
+   ],
+   "facts": [
+    "Aster links to Nils.",
+    "Nils links to Kira."
+   ],
+   "intermediates": [
+    "Nils"
+   ],
+   "final": "Kira",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "comp-19",
+  "suite": "compositional",
+  "premises": [
+   "Dalen links to Pixie.",
+   "Pixie links to Quasar."
+  ],
+  "query": "Dalen reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Pixie.",
+   " Quasar."
+  ],
+  "answer": " Quasar.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Pixie",
+    "Quasar"
+   ],
+   "facts": [
+    "Dalen links to Pixie.",
+    "Pixie links to Quasar."
+   ],
+   "intermediates": [
+    "Pixie"
+   ],
+   "final": "Quasar",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "comp-20",
+  "suite": "compositional",
+  "premises": [
+   "Aster links to Pell.",
+   "Pell links to Corda."
+  ],
+  "query": "Aster reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Pell."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Pell",
+    "Corda"
+   ],
+   "facts": [
+    "Aster links to Pell.",
+    "Pell links to Corda."
+   ],
+   "intermediates": [
+    "Pell"
+   ],
+   "final": "Corda",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "comp-21",
+  "suite": "compositional",
+  "premises": [
+   "Ember links to Quasar.",
+   "Quasar links to Aster."
+  ],
+  "query": "Ember reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Ember.",
+   " Quasar."
+  ],
+  "answer": " Aster.",
+  "metadata": {
+   "entities": [
+    "Ember",
+    "Quasar",
+    "Aster"
+   ],
+   "facts": [
+    "Ember links to Quasar.",
+    "Quasar links to Aster."
+   ],
+   "intermediates": [
+    "Quasar"
+   ],
+   "final": "Aster",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "comp-22",
+  "suite": "compositional",
+  "premises": [
+   "Odessa links to Ilsa.",
+   "Ilsa links to Aster."
+  ],
+  "query": "Odessa reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Ilsa.",
+   " Odessa."
+  ],
+  "answer": " Aster.",
+  "metadata": {
+   "entities": [
+    "Odessa",
+    "Ilsa",
+    "Aster"
+   ],
+   "facts": [
+    "Odessa links to Ilsa.",
+    "Ilsa links to Aster."
+   ],
+   "intermediates": [
+    "Ilsa"
+   ],
+   "final": "Aster",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "comp-23",
+  "suite": "compositional",
+  "premises": [
+   "Zephyr links to Corda.",
+   "Corda links to Pixie."
+  ],
+  "query": "Zephyr reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Pixie.",
+   " Zephyr."
+  ],
+  "answer": " Pixie.",
+  "metadata": {
+   "entities": [
+    "Zephyr",
+    "Corda",
+    "Pixie"
+   ],
+   "facts": [
+    "Zephyr links to Corda.",
+    "Corda links to Pixie."
+   ],
+   "intermediates": [
+    "Corda"
+   ],
+   "final": "Pixie",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "comp-24",
+  "suite": "compositional",
+  "premises": [
+   "Pell links to Evara.",
+   "Evara links to Aster."
+  ],
+  "query": "Pell reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Evara.",
+   " Pell."
+  ],
+  "answer": " Aster.",
+  "metadata": {
+   "entities": [
+    "Pell",
+    "Evara",
+    "Aster"
+   ],
+   "facts": [
+    "Pell links to Evara.",
+    "Evara links to Aster."
+   ],
+   "intermediates": [
+    "Evara"
+   ],
+   "final": "Aster",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "comp-25",
+  "suite": "compositional",
+  "premises": [
+   "Brin links to Quasar.",
+   "Quasar links to Corda."
+  ],
+  "query": "Brin reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Quasar."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Quasar",
+    "Corda"
+   ],
+   "facts": [
+    "Brin links to Quasar.",
+    "Quasar links to Corda."
+   ],
+   "intermediates": [
+    "Quasar"
+   ],
+   "final": "Corda",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "comp-26",
+  "suite": "compositional",
+  "premises": [
+   "Corda links to Ludo.",
+   "Ludo links to Odessa."
+  ],
+  "query": "Corda reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Ludo.",
+   " Odessa."
+  ],
+  "answer": " Odessa.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Ludo",
+    "Odessa"
+   ],
+   "facts": [
+    "Corda links to Ludo.",
+    "Ludo links to Odessa."
+   ],
+   "intermediates": [
+    "Ludo"
+   ],
+   "final": "Odessa",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "comp-27",
+  "suite": "compositional",
+  "premises": [
+   "Brin links to Drift.",
+   "Drift links to Quasar."
+  ],
+  "query": "Brin reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift.",
+   " Quasar."
+  ],
+  "answer": " Quasar.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Drift",
+    "Quasar"
+   ],
+   "facts": [
+    "Brin links to Drift.",
+    "Drift links to Quasar."
+   ],
+   "intermediates": [
+    "Drift"
+   ],
+   "final": "Quasar",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "comp-28",
+  "suite": "compositional",
+  "premises": [
+   "Ilsa links to Dalen.",
+   "Dalen links to Ludo."
+  ],
+  "query": "Ilsa reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Ilsa.",
+   " Ludo."
+  ],
+  "answer": " Ludo.",
+  "metadata": {
+   "entities": [
+    "Ilsa",
+    "Dalen",
+    "Ludo"
+   ],
+   "facts": [
+    "Ilsa links to Dalen.",
+    "Dalen links to Ludo."
+   ],
+   "intermediates": [
+    "Dalen"
+   ],
+   "final": "Ludo",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "comp-29",
+  "suite": "compositional",
+  "premises": [
+   "Pixie links to Dalen.",
+   "Dalen links to Brin."
+  ],
+  "query": "Pixie reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Pixie."
+  ],
+  "answer": " Brin.",
+  "metadata": {
+   "entities": [
+    "Pixie",
+    "Dalen",
+    "Brin"
+   ],
+   "facts": [
+    "Pixie links to Dalen.",
+    "Dalen links to Brin."
+   ],
+   "intermediates": [
+    "Dalen"
+   ],
+   "final": "Brin",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "comp-30",
+  "suite": "compositional",
+  "premises": [
+   "Pell links to Nils.",
+   "Nils links to Greta."
+  ],
+  "query": "Pell reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Greta.",
+   " Nils.",
+   " Pell."
+  ],
+  "answer": " Greta.",
+  "metadata": {
+   "entities": [
+    "Pell",
+    "Nils",
+    "Greta"
+   ],
+   "facts": [
+    "Pell links to Nils.",
+    "Nils links to Greta."
+   ],
+   "intermediates": [
+    "Nils"
+   ],
+   "final": "Greta",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "comp-31",
+  "suite": "compositional",
+  "premises": [
+   "Quasar links to Brin.",
+   "Brin links to Drift."
+  ],
+  "query": "Quasar reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift.",
+   " Quasar."
+  ],
+  "answer": " Drift.",
+  "metadata": {
+   "entities": [
+    "Quasar",
+    "Brin",
+    "Drift"
+   ],
+   "facts": [
+    "Quasar links to Brin.",
+    "Brin links to Drift."
+   ],
+   "intermediates": [
+    "Brin"
+   ],
+   "final": "Drift",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop1-0",
+  "suite": "multihop",
+  "premises": [
+   "Brin links to Greta."
+  ],
+  "query": "Brin reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Greta."
+  ],
+  "answer": " Greta.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Greta"
+   ],
+   "facts": [
+    "Brin links to Greta."
+   ],
+   "intermediates": [],
+   "hop1": "Greta",
+   "final": "Greta",
+   "depth": 1,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop1-1",
+  "suite": "multihop",
+  "premises": [
+   "Quasar links to Dalen."
+  ],
+  "query": "Quasar reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Quasar."
+  ],
+  "answer": " Dalen.",
+  "metadata": {
+   "entities": [
+    "Quasar",
+    "Dalen"
+   ],
+   "facts": [
+    "Quasar links to Dalen."
+   ],
+   "intermediates": [],
+   "hop1": "Dalen",
+   "final": "Dalen",
+   "depth": 1,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop1-2",
+  "suite": "multihop",
+  "premises": [
+   "Evara links to Kira."
+  ],
+  "query": "Evara reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Evara.",
+   " Kira."
+  ],
+  "answer": " Kira.",
+  "metadata": {
+   "entities": [
+    "Evara",
+    "Kira"
+   ],
+   "facts": [
+    "Evara links to Kira."
+   ],
+   "intermediates": [],
+   "hop1": "Kira",
+   "final": "Kira",
+   "depth": 1,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop1-3",
+  "suite": "multihop",
+  "premises": [
+   "Drift links to Evara."
+  ],
+  "query": "Drift reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift.",
+   " Evara."
+  ],
+  "answer": " Evara.",
+  "metadata": {
+   "entities": [
+    "Drift",
+    "Evara"
+   ],
+   "facts": [
+    "Drift links to Evara."
+   ],
+   "intermediates": [],
+   "hop1": "Evara",
+   "final": "Evara",
+   "depth": 1,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop1-4",
+  "suite": "multihop",
+  "premises": [
+   "Joren links to Soren."
+  ],
+  "query": "Joren reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Joren.",
+   " Soren."
+  ],
+  "answer": " Soren.",
+  "metadata": {
+   "entities": [
+    "Joren",
+    "Soren"
+   ],
+   "facts": [
+    "Joren links to Soren."
+   ],
+   "intermediates": [],
+   "hop1": "Soren",
+   "final": "Soren",
+   "depth": 1,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop1-5",
+  "suite": "multihop",
+  "premises": [
+   "Nomad links to Zephyr."
+  ],
+  "query": "Nomad reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Nomad.",
+   " Zephyr."
+  ],
+  "answer": " Zephyr.",
+  "metadata": {
+   "entities": [
+    "Nomad",
+    "Zephyr"
+   ],
+   "facts": [
+    "Nomad links to Zephyr."
+   ],
+   "intermediates": [],
+   "hop1": "Zephyr",
+   "final": "Zephyr",
+   "depth": 1,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop1-6",
+  "suite": "multihop",
+  "premises": [
+   "Pell links to Brin."
+  ],
+  "query": "Pell reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Pell."
+  ],
+  "answer": " Brin.",
+  "metadata": {
+   "entities": [
+    "Pell",
+    "Brin"
+   ],
+   "facts": [
+    "Pell links to Brin."
+   ],
+   "intermediates": [],
+   "hop1": "Brin",
+   "final": "Brin",
+   "depth": 1,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop1-7",
+  "suite": "multihop",
+  "premises": [
+   "Brin links to Drift."
+  ],
+  "query": "Brin reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift."
+  ],
+  "answer": " Drift.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Drift"
+   ],
+   "facts": [
+    "Brin links to Drift."
+   ],
+   "intermediates": [],
+   "hop1": "Drift",
+   "final": "Drift",
+   "depth": 1,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop1-8",
+  "suite": "multihop",
+  "premises": [
+   "Dalen links to Greta."
+  ],
+  "query": "Dalen reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Greta."
+  ],
+  "answer": " Greta.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Greta"
+   ],
+   "facts": [
+    "Dalen links to Greta."
+   ],
+   "intermediates": [],
+   "hop1": "Greta",
+   "final": "Greta",
+   "depth": 1,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop1-9",
+  "suite": "multihop",
+  "premises": [
+   "Evara links to Brin."
+  ],
+  "query": "Evara reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Evara."
+  ],
+  "answer": " Brin.",
+  "metadata": {
+   "entities": [
+    "Evara",
+    "Brin"
+   ],
+   "facts": [
+    "Evara links to Brin."
+   ],
+   "intermediates": [],
+   "hop1": "Brin",
+   "final": "Brin",
+   "depth": 1,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop1-10",
+  "suite": "multihop",
+  "premises": [
+   "Joren links to Quinn."
+  ],
+  "query": "Joren reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Joren.",
+   " Quinn."
+  ],
+  "answer": " Quinn.",
+  "metadata": {
+   "entities": [
+    "Joren",
+    "Quinn"
+   ],
+   "facts": [
+    "Joren links to Quinn."
+   ],
+   "intermediates": [],
+   "hop1": "Quinn",
+   "final": "Quinn",
+   "depth": 1,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop1-11",
+  "suite": "multihop",
+  "premises": [
+   "Drift links to Brin."
+  ],
+  "query": "Drift reaches in one hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift."
+  ],
+  "answer": " Brin.",
+  "metadata": {
+   "entities": [
+    "Drift",
+    "Brin"
+   ],
+   "facts": [
+    "Drift links to Brin."
+   ],
+   "intermediates": [],
+   "hop1": "Brin",
+   "final": "Brin",
+   "depth": 1,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop2-0",
+  "suite": "multihop",
+  "premises": [
+   "Odessa links to Tilda.",
+   "Tilda links to Dalen."
+  ],
+  "query": "Odessa reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Odessa.",
+   " Tilda."
+  ],
+  "answer": " Dalen.",
+  "metadata": {
+   "entities": [
+    "Odessa",
+    "Tilda",
+    "Dalen"
+   ],
+   "facts": [
+    "Odessa links to Tilda.",
+    "Tilda links to Dalen."
+   ],
+   "intermediates": [
+    "Tilda"
+   ],
+   "hop1": "Tilda",
+   "final": "Dalen",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop2-1",
+  "suite": "multihop",
+  "premises": [
+   "Corda links to Pixie.",
+   "Pixie links to Drift."
+  ],
+  "query": "Corda reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Drift.",
+   " Pixie."
+  ],
+  "answer": " Drift.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Pixie",
+    "Drift"
+   ],
+   "facts": [
+    "Corda links to Pixie.",
+    "Pixie links to Drift."
+   ],
+   "intermediates": [
+    "Pixie"
+   ],
+   "hop1": "Pixie",
+   "final": "Drift",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop2-2",
+  "suite": "multihop",
+  "premises": [
+   "Corda links to Pell.",
+   "Pell links to Aster."
+  ],
+  "query": "Corda reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Pell."
+  ],
+  "answer": " Aster.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Pell",
+    "Aster"
+   ],
+   "facts": [
+    "Corda links to Pell.",
+    "Pell links to Aster."
+   ],
+   "intermediates": [
+    "Pell"
+   ],
+   "hop1": "Pell",
+   "final": "Aster",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop2-3",
+  "suite": "multihop",
+  "premises": [
+   "Drift links to Brin.",
+   "Brin links to Quasar."
+  ],
+  "query": "Drift reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift.",
+   " Quasar."
+  ],
+  "answer": " Quasar.",
+  "metadata": {
+   "entities": [
+    "Drift",
+    "Brin",
+    "Quasar"
+   ],
+   "facts": [
+    "Drift links to Brin.",
+    "Brin links to Quasar."
+   ],
+   "intermediates": [
+    "Brin"
+   ],
+   "hop1": "Brin",
+   "final": "Quasar",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop2-4",
+  "suite": "multihop",
+  "premises": [
+   "Quinn links to Odessa.",
+   "Odessa links to Ilsa."
+  ],
+  "query": "Quinn reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Ilsa.",
+   " Odessa.",
+   " Quinn."
+  ],
+  "answer": " Ilsa.",
+  "metadata": {
+   "entities": [
+    "Quinn",
+    "Odessa",
+    "Ilsa"
+   ],
+   "facts": [
+    "Quinn links to Odessa.",
+    "Odessa links to Ilsa."
+   ],
+   "intermediates": [
+    "Odessa"
+   ],
+   "hop1": "Odessa",
+   "final": "Ilsa",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop2-5",
+  "suite": "multihop",
+  "premises": [
+   "Aster links to Pixie.",
+   "Pixie links to Evara."
+  ],
+  "query": "Aster reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Evara.",
+   " Pixie."
+  ],
+  "answer": " Evara.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Pixie",
+    "Evara"
+   ],
+   "facts": [
+    "Aster links to Pixie.",
+    "Pixie links to Evara."
+   ],
+   "intermediates": [
+    "Pixie"
+   ],
+   "hop1": "Pixie",
+   "final": "Evara",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop2-6",
+  "suite": "multihop",
+  "premises": [
+   "Corda links to Soren.",
+   "Soren links to Tilda."
+  ],
+  "query": "Corda reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Soren.",
+   " Tilda."
+  ],
+  "answer": " Tilda.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Soren",
+    "Tilda"
+   ],
+   "facts": [
+    "Corda links to Soren.",
+    "Soren links to Tilda."
+   ],
+   "intermediates": [
+    "Soren"
+   ],
+   "hop1": "Soren",
+   "final": "Tilda",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop2-7",
+  "suite": "multihop",
+  "premises": [
+   "Nomad links to Corda.",
+   "Corda links to Drift."
+  ],
+  "query": "Nomad reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Drift.",
+   " Nomad."
+  ],
+  "answer": " Drift.",
+  "metadata": {
+   "entities": [
+    "Nomad",
+    "Corda",
+    "Drift"
+   ],
+   "facts": [
+    "Nomad links to Corda.",
+    "Corda links to Drift."
+   ],
+   "intermediates": [
+    "Corda"
+   ],
+   "hop1": "Corda",
+   "final": "Drift",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop2-8",
+  "suite": "multihop",
+  "premises": [
+   "Ludo links to Evara.",
+   "Evara links to Quinn."
+  ],
+  "query": "Ludo reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Evara.",
+   " Ludo.",
+   " Quinn."
+  ],
+  "answer": " Quinn.",
+  "metadata": {
+   "entities": [
+    "Ludo",
+    "Evara",
+    "Quinn"
+   ],
+   "facts": [
+    "Ludo links to Evara.",
+    "Evara links to Quinn."
+   ],
+   "intermediates": [
+    "Evara"
+   ],
+   "hop1": "Evara",
+   "final": "Quinn",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop2-9",
+  "suite": "multihop",
+  "premises": [
+   "Drift links to Quasar.",
+   "Quasar links to Ember."
+  ],
+  "query": "Drift reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift.",
+   " Ember.",
+   " Quasar."
+  ],
+  "answer": " Ember.",
+  "metadata": {
+   "entities": [
+    "Drift",
+    "Quasar",
+    "Ember"
+   ],
+   "facts": [
+    "Drift links to Quasar.",
+    "Quasar links to Ember."
+   ],
+   "intermediates": [
+    "Quasar"
+   ],
+   "hop1": "Quasar",
+   "final": "Ember",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop2-10",
+  "suite": "multihop",
+  "premises": [
+   "Hob links to Pell.",
+   "Pell links to Soren."
+  ],
+  "query": "Hob reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Hob.",
+   " Pell.",
+   " Soren."
+  ],
+  "answer": " Soren.",
+  "metadata": {
+   "entities": [
+    "Hob",
+    "Pell",
+    "Soren"
+   ],
+   "facts": [
+    "Hob links to Pell.",
+    "Pell links to Soren."
+   ],
+   "intermediates": [
+    "Pell"
+   ],
+   "hop1": "Pell",
+   "final": "Soren",
+   "depth": 2,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop2-11",
+  "suite": "multihop",
+  "premises": [
+   "Aster links to Zephyr.",
+   "Zephyr links to Nomad."
+  ],
+  "query": "Aster reaches in two hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Nomad.",
+   " Zephyr."
+  ],
+  "answer": " Nomad.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Zephyr",
+    "Nomad"
+   ],
+   "facts": [
+    "Aster links to Zephyr.",
+    "Zephyr links to Nomad."
+   ],
+   "intermediates": [
+    "Zephyr"
+   ],
+   "hop1": "Zephyr",
+   "final": "Nomad",
+   "depth": 2,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop3-0",
+  "suite": "multihop",
+  "premises": [
+   "Aster links to Pell.",
+   "Pell links to Odessa.",
+   "Odessa links to Mira."
+  ],
+  "query": "Aster reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Mira.",
+   " Odessa.",
+   " Pell."
+  ],
+  "answer": " Mira.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Pell",
+    "Odessa",
+    "Mira"
+   ],
+   "facts": [
+    "Aster links to Pell.",
+    "Pell links to Odessa.",
+    "Odessa links to Mira."
+   ],
+   "intermediates": [
+    "Pell",
+    "Odessa"
+   ],
+   "hop1": "Pell",
+   "final": "Mira",
+   "depth": 3,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop3-1",
+  "suite": "multihop",
+  "premises": [
+   "Drift links to Nomad.",
+   "Nomad links to Aster.",
+   "Aster links to Ember."
+  ],
+  "query": "Drift reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift.",
+   " Ember.",
+   " Nomad."
+  ],
+  "answer": " Ember.",
+  "metadata": {
+   "entities": [
+    "Drift",
+    "Nomad",
+    "Aster",
+    "Ember"
+   ],
+   "facts": [
+    "Drift links to Nomad.",
+    "Nomad links to Aster.",
+    "Aster links to Ember."
+   ],
+   "intermediates": [
+    "Nomad",
+    "Aster"
+   ],
+   "hop1": "Nomad",
+   "final": "Ember",
+   "depth": 3,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop3-2",
+  "suite": "multihop",
+  "premises": [
+   "Mira links to Kira.",
+   "Kira links to Dalen.",
+   "Dalen links to Soren."
+  ],
+  "query": "Mira reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Kira.",
+   " Mira.",
+   " Soren."
+  ],
+  "answer": " Soren.",
+  "metadata": {
+   "entities": [
+    "Mira",
+    "Kira",
+    "Dalen",
+    "Soren"
+   ],
+   "facts": [
+    "Mira links to Kira.",
+    "Kira links to Dalen.",
+    "Dalen links to Soren."
+   ],
+   "intermediates": [
+    "Kira",
+    "Dalen"
+   ],
+   "hop1": "Kira",
+   "final": "Soren",
+   "depth": 3,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop3-3",
+  "suite": "multihop",
+  "premises": [
+   "Zephyr links to Ember.",
+   "Ember links to Evara.",
+   "Evara links to Aster."
+  ],
+  "query": "Zephyr reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Ember.",
+   " Evara.",
+   " Zephyr."
+  ],
+  "answer": " Aster.",
+  "metadata": {
+   "entities": [
+    "Zephyr",
+    "Ember",
+    "Evara",
+    "Aster"
+   ],
+   "facts": [
+    "Zephyr links to Ember.",
+    "Ember links to Evara.",
+    "Evara links to Aster."
+   ],
+   "intermediates": [
+    "Ember",
+    "Evara"
+   ],
+   "hop1": "Ember",
+   "final": "Aster",
+   "depth": 3,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop3-4",
+  "suite": "multihop",
+  "premises": [
+   "Dalen links to Greta.",
+   "Greta links to Aster.",
+   "Aster links to Joren."
+  ],
+  "query": "Dalen reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Greta.",
+   " Joren."
+  ],
+  "answer": " Joren.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Greta",
+    "Aster",
+    "Joren"
+   ],
+   "facts": [
+    "Dalen links to Greta.",
+    "Greta links to Aster.",
+    "Aster links to Joren."
+   ],
+   "intermediates": [
+    "Greta",
+    "Aster"
+   ],
+   "hop1": "Greta",
+   "final": "Joren",
+   "depth": 3,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop3-5",
+  "suite": "multihop",
+  "premises": [
+   "Drift links to Ember.",
+   "Ember links to Quasar.",
+   "Quasar links to Aster."
+  ],
+  "query": "Drift reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift.",
+   " Ember.",
+   " Quasar."
+  ],
+  "answer": " Aster.",
+  "metadata": {
+   "entities": [
+    "Drift",
+    "Ember",
+    "Quasar",
+    "Aster"
+   ],
+   "facts": [
+    "Drift links to Ember.",
+    "Ember links to Quasar.",
+    "Quasar links to Aster."
+   ],
+   "intermediates": [
+    "Ember",
+    "Quasar"
+   ],
+   "hop1": "Ember",
+   "final": "Aster",
+   "depth": 3,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop3-6",
+  "suite": "multihop",
+  "premises": [
+   "Mira links to Soren.",
+   "Soren links to Corda.",
+   "Corda links to Ludo."
+  ],
+  "query": "Mira reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Ludo.",
+   " Mira.",
+   " Soren."
+  ],
+  "answer": " Ludo.",
+  "metadata": {
+   "entities": [
+    "Mira",
+    "Soren",
+    "Corda",
+    "Ludo"
+   ],
+   "facts": [
+    "Mira links to Soren.",
+    "Soren links to Corda.",
+    "Corda links to Ludo."
+   ],
+   "intermediates": [
+    "Soren",
+    "Corda"
+   ],
+   "hop1": "Soren",
+   "final": "Ludo",
+   "depth": 3,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop3-7",
+  "suite": "multihop",
+  "premises": [
+   "Aster links to Drift.",
+   "Drift links to Zephyr.",
+   "Zephyr links to Evara."
+  ],
+  "query": "Aster reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Drift.",
+   " Evara.",
+   " Zephyr."
+  ],
+  "answer": " Evara.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Drift",
+    "Zephyr",
+    "Evara"
+   ],
+   "facts": [
+    "Aster links to Drift.",
+    "Drift links to Zephyr.",
+    "Zephyr links to Evara."
+   ],
+   "intermediates": [
+    "Drift",
+    "Zephyr"
+   ],
+   "hop1": "Drift",
+   "final": "Evara",
+   "depth": 3,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop3-8",
+  "suite": "multihop",
+  "premises": [
+   "Dalen links to Brin.",
+   "Brin links to Joren.",
+   "Joren links to Evara."
+  ],
+  "query": "Dalen reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Dalen.",
+   " Evara.",
+   " Joren."
+  ],
+  "answer": " Evara.",
+  "metadata": {
+   "entities": [
+    "Dalen",
+    "Brin",
+    "Joren",
+    "Evara"
+   ],
+   "facts": [
+    "Dalen links to Brin.",
+    "Brin links to Joren.",
+    "Joren links to Evara."
+   ],
+   "intermediates": [
+    "Brin",
+    "Joren"
+   ],
+   "hop1": "Brin",
+   "final": "Evara",
+   "depth": 3,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop3-9",
+  "suite": "multihop",
+  "premises": [
+   "Pixie links to Drift.",
+   "Drift links to Aster.",
+   "Aster links to Corda."
+  ],
+  "query": "Pixie reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Drift.",
+   " Pixie."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Pixie",
+    "Drift",
+    "Aster",
+    "Corda"
+   ],
+   "facts": [
+    "Pixie links to Drift.",
+    "Drift links to Aster.",
+    "Aster links to Corda."
+   ],
+   "intermediates": [
+    "Drift",
+    "Aster"
+   ],
+   "hop1": "Drift",
+   "final": "Corda",
+   "depth": 3,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop3-10",
+  "suite": "multihop",
+  "premises": [
+   "Kira links to Greta.",
+   "Greta links to Ludo.",
+   "Ludo links to Nils."
+  ],
+  "query": "Kira reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Greta.",
+   " Kira.",
+   " Ludo.",
+   " Nils."
+  ],
+  "answer": " Nils.",
+  "metadata": {
+   "entities": [
+    "Kira",
+    "Greta",
+    "Ludo",
+    "Nils"
+   ],
+   "facts": [
+    "Kira links to Greta.",
+    "Greta links to Ludo.",
+    "Ludo links to Nils."
+   ],
+   "intermediates": [
+    "Greta",
+    "Ludo"
+   ],
+   "hop1": "Greta",
+   "final": "Nils",
+   "depth": 3,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop3-11",
+  "suite": "multihop",
+  "premises": [
+   "Zephyr links to Evara.",
+   "Evara links to Aster.",
+   "Aster links to Corda."
+  ],
+  "query": "Zephyr reaches in three hops",
+  "candidates": [
+   " Aster.",
+   " Brin.",
+   " Corda.",
+   " Evara.",
+   " Zephyr."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Zephyr",
+    "Evara",
+    "Aster",
+    "Corda"
+   ],
+   "facts": [
+    "Zephyr links to Evara.",
+    "Evara links to Aster.",
+    "Aster links to Corda."
+   ],
+   "intermediates": [
+    "Evara",
+    "Aster"
+   ],
+   "hop1": "Evara",
+   "final": "Corda",
+   "depth": 3,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop4-0",
+  "suite": "multihop",
+  "premises": [
+   "Rosa links to Greta.",
+   "Greta links to Corda.",
+   "Corda links to Brin.",
+   "Brin links to Nils."
+  ],
+  "query": "Rosa reaches in four hops",
+  "candidates": [
+   " Brin.",
+   " Corda.",
+   " Greta.",
+   " Nils.",
+   " Rosa."
+  ],
+  "answer": " Nils.",
+  "metadata": {
+   "entities": [
+    "Rosa",
+    "Greta",
+    "Corda",
+    "Brin",
+    "Nils"
+   ],
+   "facts": [
+    "Rosa links to Greta.",
+    "Greta links to Corda.",
+    "Corda links to Brin.",
+    "Brin links to Nils."
+   ],
+   "intermediates": [
+    "Greta",
+    "Corda",
+    "Brin"
+   ],
+   "hop1": "Greta",
+   "final": "Nils",
+   "depth": 4,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop4-1",
+  "suite": "multihop",
+  "premises": [
+   "Brin links to Dalen.",
+   "Dalen links to Nomad.",
+   "Nomad links to Drift.",
+   "Drift links to Fenn."
+  ],
+  "query": "Brin reaches in four hops",
+  "candidates": [
+   " Brin.",
+   " Dalen.",
+   " Drift.",
+   " Fenn.",
+   " Nomad."
+  ],
+  "answer": " Fenn.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Dalen",
+    "Nomad",
+    "Drift",
+    "Fenn"
+   ],
+   "facts": [
+    "Brin links to Dalen.",
+    "Dalen links to Nomad.",
+    "Nomad links to Drift.",
+    "Drift links to Fenn."
+   ],
+   "intermediates": [
+    "Dalen",
+    "Nomad",
+    "Drift"
+   ],
+   "hop1": "Dalen",
+   "final": "Fenn",
+   "depth": 4,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop4-2",
+  "suite": "multihop",
+  "premises": [
+   "Brin links to Rosa.",
+   "Rosa links to Evara.",
+   "Evara links to Fenn.",
+   "Fenn links to Pell."
+  ],
+  "query": "Brin reaches in four hops",
+  "candidates": [
+   " Brin.",
+   " Evara.",
+   " Fenn.",
+   " Pell.",
+   " Rosa."
+  ],
+  "answer": " Pell.",
+  "metadata": {
+   "entities": [
+    "Brin",
+    "Rosa",
+    "Evara",
+    "Fenn",
+    "Pell"
+   ],
+   "facts": [
+    "Brin links to Rosa.",
+    "Rosa links to Evara.",
+    "Evara links to Fenn.",
+    "Fenn links to Pell."
+   ],
+   "intermediates": [
+    "Rosa",
+    "Evara",
+    "Fenn"
+   ],
+   "hop1": "Rosa",
+   "final": "Pell",
+   "depth": 4,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop4-3",
+  "suite": "multihop",
+  "premises": [
+   "Aster links to Ember.",
+   "Ember links to Drift.",
+   "Drift links to Dalen.",
+   "Dalen links to Corda."
+  ],
+  "query": "Aster reaches in four hops",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Dalen.",
+   " Drift.",
+   " Ember."
+  ],
+  "answer": " Corda.",
+  "metadata": {
+   "entities": [
+    "Aster",
+    "Ember",
+    "Drift",
+    "Dalen",
+    "Corda"
+   ],
+   "facts": [
+    "Aster links to Ember.",
+    "Ember links to Drift.",
+    "Drift links to Dalen.",
+    "Dalen links to Corda."
+   ],
+   "intermediates": [
+    "Ember",
+    "Drift",
+    "Dalen"
+   ],
+   "hop1": "Ember",
+   "final": "Corda",
+   "depth": 4,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop4-4",
+  "suite": "multihop",
+  "premises": [
+   "Ilsa links to Mira.",
+   "Mira links to Hob.",
+   "Hob links to Joren.",
+   "Joren links to Pell."
+  ],
+  "query": "Ilsa reaches in four hops",
+  "candidates": [
+   " Hob.",
+   " Ilsa.",
+   " Joren.",
+   " Mira.",
+   " Pell."
+  ],
+  "answer": " Pell.",
+  "metadata": {
+   "entities": [
+    "Ilsa",
+    "Mira",
+    "Hob",
+    "Joren",
+    "Pell"
+   ],
+   "facts": [
+    "Ilsa links to Mira.",
+    "Mira links to Hob.",
+    "Hob links to Joren.",
+    "Joren links to Pell."
+   ],
+   "intermediates": [
+    "Mira",
+    "Hob",
+    "Joren"
+   ],
+   "hop1": "Mira",
+   "final": "Pell",
+   "depth": 4,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop4-5",
+  "suite": "multihop",
+  "premises": [
+   "Corda links to Evara.",
+   "Evara links to Aster.",
+   "Aster links to Quasar.",
+   "Quasar links to Nomad."
+  ],
+  "query": "Corda reaches in four hops",
+  "candidates": [
+   " Aster.",
+   " Corda.",
+   " Evara.",
+   " Nomad.",
+   " Quasar."
+  ],
+  "answer": " Nomad.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Evara",
+    "Aster",
+    "Quasar",
+    "Nomad"
+   ],
+   "facts": [
+    "Corda links to Evara.",
+    "Evara links to Aster.",
+    "Aster links to Quasar.",
+    "Quasar links to Nomad."
+   ],
+   "intermediates": [
+    "Evara",
+    "Aster",
+    "Quasar"
+   ],
+   "hop1": "Evara",
+   "final": "Nomad",
+   "depth": 4,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop4-6",
+  "suite": "multihop",
+  "premises": [
+   "Fenn links to Corda.",
+   "Corda links to Greta.",
+   "Greta links to Quinn.",
+   "Quinn links to Pell."
+  ],
+  "query": "Fenn reaches in four hops",
+  "candidates": [
+   " Corda.",
+   " Fenn.",
+   " Greta.",
+   " Pell.",
+   " Quinn."
+  ],
+  "answer": " Pell.",
+  "metadata": {
+   "entities": [
+    "Fenn",
+    "Corda",
+    "Greta",
+    "Quinn",
+    "Pell"
+   ],
+   "facts": [
+    "Fenn links to Corda.",
+    "Corda links to Greta.",
+    "Greta links to Quinn.",
+    "Quinn links to Pell."
+   ],
+   "intermediates": [
+    "Corda",
+    "Greta",
+    "Quinn"
+   ],
+   "hop1": "Corda",
+   "final": "Pell",
+   "depth": 4,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop4-7",
+  "suite": "multihop",
+  "premises": [
+   "Corda links to Pixie.",
+   "Pixie links to Brin.",
+   "Brin links to Ember.",
+   "Ember links to Dalen."
+  ],
+  "query": "Corda reaches in four hops",
+  "candidates": [
+   " Brin.",
+   " Corda.",
+   " Dalen.",
+   " Ember.",
+   " Pixie."
+  ],
+  "answer": " Dalen.",
+  "metadata": {
+   "entities": [
+    "Corda",
+    "Pixie",
+    "Brin",
+    "Ember",
+    "Dalen"
+   ],
+   "facts": [
+    "Corda links to Pixie.",
+    "Pixie links to Brin.",
+    "Brin links to Ember.",
+    "Ember links to Dalen."
+   ],
+   "intermediates": [
+    "Pixie",
+    "Brin",
+    "Ember"
+   ],
+   "hop1": "Pixie",
+   "final": "Dalen",
+   "depth": 4,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop4-8",
+  "suite": "multihop",
+  "premises": [
+   "Nils links to Evara.",
+   "Evara links to Rosa.",
+   "Rosa links to Greta.",
+   "Greta links to Hob."
+  ],
+  "query": "Nils reaches in four hops",
+  "candidates": [
+   " Evara.",
+   " Greta.",
+   " Hob.",
+   " Nils.",
+   " Rosa."
+  ],
+  "answer": " Hob.",
+  "metadata": {
+   "entities": [
+    "Nils",
+    "Evara",
+    "Rosa",
+    "Greta",
+    "Hob"
+   ],
+   "facts": [
+    "Nils links to Evara.",
+    "Evara links to Rosa.",
+    "Rosa links to Greta.",
+    "Greta links to Hob."
+   ],
+   "intermediates": [
+    "Evara",
+    "Rosa",
+    "Greta"
+   ],
+   "hop1": "Evara",
+   "final": "Hob",
+   "depth": 4,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop4-9",
+  "suite": "multihop",
+  "premises": [
+   "Quasar links to Nomad.",
+   "Nomad links to Ember.",
+   "Ember links to Corda.",
+   "Corda links to Fenn."
+  ],
+  "query": "Quasar reaches in four hops",
+  "candidates": [
+   " Corda.",
+   " Ember.",
+   " Fenn.",
+   " Nomad.",
+   " Quasar."
+  ],
+  "answer": " Fenn.",
+  "metadata": {
+   "entities": [
+    "Quasar",
+    "Nomad",
+    "Ember",
+    "Corda",
+    "Fenn"
+   ],
+   "facts": [
+    "Quasar links to Nomad.",
+    "Nomad links to Ember.",
+    "Ember links to Corda.",
+    "Corda links to Fenn."
+   ],
+   "intermediates": [
+    "Nomad",
+    "Ember",
+    "Corda"
+   ],
+   "hop1": "Nomad",
+   "final": "Fenn",
+   "depth": 4,
+   "seen": false,
+   "novel_entity": true
+  }
+ },
+ {
+  "id": "hop4-10",
+  "suite": "multihop",
+  "premises": [
+   "Kira links to Hob.",
+   "Hob links to Ludo.",
+   "Ludo links to Ilsa.",
+   "Ilsa links to Greta."
+  ],
+  "query": "Kira reaches in four hops",
+  "candidates": [
+   " Greta.",
+   " Hob.",
+   " Ilsa.",
+   " Kira.",
+   " Ludo."
+  ],
+  "answer": " Greta.",
+  "metadata": {
+   "entities": [
+    "Kira",
+    "Hob",
+    "Ludo",
+    "Ilsa",
+    "Greta"
+   ],
+   "facts": [
+    "Kira links to Hob.",
+    "Hob links to Ludo.",
+    "Ludo links to Ilsa.",
+    "Ilsa links to Greta."
+   ],
+   "intermediates": [
+    "Hob",
+    "Ludo",
+    "Ilsa"
+   ],
+   "hop1": "Hob",
+   "final": "Greta",
+   "depth": 4,
+   "seen": true,
+   "novel_entity": false
+  }
+ },
+ {
+  "id": "hop4-11",
+  "suite": "multihop",
+  "premises": [
+   "Zephyr links to Aster.",
+   "Aster links to Evara.",
+   "Evara links to Dalen.",
+   "Dalen links to Pixie."
+  ],
+  "query": "Zephyr reaches in four hops",
+  "candidates": [
+   " Aster.",
+   " Dalen.",
+   " Evara.",
+   " Pixie.",
+   " Zephyr."
+  ],
+  "answer": " Pixie.",
+  "metadata": {
+   "entities": [
+    "Zephyr",
+    "Aster",
+    "Evara",
+    "Dalen",
+    "Pixie"
+   ],
+   "facts": [
+    "Zephyr links to Aster.",
+    "Aster links to Evara.",
+    "Evara links to Dalen.",
+    "Dalen links to Pixie."
+   ],
+   "intermediates": [
+    "Aster",
+    "Evara",
+    "Dalen"
+   ],
+   "hop1": "Aster",
+   "final": "Pixie",
+   "depth": 4,
+   "seen": false,
+   "novel_entity": true
+  }
+ }
+]
