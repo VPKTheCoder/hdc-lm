@@ -1,0 +1,325 @@
+{
+ "train_n": 192,
+ "config": {
+  "train_seed": 101,
+  "n_train_per_level": 96,
+  "optimizer": "Adam",
+  "lr": 0.05,
+  "steps": 400,
+  "batch": "full"
+ },
+ "base_params": 147458,
+ "ckpt42": {
+  "w42": {
+   "n_module_params": 129,
+   "train_loss_first": 1.9257,
+   "train_loss_last": 0.0003,
+   "train_acc": 1.0,
+   "held": {
+    "L1": 0.3125,
+    "L3": 0.3021
+   },
+   "L8": 0.375,
+   "L9": 0.0417,
+   "distractors": {
+    "k0|seen": 0.5417,
+    "k0|unseen": 0.0833,
+    "k2|seen": 0.4792,
+    "k2|unseen": 0.2708,
+    "k4|seen": 0.2708,
+    "k4|unseen": 0.2917,
+    "k8|seen": 0.3542,
+    "k8|unseen": 0.25
+   },
+   "abl_no_query": {
+    "held_L1": 0.6146,
+    "held_L3": 0.4688,
+    "L8": 0.4583
+   },
+   "abl_rand_query": {
+    "held_L1": 0.1979,
+    "held_L3": 0.3125
+   },
+   "shuffled_query_test": {
+    "held_L3": 0.25
+   }
+  },
+  "w43": {
+   "n_module_params": 129,
+   "train_loss_first": 1.9312,
+   "train_loss_last": 0.0005,
+   "train_acc": 1.0,
+   "held": {
+    "L1": 0.3125,
+    "L3": 0.3021
+   },
+   "L8": 0.375,
+   "L9": 0.0417,
+   "distractors": {
+    "k0|seen": 0.5417,
+    "k0|unseen": 0.0833,
+    "k2|seen": 0.4792,
+    "k2|unseen": 0.2708,
+    "k4|seen": 0.2917,
+    "k4|unseen": 0.2708,
+    "k8|seen": 0.3542,
+    "k8|unseen": 0.25
+   },
+   "abl_no_query": {
+    "held_L1": 0.6042,
+    "held_L3": 0.4688,
+    "L8": 0.4792
+   },
+   "abl_rand_query": {
+    "held_L1": 0.1146,
+    "held_L3": 0.3438
+   },
+   "shuffled_query_test": {
+    "held_L3": 0.2396
+   }
+  },
+  "w44": {
+   "n_module_params": 129,
+   "train_loss_first": 1.9352,
+   "train_loss_last": 0.0003,
+   "train_acc": 1.0,
+   "held": {
+    "L1": 0.3125,
+    "L3": 0.3125
+   },
+   "L8": 0.375,
+   "L9": 0.0625,
+   "distractors": {
+    "k0|seen": 0.5208,
+    "k0|unseen": 0.0833,
+    "k2|seen": 0.4792,
+    "k2|unseen": 0.2708,
+    "k4|seen": 0.2708,
+    "k4|unseen": 0.2708,
+    "k8|seen": 0.3542,
+    "k8|unseen": 0.2292
+   },
+   "abl_no_query": {
+    "held_L1": 0.6042,
+    "held_L3": 0.4792,
+    "L8": 0.4792
+   },
+   "abl_rand_query": {
+    "held_L1": 0.2292,
+    "held_L3": 0.4062
+   },
+   "shuffled_query_test": {
+    "held_L3": 0.2292
+   }
+  }
+ },
+ "ckpt43": {
+  "w42": {
+   "n_module_params": 129,
+   "train_loss_first": 1.7838,
+   "train_loss_last": 0.1175,
+   "train_acc": 0.9688,
+   "held": {
+    "L1": 0.5208,
+    "L3": 0.3438
+   },
+   "L8": 0.4167,
+   "L9": 0.3125,
+   "distractors": {
+    "k0|seen": 0.5625,
+    "k0|unseen": 0.2083,
+    "k2|seen": 0.3125,
+    "k2|unseen": 0.1042,
+    "k4|seen": 0.4375,
+    "k4|unseen": 0.3958,
+    "k8|seen": 0.1458,
+    "k8|unseen": 0.3333
+   },
+   "abl_no_query": {
+    "held_L1": 0.6458,
+    "held_L3": 0.4792,
+    "L8": 0.5208
+   },
+   "abl_rand_query": {
+    "held_L1": 0.2812,
+    "held_L3": 0.1979
+   },
+   "shuffled_query_test": {
+    "held_L3": 0.375
+   }
+  },
+  "w43": {
+   "n_module_params": 129,
+   "train_loss_first": 1.7834,
+   "train_loss_last": 0.4963,
+   "train_acc": 0.8646,
+   "held": {
+    "L1": 0.4896,
+    "L3": 0.3333
+   },
+   "L8": 0.4167,
+   "L9": 0.3125,
+   "distractors": {
+    "k0|seen": 0.5625,
+    "k0|unseen": 0.2292,
+    "k2|seen": 0.2917,
+    "k2|unseen": 0.125,
+    "k4|seen": 0.4375,
+    "k4|unseen": 0.4167,
+    "k8|seen": 0.125,
+    "k8|unseen": 0.3333
+   },
+   "abl_no_query": {
+    "held_L1": 0.6042,
+    "held_L3": 0.4479,
+    "L8": 0.5
+   },
+   "abl_rand_query": {
+    "held_L1": 0.0938,
+    "held_L3": 0.2396
+   },
+   "shuffled_query_test": {
+    "held_L3": 0.375
+   }
+  },
+  "w44": {
+   "n_module_params": 129,
+   "train_loss_first": 1.7848,
+   "train_loss_last": 0.0754,
+   "train_acc": 0.9896,
+   "held": {
+    "L1": 0.5,
+    "L3": 0.3229
+   },
+   "L8": 0.4167,
+   "L9": 0.2917,
+   "distractors": {
+    "k0|seen": 0.5417,
+    "k0|unseen": 0.2292,
+    "k2|seen": 0.3125,
+    "k2|unseen": 0.1042,
+    "k4|seen": 0.4375,
+    "k4|unseen": 0.3958,
+    "k8|seen": 0.125,
+    "k8|unseen": 0.3125
+   },
+   "abl_no_query": {
+    "held_L1": 0.6458,
+    "held_L3": 0.4896,
+    "L8": 0.5208
+   },
+   "abl_rand_query": {
+    "held_L1": 0.1875,
+    "held_L3": 0.3125
+   },
+   "shuffled_query_test": {
+    "held_L3": 0.3646
+   }
+  }
+ },
+ "ckpt44": {
+  "w42": {
+   "n_module_params": 129,
+   "train_loss_first": 1.5412,
+   "train_loss_last": 0.1227,
+   "train_acc": 0.9688,
+   "held": {
+    "L1": 0.3854,
+    "L3": 0.4167
+   },
+   "L8": 0.4792,
+   "L9": 0.3333,
+   "distractors": {
+    "k0|seen": 0.5,
+    "k0|unseen": 0.25,
+    "k2|seen": 0.25,
+    "k2|unseen": 0.0208,
+    "k4|seen": 0.1458,
+    "k4|unseen": 0.1042,
+    "k8|seen": 0.1458,
+    "k8|unseen": 0.0833
+   },
+   "abl_no_query": {
+    "held_L1": 0.6354,
+    "held_L3": 0.4375,
+    "L8": 0.4167
+   },
+   "abl_rand_query": {
+    "held_L1": 0.1875,
+    "held_L3": 0.3854
+   },
+   "shuffled_query_test": {
+    "held_L3": 0.3958
+   }
+  },
+  "w43": {
+   "n_module_params": 129,
+   "train_loss_first": 1.5359,
+   "train_loss_last": 0.2158,
+   "train_acc": 0.9479,
+   "held": {
+    "L1": 0.4062,
+    "L3": 0.4271
+   },
+   "L8": 0.4583,
+   "L9": 0.2917,
+   "distractors": {
+    "k0|seen": 0.5417,
+    "k0|unseen": 0.25,
+    "k2|seen": 0.2292,
+    "k2|unseen": 0.0208,
+    "k4|seen": 0.1042,
+    "k4|unseen": 0.1458,
+    "k8|seen": 0.1667,
+    "k8|unseen": 0.0833
+   },
+   "abl_no_query": {
+    "held_L1": 0.6354,
+    "held_L3": 0.4375,
+    "L8": 0.4167
+   },
+   "abl_rand_query": {
+    "held_L1": 0.2083,
+    "held_L3": 0.3646
+   },
+   "shuffled_query_test": {
+    "held_L3": 0.3958
+   }
+  },
+  "w44": {
+   "n_module_params": 129,
+   "train_loss_first": 1.5372,
+   "train_loss_last": 0.2131,
+   "train_acc": 0.9271,
+   "held": {
+    "L1": 0.375,
+    "L3": 0.4375
+   },
+   "L8": 0.4583,
+   "L9": 0.2917,
+   "distractors": {
+    "k0|seen": 0.5417,
+    "k0|unseen": 0.3125,
+    "k2|seen": 0.2083,
+    "k2|unseen": 0.0208,
+    "k4|seen": 0.1458,
+    "k4|unseen": 0.1458,
+    "k8|seen": 0.1667,
+    "k8|unseen": 0.0833
+   },
+   "abl_no_query": {
+    "held_L1": 0.6354,
+    "held_L3": 0.4479,
+    "L8": 0.4167
+   },
+   "abl_rand_query": {
+    "held_L1": 0.2604,
+    "held_L3": 0.3542
+   },
+   "shuffled_query_test": {
+    "held_L3": 0.4479
+   }
+  }
+ },
+ "wall_seconds": 1021.3
+}

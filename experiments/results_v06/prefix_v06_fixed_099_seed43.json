@@ -1,0 +1,1159 @@
+{
+ "variant": "fixed_099",
+ "seed": 43,
+ "kind": "PREFIX-EXPLORATORY",
+ "agg": {
+  "L1_retrieval|seen": {
+   "direct_raw@block0.trace@prefix": {
+    "acc": 0.2917,
+    "n": 48,
+    "n_correct": 14
+   },
+   "direct_step@block0.trace@prefix": {
+    "acc": 0.3125,
+    "n": 48,
+    "n_correct": 15
+   },
+   "resonance_raw@block0.trace@prefix": {
+    "acc": 0.2708,
+    "n": 48,
+    "n_correct": 13
+   },
+   "resonance_step@block0.trace@prefix": {
+    "acc": 0.3333,
+    "n": 48,
+    "n_correct": 16
+   },
+   "unbind_raw@block0.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "unbind_step@block0.trace@prefix": {
+    "acc": 0.375,
+    "n": 48,
+    "n_correct": 18
+   },
+   "chain_step@block0.trace@prefix": {
+    "acc": 0.3125,
+    "n": 48,
+    "n_correct": 15
+   },
+   "direct_raw@block1.trace@prefix": {
+    "acc": 0.2083,
+    "n": 48,
+    "n_correct": 10
+   },
+   "direct_step@block1.trace@prefix": {
+    "acc": 0.3125,
+    "n": 48,
+    "n_correct": 15
+   },
+   "resonance_raw@block1.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "resonance_step@block1.trace@prefix": {
+    "acc": 0.3125,
+    "n": 48,
+    "n_correct": 15
+   },
+   "unbind_raw@block1.trace@prefix": {
+    "acc": 0.25,
+    "n": 48,
+    "n_correct": 12
+   },
+   "unbind_step@block1.trace@prefix": {
+    "acc": 0.3125,
+    "n": 48,
+    "n_correct": 15
+   },
+   "chain_step@block1.trace@prefix": {
+    "acc": 0.3125,
+    "n": 48,
+    "n_correct": 15
+   }
+  },
+  "L2_binding|seen": {
+   "direct_raw@block0.trace@prefix": {
+    "acc": 0.3333,
+    "n": 48,
+    "n_correct": 16
+   },
+   "direct_step@block0.trace@prefix": {
+    "acc": 0.3333,
+    "n": 48,
+    "n_correct": 16
+   },
+   "resonance_raw@block0.trace@prefix": {
+    "acc": 0.3333,
+    "n": 48,
+    "n_correct": 16
+   },
+   "resonance_step@block0.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "unbind_raw@block0.trace@prefix": {
+    "acc": 0.375,
+    "n": 48,
+    "n_correct": 18
+   },
+   "unbind_step@block0.trace@prefix": {
+    "acc": 0.3542,
+    "n": 48,
+    "n_correct": 17
+   },
+   "chain_step@block0.trace@prefix": {
+    "acc": 0.3333,
+    "n": 48,
+    "n_correct": 16
+   },
+   "direct_raw@block1.trace@prefix": {
+    "acc": 0.25,
+    "n": 48,
+    "n_correct": 12
+   },
+   "direct_step@block1.trace@prefix": {
+    "acc": 0.25,
+    "n": 48,
+    "n_correct": 12
+   },
+   "resonance_raw@block1.trace@prefix": {
+    "acc": 0.2083,
+    "n": 48,
+    "n_correct": 10
+   },
+   "resonance_step@block1.trace@prefix": {
+    "acc": 0.25,
+    "n": 48,
+    "n_correct": 12
+   },
+   "unbind_raw@block1.trace@prefix": {
+    "acc": 0.3542,
+    "n": 48,
+    "n_correct": 17
+   },
+   "unbind_step@block1.trace@prefix": {
+    "acc": 0.1875,
+    "n": 48,
+    "n_correct": 9
+   },
+   "chain_step@block1.trace@prefix": {
+    "acc": 0.25,
+    "n": 48,
+    "n_correct": 12
+   }
+  },
+  "L3_swap|seen": {
+   "direct_raw@block0.trace@prefix": {
+    "acc": 0.5208,
+    "n": 48,
+    "n_correct": 25
+   },
+   "direct_step@block0.trace@prefix": {
+    "acc": 0.4167,
+    "n": 48,
+    "n_correct": 20
+   },
+   "resonance_raw@block0.trace@prefix": {
+    "acc": 0.5,
+    "n": 48,
+    "n_correct": 24
+   },
+   "resonance_step@block0.trace@prefix": {
+    "acc": 0.3958,
+    "n": 48,
+    "n_correct": 19
+   },
+   "unbind_raw@block0.trace@prefix": {
+    "acc": 0.2917,
+    "n": 48,
+    "n_correct": 14
+   },
+   "unbind_step@block0.trace@prefix": {
+    "acc": 0.2708,
+    "n": 48,
+    "n_correct": 13
+   },
+   "chain_step@block0.trace@prefix": {
+    "acc": 0.4167,
+    "n": 48,
+    "n_correct": 20
+   },
+   "direct_raw@block1.trace@prefix": {
+    "acc": 0.4583,
+    "n": 48,
+    "n_correct": 22
+   },
+   "direct_step@block1.trace@prefix": {
+    "acc": 0.4792,
+    "n": 48,
+    "n_correct": 23
+   },
+   "resonance_raw@block1.trace@prefix": {
+    "acc": 0.4375,
+    "n": 48,
+    "n_correct": 21
+   },
+   "resonance_step@block1.trace@prefix": {
+    "acc": 0.4167,
+    "n": 48,
+    "n_correct": 20
+   },
+   "unbind_raw@block1.trace@prefix": {
+    "acc": 0.5,
+    "n": 48,
+    "n_correct": 24
+   },
+   "unbind_step@block1.trace@prefix": {
+    "acc": 0.3958,
+    "n": 48,
+    "n_correct": 19
+   },
+   "chain_step@block1.trace@prefix": {
+    "acc": 0.4792,
+    "n": 48,
+    "n_correct": 23
+   }
+  },
+  "L4_two_hop|seen": {
+   "direct_raw@block0.trace@prefix": {
+    "acc": 0.3125,
+    "n": 48,
+    "n_correct": 15
+   },
+   "direct_step@block0.trace@prefix": {
+    "acc": 0.125,
+    "n": 48,
+    "n_correct": 6
+   },
+   "resonance_raw@block0.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "resonance_step@block0.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "unbind_raw@block0.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "unbind_step@block0.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "chain_step@block0.trace@prefix": {
+    "acc": 0.2083,
+    "n": 48,
+    "n_correct": 10
+   },
+   "direct_raw@block1.trace@prefix": {
+    "acc": 0.1458,
+    "n": 48,
+    "n_correct": 7
+   },
+   "direct_step@block1.trace@prefix": {
+    "acc": 0.375,
+    "n": 48,
+    "n_correct": 18
+   },
+   "resonance_raw@block1.trace@prefix": {
+    "acc": 0.4375,
+    "n": 48,
+    "n_correct": 21
+   },
+   "resonance_step@block1.trace@prefix": {
+    "acc": 0.4375,
+    "n": 48,
+    "n_correct": 21
+   },
+   "unbind_raw@block1.trace@prefix": {
+    "acc": 0.4375,
+    "n": 48,
+    "n_correct": 21
+   },
+   "unbind_step@block1.trace@prefix": {
+    "acc": 0.4375,
+    "n": 48,
+    "n_correct": 21
+   },
+   "chain_step@block1.trace@prefix": {
+    "acc": 0.125,
+    "n": 48,
+    "n_correct": 6
+   }
+  },
+  "L5_three_hop|seen": {
+   "direct_raw@block0.trace@prefix": {
+    "acc": 0.2083,
+    "n": 48,
+    "n_correct": 10
+   },
+   "direct_step@block0.trace@prefix": {
+    "acc": 0.125,
+    "n": 48,
+    "n_correct": 6
+   },
+   "resonance_raw@block0.trace@prefix": {
+    "acc": 0.1875,
+    "n": 48,
+    "n_correct": 9
+   },
+   "resonance_step@block0.trace@prefix": {
+    "acc": 0.1875,
+    "n": 48,
+    "n_correct": 9
+   },
+   "unbind_raw@block0.trace@prefix": {
+    "acc": 0.1875,
+    "n": 48,
+    "n_correct": 9
+   },
+   "unbind_step@block0.trace@prefix": {
+    "acc": 0.1875,
+    "n": 48,
+    "n_correct": 9
+   },
+   "chain_step@block0.trace@prefix": {
+    "acc": 0.1042,
+    "n": 48,
+    "n_correct": 5
+   },
+   "direct_raw@block1.trace@prefix": {
+    "acc": 0.125,
+    "n": 48,
+    "n_correct": 6
+   },
+   "direct_step@block1.trace@prefix": {
+    "acc": 0.2708,
+    "n": 48,
+    "n_correct": 13
+   },
+   "resonance_raw@block1.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "resonance_step@block1.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "unbind_raw@block1.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "unbind_step@block1.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "chain_step@block1.trace@prefix": {
+    "acc": 0.0417,
+    "n": 48,
+    "n_correct": 2
+   }
+  },
+  "L6_distractors|seen": {
+   "direct_raw@block0.trace@prefix": {
+    "acc": 0.125,
+    "n": 96,
+    "n_correct": 12
+   },
+   "direct_step@block0.trace@prefix": {
+    "acc": 0.1042,
+    "n": 96,
+    "n_correct": 10
+   },
+   "resonance_raw@block0.trace@prefix": {
+    "acc": 0.0833,
+    "n": 96,
+    "n_correct": 8
+   },
+   "resonance_step@block0.trace@prefix": {
+    "acc": 0.0833,
+    "n": 96,
+    "n_correct": 8
+   },
+   "unbind_raw@block0.trace@prefix": {
+    "acc": 0.0833,
+    "n": 96,
+    "n_correct": 8
+   },
+   "unbind_step@block0.trace@prefix": {
+    "acc": 0.0833,
+    "n": 96,
+    "n_correct": 8
+   },
+   "chain_step@block0.trace@prefix": {
+    "acc": 0.1146,
+    "n": 96,
+    "n_correct": 11
+   },
+   "direct_raw@block1.trace@prefix": {
+    "acc": 0.1979,
+    "n": 96,
+    "n_correct": 19
+   },
+   "direct_step@block1.trace@prefix": {
+    "acc": 0.3333,
+    "n": 96,
+    "n_correct": 32
+   },
+   "resonance_raw@block1.trace@prefix": {
+    "acc": 0.4375,
+    "n": 96,
+    "n_correct": 42
+   },
+   "resonance_step@block1.trace@prefix": {
+    "acc": 0.4375,
+    "n": 96,
+    "n_correct": 42
+   },
+   "unbind_raw@block1.trace@prefix": {
+    "acc": 0.4375,
+    "n": 96,
+    "n_correct": 42
+   },
+   "unbind_step@block1.trace@prefix": {
+    "acc": 0.4375,
+    "n": 96,
+    "n_correct": 42
+   },
+   "chain_step@block1.trace@prefix": {
+    "acc": 0.1042,
+    "n": 96,
+    "n_correct": 10
+   }
+  },
+  "L7_contrast|seen": {
+   "direct_raw@block0.trace@prefix": {
+    "acc": 0.3542,
+    "n": 48,
+    "n_correct": 17
+   },
+   "direct_step@block0.trace@prefix": {
+    "acc": 0.125,
+    "n": 48,
+    "n_correct": 6
+   },
+   "resonance_raw@block0.trace@prefix": {
+    "acc": 0.4583,
+    "n": 48,
+    "n_correct": 22
+   },
+   "resonance_step@block0.trace@prefix": {
+    "acc": 0.4583,
+    "n": 48,
+    "n_correct": 22
+   },
+   "unbind_raw@block0.trace@prefix": {
+    "acc": 0.4583,
+    "n": 48,
+    "n_correct": 22
+   },
+   "unbind_step@block0.trace@prefix": {
+    "acc": 0.4583,
+    "n": 48,
+    "n_correct": 22
+   },
+   "chain_step@block0.trace@prefix": {
+    "acc": 0.125,
+    "n": 48,
+    "n_correct": 6
+   },
+   "direct_raw@block1.trace@prefix": {
+    "acc": 0.2917,
+    "n": 48,
+    "n_correct": 14
+   },
+   "direct_step@block1.trace@prefix": {
+    "acc": 0.2083,
+    "n": 48,
+    "n_correct": 10
+   },
+   "resonance_raw@block1.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "resonance_step@block1.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "unbind_raw@block1.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "unbind_step@block1.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "chain_step@block1.trace@prefix": {
+    "acc": 0.2083,
+    "n": 48,
+    "n_correct": 10
+   }
+  },
+  "L1_retrieval|unseen": {
+   "direct_raw@block0.trace@prefix": {
+    "acc": 0.2917,
+    "n": 48,
+    "n_correct": 14
+   },
+   "direct_step@block0.trace@prefix": {
+    "acc": 0.3125,
+    "n": 48,
+    "n_correct": 15
+   },
+   "resonance_raw@block0.trace@prefix": {
+    "acc": 0.2708,
+    "n": 48,
+    "n_correct": 13
+   },
+   "resonance_step@block0.trace@prefix": {
+    "acc": 0.3125,
+    "n": 48,
+    "n_correct": 15
+   },
+   "unbind_raw@block0.trace@prefix": {
+    "acc": 0.2708,
+    "n": 48,
+    "n_correct": 13
+   },
+   "unbind_step@block0.trace@prefix": {
+    "acc": 0.1875,
+    "n": 48,
+    "n_correct": 9
+   },
+   "chain_step@block0.trace@prefix": {
+    "acc": 0.3125,
+    "n": 48,
+    "n_correct": 15
+   },
+   "direct_raw@block1.trace@prefix": {
+    "acc": 0.1667,
+    "n": 48,
+    "n_correct": 8
+   },
+   "direct_step@block1.trace@prefix": {
+    "acc": 0.375,
+    "n": 48,
+    "n_correct": 18
+   },
+   "resonance_raw@block1.trace@prefix": {
+    "acc": 0.2083,
+    "n": 48,
+    "n_correct": 10
+   },
+   "resonance_step@block1.trace@prefix": {
+    "acc": 0.375,
+    "n": 48,
+    "n_correct": 18
+   },
+   "unbind_raw@block1.trace@prefix": {
+    "acc": 0.1875,
+    "n": 48,
+    "n_correct": 9
+   },
+   "unbind_step@block1.trace@prefix": {
+    "acc": 0.3125,
+    "n": 48,
+    "n_correct": 15
+   },
+   "chain_step@block1.trace@prefix": {
+    "acc": 0.375,
+    "n": 48,
+    "n_correct": 18
+   }
+  },
+  "L2_binding|unseen": {
+   "direct_raw@block0.trace@prefix": {
+    "acc": 0.0833,
+    "n": 48,
+    "n_correct": 4
+   },
+   "direct_step@block0.trace@prefix": {
+    "acc": 0.0833,
+    "n": 48,
+    "n_correct": 4
+   },
+   "resonance_raw@block0.trace@prefix": {
+    "acc": 0.3125,
+    "n": 48,
+    "n_correct": 15
+   },
+   "resonance_step@block0.trace@prefix": {
+    "acc": 0.4167,
+    "n": 48,
+    "n_correct": 20
+   },
+   "unbind_raw@block0.trace@prefix": {
+    "acc": 0.3333,
+    "n": 48,
+    "n_correct": 16
+   },
+   "unbind_step@block0.trace@prefix": {
+    "acc": 0.2917,
+    "n": 48,
+    "n_correct": 14
+   },
+   "chain_step@block0.trace@prefix": {
+    "acc": 0.0833,
+    "n": 48,
+    "n_correct": 4
+   },
+   "direct_raw@block1.trace@prefix": {
+    "acc": 0.3958,
+    "n": 48,
+    "n_correct": 19
+   },
+   "direct_step@block1.trace@prefix": {
+    "acc": 0.3958,
+    "n": 48,
+    "n_correct": 19
+   },
+   "resonance_raw@block1.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "resonance_step@block1.trace@prefix": {
+    "acc": 0.25,
+    "n": 48,
+    "n_correct": 12
+   },
+   "unbind_raw@block1.trace@prefix": {
+    "acc": 0.2083,
+    "n": 48,
+    "n_correct": 10
+   },
+   "unbind_step@block1.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "chain_step@block1.trace@prefix": {
+    "acc": 0.3958,
+    "n": 48,
+    "n_correct": 19
+   }
+  },
+  "L3_swap|unseen": {
+   "direct_raw@block0.trace@prefix": {
+    "acc": 0.4375,
+    "n": 48,
+    "n_correct": 21
+   },
+   "direct_step@block0.trace@prefix": {
+    "acc": 0.375,
+    "n": 48,
+    "n_correct": 18
+   },
+   "resonance_raw@block0.trace@prefix": {
+    "acc": 0.4375,
+    "n": 48,
+    "n_correct": 21
+   },
+   "resonance_step@block0.trace@prefix": {
+    "acc": 0.375,
+    "n": 48,
+    "n_correct": 18
+   },
+   "unbind_raw@block0.trace@prefix": {
+    "acc": 0.125,
+    "n": 48,
+    "n_correct": 6
+   },
+   "unbind_step@block0.trace@prefix": {
+    "acc": 0.125,
+    "n": 48,
+    "n_correct": 6
+   },
+   "chain_step@block0.trace@prefix": {
+    "acc": 0.375,
+    "n": 48,
+    "n_correct": 18
+   },
+   "direct_raw@block1.trace@prefix": {
+    "acc": 0.3958,
+    "n": 48,
+    "n_correct": 19
+   },
+   "direct_step@block1.trace@prefix": {
+    "acc": 0.3958,
+    "n": 48,
+    "n_correct": 19
+   },
+   "resonance_raw@block1.trace@prefix": {
+    "acc": 0.3958,
+    "n": 48,
+    "n_correct": 19
+   },
+   "resonance_step@block1.trace@prefix": {
+    "acc": 0.3958,
+    "n": 48,
+    "n_correct": 19
+   },
+   "unbind_raw@block1.trace@prefix": {
+    "acc": 0.4583,
+    "n": 48,
+    "n_correct": 22
+   },
+   "unbind_step@block1.trace@prefix": {
+    "acc": 0.5417,
+    "n": 48,
+    "n_correct": 26
+   },
+   "chain_step@block1.trace@prefix": {
+    "acc": 0.3958,
+    "n": 48,
+    "n_correct": 19
+   }
+  },
+  "L4_two_hop|unseen": {
+   "direct_raw@block0.trace@prefix": {
+    "acc": 0.3542,
+    "n": 48,
+    "n_correct": 17
+   },
+   "direct_step@block0.trace@prefix": {
+    "acc": 0.1875,
+    "n": 48,
+    "n_correct": 9
+   },
+   "resonance_raw@block0.trace@prefix": {
+    "acc": 0.25,
+    "n": 48,
+    "n_correct": 12
+   },
+   "resonance_step@block0.trace@prefix": {
+    "acc": 0.25,
+    "n": 48,
+    "n_correct": 12
+   },
+   "unbind_raw@block0.trace@prefix": {
+    "acc": 0.25,
+    "n": 48,
+    "n_correct": 12
+   },
+   "unbind_step@block0.trace@prefix": {
+    "acc": 0.25,
+    "n": 48,
+    "n_correct": 12
+   },
+   "chain_step@block0.trace@prefix": {
+    "acc": 0.1875,
+    "n": 48,
+    "n_correct": 9
+   },
+   "direct_raw@block1.trace@prefix": {
+    "acc": 0.2708,
+    "n": 48,
+    "n_correct": 13
+   },
+   "direct_step@block1.trace@prefix": {
+    "acc": 0.4167,
+    "n": 48,
+    "n_correct": 20
+   },
+   "resonance_raw@block1.trace@prefix": {
+    "acc": 0.4583,
+    "n": 48,
+    "n_correct": 22
+   },
+   "resonance_step@block1.trace@prefix": {
+    "acc": 0.4583,
+    "n": 48,
+    "n_correct": 22
+   },
+   "unbind_raw@block1.trace@prefix": {
+    "acc": 0.4583,
+    "n": 48,
+    "n_correct": 22
+   },
+   "unbind_step@block1.trace@prefix": {
+    "acc": 0.4583,
+    "n": 48,
+    "n_correct": 22
+   },
+   "chain_step@block1.trace@prefix": {
+    "acc": 0.125,
+    "n": 48,
+    "n_correct": 6
+   }
+  },
+  "L5_three_hop|unseen": {
+   "direct_raw@block0.trace@prefix": {
+    "acc": 0.25,
+    "n": 48,
+    "n_correct": 12
+   },
+   "direct_step@block0.trace@prefix": {
+    "acc": 0.1458,
+    "n": 48,
+    "n_correct": 7
+   },
+   "resonance_raw@block0.trace@prefix": {
+    "acc": 0.3542,
+    "n": 48,
+    "n_correct": 17
+   },
+   "resonance_step@block0.trace@prefix": {
+    "acc": 0.3542,
+    "n": 48,
+    "n_correct": 17
+   },
+   "unbind_raw@block0.trace@prefix": {
+    "acc": 0.3542,
+    "n": 48,
+    "n_correct": 17
+   },
+   "unbind_step@block0.trace@prefix": {
+    "acc": 0.3542,
+    "n": 48,
+    "n_correct": 17
+   },
+   "chain_step@block0.trace@prefix": {
+    "acc": 0.0833,
+    "n": 48,
+    "n_correct": 4
+   },
+   "direct_raw@block1.trace@prefix": {
+    "acc": 0.1667,
+    "n": 48,
+    "n_correct": 8
+   },
+   "direct_step@block1.trace@prefix": {
+    "acc": 0.1875,
+    "n": 48,
+    "n_correct": 9
+   },
+   "resonance_raw@block1.trace@prefix": {
+    "acc": 0.25,
+    "n": 48,
+    "n_correct": 12
+   },
+   "resonance_step@block1.trace@prefix": {
+    "acc": 0.25,
+    "n": 48,
+    "n_correct": 12
+   },
+   "unbind_raw@block1.trace@prefix": {
+    "acc": 0.25,
+    "n": 48,
+    "n_correct": 12
+   },
+   "unbind_step@block1.trace@prefix": {
+    "acc": 0.25,
+    "n": 48,
+    "n_correct": 12
+   },
+   "chain_step@block1.trace@prefix": {
+    "acc": 0.1042,
+    "n": 48,
+    "n_correct": 5
+   }
+  },
+  "L6_distractors|unseen": {
+   "direct_raw@block0.trace@prefix": {
+    "acc": 0.0729,
+    "n": 96,
+    "n_correct": 7
+   },
+   "direct_step@block0.trace@prefix": {
+    "acc": 0.1562,
+    "n": 96,
+    "n_correct": 15
+   },
+   "resonance_raw@block0.trace@prefix": {
+    "acc": 0.1771,
+    "n": 96,
+    "n_correct": 17
+   },
+   "resonance_step@block0.trace@prefix": {
+    "acc": 0.1771,
+    "n": 96,
+    "n_correct": 17
+   },
+   "unbind_raw@block0.trace@prefix": {
+    "acc": 0.1771,
+    "n": 96,
+    "n_correct": 17
+   },
+   "unbind_step@block0.trace@prefix": {
+    "acc": 0.1771,
+    "n": 96,
+    "n_correct": 17
+   },
+   "chain_step@block0.trace@prefix": {
+    "acc": 0.1042,
+    "n": 96,
+    "n_correct": 10
+   },
+   "direct_raw@block1.trace@prefix": {
+    "acc": 0.2188,
+    "n": 96,
+    "n_correct": 21
+   },
+   "direct_step@block1.trace@prefix": {
+    "acc": 0.3021,
+    "n": 96,
+    "n_correct": 29
+   },
+   "resonance_raw@block1.trace@prefix": {
+    "acc": 0.3229,
+    "n": 96,
+    "n_correct": 31
+   },
+   "resonance_step@block1.trace@prefix": {
+    "acc": 0.3229,
+    "n": 96,
+    "n_correct": 31
+   },
+   "unbind_raw@block1.trace@prefix": {
+    "acc": 0.3229,
+    "n": 96,
+    "n_correct": 31
+   },
+   "unbind_step@block1.trace@prefix": {
+    "acc": 0.3229,
+    "n": 96,
+    "n_correct": 31
+   },
+   "chain_step@block1.trace@prefix": {
+    "acc": 0.1146,
+    "n": 96,
+    "n_correct": 11
+   }
+  },
+  "L7_contrast|unseen": {
+   "direct_raw@block0.trace@prefix": {
+    "acc": 0.4375,
+    "n": 48,
+    "n_correct": 21
+   },
+   "direct_step@block0.trace@prefix": {
+    "acc": 0.125,
+    "n": 48,
+    "n_correct": 6
+   },
+   "resonance_raw@block0.trace@prefix": {
+    "acc": 0.2083,
+    "n": 48,
+    "n_correct": 10
+   },
+   "resonance_step@block0.trace@prefix": {
+    "acc": 0.2083,
+    "n": 48,
+    "n_correct": 10
+   },
+   "unbind_raw@block0.trace@prefix": {
+    "acc": 0.2083,
+    "n": 48,
+    "n_correct": 10
+   },
+   "unbind_step@block0.trace@prefix": {
+    "acc": 0.2083,
+    "n": 48,
+    "n_correct": 10
+   },
+   "chain_step@block0.trace@prefix": {
+    "acc": 0.125,
+    "n": 48,
+    "n_correct": 6
+   },
+   "direct_raw@block1.trace@prefix": {
+    "acc": 0.1042,
+    "n": 48,
+    "n_correct": 5
+   },
+   "direct_step@block1.trace@prefix": {
+    "acc": 0.3333,
+    "n": 48,
+    "n_correct": 16
+   },
+   "resonance_raw@block1.trace@prefix": {
+    "acc": 0.0625,
+    "n": 48,
+    "n_correct": 3
+   },
+   "resonance_step@block1.trace@prefix": {
+    "acc": 0.0625,
+    "n": 48,
+    "n_correct": 3
+   },
+   "unbind_raw@block1.trace@prefix": {
+    "acc": 0.0625,
+    "n": 48,
+    "n_correct": 3
+   },
+   "unbind_step@block1.trace@prefix": {
+    "acc": 0.0625,
+    "n": 48,
+    "n_correct": 3
+   },
+   "chain_step@block1.trace@prefix": {
+    "acc": 0.3333,
+    "n": 48,
+    "n_correct": 16
+   }
+  },
+  "L8_reassign|mixed": {
+   "direct_raw@block0.trace@prefix": {
+    "acc": 0.3125,
+    "n": 48,
+    "n_correct": 15
+   },
+   "direct_step@block0.trace@prefix": {
+    "acc": 0.3125,
+    "n": 48,
+    "n_correct": 15
+   },
+   "resonance_raw@block0.trace@prefix": {
+    "acc": 0.3125,
+    "n": 48,
+    "n_correct": 15
+   },
+   "resonance_step@block0.trace@prefix": {
+    "acc": 0.3125,
+    "n": 48,
+    "n_correct": 15
+   },
+   "unbind_raw@block0.trace@prefix": {
+    "acc": 0.375,
+    "n": 48,
+    "n_correct": 18
+   },
+   "unbind_step@block0.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "chain_step@block0.trace@prefix": {
+    "acc": 0.3125,
+    "n": 48,
+    "n_correct": 15
+   },
+   "direct_raw@block1.trace@prefix": {
+    "acc": 0.5208,
+    "n": 48,
+    "n_correct": 25
+   },
+   "direct_step@block1.trace@prefix": {
+    "acc": 0.5208,
+    "n": 48,
+    "n_correct": 25
+   },
+   "resonance_raw@block1.trace@prefix": {
+    "acc": 0.5208,
+    "n": 48,
+    "n_correct": 25
+   },
+   "resonance_step@block1.trace@prefix": {
+    "acc": 0.5417,
+    "n": 48,
+    "n_correct": 26
+   },
+   "unbind_raw@block1.trace@prefix": {
+    "acc": 0.4792,
+    "n": 48,
+    "n_correct": 23
+   },
+   "unbind_step@block1.trace@prefix": {
+    "acc": 0.5833,
+    "n": 48,
+    "n_correct": 28
+   },
+   "chain_step@block1.trace@prefix": {
+    "acc": 0.5208,
+    "n": 48,
+    "n_correct": 25
+   }
+  },
+  "L9_generalization|unseen": {
+   "direct_raw@block0.trace@prefix": {
+    "acc": 0.1458,
+    "n": 48,
+    "n_correct": 7
+   },
+   "direct_step@block0.trace@prefix": {
+    "acc": 0.375,
+    "n": 48,
+    "n_correct": 18
+   },
+   "resonance_raw@block0.trace@prefix": {
+    "acc": 0.125,
+    "n": 48,
+    "n_correct": 6
+   },
+   "resonance_step@block0.trace@prefix": {
+    "acc": 0.375,
+    "n": 48,
+    "n_correct": 18
+   },
+   "unbind_raw@block0.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "unbind_step@block0.trace@prefix": {
+    "acc": 0.2292,
+    "n": 48,
+    "n_correct": 11
+   },
+   "chain_step@block0.trace@prefix": {
+    "acc": 0.375,
+    "n": 48,
+    "n_correct": 18
+   },
+   "direct_raw@block1.trace@prefix": {
+    "acc": 0.6458,
+    "n": 48,
+    "n_correct": 31
+   },
+   "direct_step@block1.trace@prefix": {
+    "acc": 0.4792,
+    "n": 48,
+    "n_correct": 23
+   },
+   "resonance_raw@block1.trace@prefix": {
+    "acc": 0.6667,
+    "n": 48,
+    "n_correct": 32
+   },
+   "resonance_step@block1.trace@prefix": {
+    "acc": 0.4583,
+    "n": 48,
+    "n_correct": 22
+   },
+   "unbind_raw@block1.trace@prefix": {
+    "acc": 0.4375,
+    "n": 48,
+    "n_correct": 21
+   },
+   "unbind_step@block1.trace@prefix": {
+    "acc": 0.3542,
+    "n": 48,
+    "n_correct": 17
+   },
+   "chain_step@block1.trace@prefix": {
+    "acc": 0.4792,
+    "n": 48,
+    "n_correct": 23
+   }
+  }
+ }
+}
