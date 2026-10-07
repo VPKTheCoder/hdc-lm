@@ -1,0 +1,29 @@
+{
+ "experiment": "v04_context_path",
+ "architecture": "hdc",
+ "ablation": "context_path",
+ "seed": 43,
+ "parameters": 147460,
+ "trainable_parameters": 147460,
+ "training_tokens": 819200,
+ "training_time": 174.7,
+ "tokens_per_second": 4688.0,
+ "validation_loss": 0.7235,
+ "perplexity": 2.06,
+ "accuracy": 0.1890625,
+ "seen_accuracy": 0.14166666666666666,
+ "unseen_accuracy": 0.2175,
+ "one_hop_accuracy": 0.20040899795501022,
+ "two_hop_accuracy": 0.1,
+ "three_hop_accuracy": 0.17307692307692307,
+ "four_hop_accuracy": 0.1836734693877551,
+ "peak_memory": "n/a",
+ "device": "cpu",
+ "by_task": {
+  "compositional": 0.15833333333333333,
+  "generalization": 0.175,
+  "multihop": 0.1625,
+  "relational": 0.11666666666666667,
+  "sequence": 0.425
+ }
+}

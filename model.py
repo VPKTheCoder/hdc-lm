@@ -28,6 +28,9 @@ import torch.nn.functional as F
 from hdc import bind, permute_by_position
 
 #: All supported ablation flags and their defaults (all off = full HDC v0).
+#: v0.4 memory-horizon flags (all default off, so the default path is
+#: byte-identical to v0.2/v0.3): ``constrained_decay``, ``adaptive_decay``,
+#: ``context_path``. See HDCBlock for semantics.
 ABLATION_DEFAULTS = {
     "no_binding": False,          # replace bind(p, step) with identity pass-through
     "no_permutation": False,      # skip P^t positional roll
@@ -35,7 +38,14 @@ ABLATION_DEFAULTS = {
     "frozen_embeddings": False,   # freeze token hypervectors (model-level)
     "fixed_decay": None,          # None = learned gamma; else constant float
     "randomized_positions": False,  # fixed random positional codes instead of roll
+    "constrained_decay": False,   # v0.4 C: learnable gamma constrained to [0.90, 0.999]
+    "adaptive_decay": False,      # v0.4 D: per-position gamma_t (one slope param/layer)
+    "context_path": False,        # v0.4 E: causal uniform-mean context alongside trace
 }
+
+#: v0.4 Variant C long-memory range: gamma = LO + (HI - LO) * sigmoid(logit).
+LONG_DECAY_LO = 0.90
+LONG_DECAY_HI = 0.999
 
 #: Diagnostic stage keys exposed by the staged forward pass.
 #: Per-layer keys use the ``block{i}.<stage>`` prefix; globals are unprefixed.
@@ -64,6 +74,9 @@ class HDCBlock(nn.Module):
             raise ValueError("no_permutation + randomized_positions are mutually exclusive")
         if ab["fixed_decay"] is not None and not (0.0 < float(ab["fixed_decay"]) < 1.0):
             raise ValueError("fixed_decay must be in (0, 1)")
+        if ab["fixed_decay"] is not None and (ab["constrained_decay"] or ab["adaptive_decay"]):
+            raise ValueError("fixed_decay is mutually exclusive with "
+                             "constrained_decay/adaptive_decay")
         self.ablations = ab
         self.dimension = dimension
         # learnable per-layer decay gamma in (0,1): s_t = gamma*s_{t-1} + p_t
@@ -72,6 +85,17 @@ class HDCBlock(nn.Module):
             # constant control: keep the param for checkpoint/shape compat but
             # exclude it from optimization (runner filters it out).
             self.logit_decay.requires_grad_(False)
+        if ab["adaptive_decay"]:
+            # v0.4 D: one extra scalar per layer; effective decay at
+            # normalized position u = t/(T-1) is
+            #   gamma_t = sigmoid(logit_decay + slope * (u - 0.5)).
+            # Zero-init reproduces the baseline gamma exactly.
+            self.decay_slope = nn.Parameter(torch.zeros(()))
+        if ab["context_path"]:
+            # v0.4 E: one extra scalar per layer; mixes the non-decayed
+            # causal-mean context as h = x + s_n + sigmoid(mix) * c_n.
+            # Zero-init gives an initial weight of 0.5.
+            self.ctx_mix = nn.Parameter(torch.zeros(()))
         # learnable step code: bind each incoming vector with a fixed-ish learned hv
         # (kept as a parameter even under no_binding so shapes/checkpoints stay
         # compatible; the op is simply replaced by the identity then).
@@ -96,7 +120,36 @@ class HDCBlock(nn.Module):
         if self.ablations["fixed_decay"] is not None:
             return torch.tensor(float(self.ablations["fixed_decay"]),
                                 device=self.logit_decay.device)
-        return torch.sigmoid(self.logit_decay)
+        g = torch.sigmoid(self.logit_decay)
+        if self.ablations["constrained_decay"]:
+            # v0.4 C: numerically stable confinement to [LO, HI].
+            g = LONG_DECAY_LO + (LONG_DECAY_HI - LONG_DECAY_LO) * g
+        return g
+
+    def gamma_at(self, pos_norm: float) -> torch.Tensor:
+        """Effective decay at normalized position ``pos_norm`` in [0, 1].
+
+        Without ``adaptive_decay`` this is exactly :attr:`gamma` (scalar,
+        position-independent). With ``adaptive_decay`` the slope shifts the
+        logit symmetrically around the sequence midpoint, so a zero slope
+        reproduces the baseline and a positive slope remembers later
+        positions more strongly.
+        """
+        base = self.logit_decay
+        if self.ablations["adaptive_decay"]:
+            base = base + self.decay_slope * (pos_norm - 0.5)
+        if self.ablations["fixed_decay"] is not None:
+            return torch.tensor(float(self.ablations["fixed_decay"]),
+                                device=self.logit_decay.device)
+        g = torch.sigmoid(base)
+        if self.ablations["constrained_decay"]:
+            g = LONG_DECAY_LO + (LONG_DECAY_HI - LONG_DECAY_LO) * g
+        return g
+
+    @property
+    def context_weight(self) -> torch.Tensor:
+        """Mixing weight w = sigmoid(ctx_mix) for the v0.4 E context path."""
+        return torch.sigmoid(self.ctx_mix)
 
     def _bind_step(self, p: torch.Tensor) -> torch.Tensor:
         if self.ablations["no_binding"]:
@@ -119,6 +172,16 @@ class HDCBlock(nn.Module):
             # No accumulation: strictly per-position, hence trivially causal.
             return self._bind_step(p)
         b, t, d = p.shape
+        if self.ablations["adaptive_decay"]:
+            # v0.4 D: per-position decay; zero slope == baseline recurrence.
+            s = torch.empty_like(p)
+            acc = torch.zeros(b, d, device=p.device, dtype=p.dtype)
+            denom = (t - 1) if t > 1 else 1
+            for i in range(t):
+                g = self.gamma_at(i / denom)
+                acc = g * acc + self._bind_step(p[:, i, :])
+                s[:, i, :] = acc
+            return s
         g = self.gamma
         # Sequential recurrence is T=128-cheap and exactly causal.
         s = torch.empty_like(p)
@@ -127,6 +190,47 @@ class HDCBlock(nn.Module):
             acc = g * acc + self._bind_step(p[:, i, :])
             s[:, i, :] = acc
         return s
+
+    def causal_mean_context(self, bnd: torch.Tensor) -> torch.Tensor:
+        """Non-decayed causal context. bnd: [B,T,D] -> c: [B,T,D].
+
+        c_t = mean_{i<=t} bnd_i (uniform prefix average, strictly causal).
+        Unlike the discounted trace this preserves early positions without
+        exponential down-weighting; it carries no learned parameters.
+        """
+        t = bnd.size(1)
+        counts = torch.arange(1, t + 1, device=bnd.device,
+                              dtype=bnd.dtype).view(1, t, 1)
+        return bnd.cumsum(dim=1) / counts
+
+    def _recurrence_from_bound(self, bnd: torch.Tensor) -> torch.Tensor:
+        """Discount-bundle pre-bound vectors (honors bound_hv overrides).
+
+        Used by ``forward_staged`` when ``bound_hv`` is intervened on.
+        Respects the adaptive (per-position) decay when enabled.
+        """
+        if self.ablations["no_recurrence"]:
+            return bnd
+        s = torch.empty_like(bnd)
+        acc = torch.zeros(bnd.size(0), bnd.size(2),
+                          device=bnd.device, dtype=bnd.dtype)
+        t = bnd.size(1)
+        denom = (t - 1) if t > 1 else 1
+        for i in range(t):
+            g = self.gamma_at(i / denom) if self.ablations["adaptive_decay"] \
+                else self.gamma
+            acc = g * acc + bnd[:, i, :]
+            s[:, i, :] = acc
+        return s
+
+    def _mix_context(self, x: torch.Tensor, s_n: torch.Tensor,
+                     bnd: torch.Tensor) -> torch.Tensor:
+        """Residual assembly: h = x + s_n (+ w * c_n under v0.4 E)."""
+        if not self.ablations["context_path"]:
+            return x + s_n
+        c = self.causal_mean_context(bnd)
+        c_n = F.normalize(c, p=2, dim=-1, eps=1e-8) * math.sqrt(self.dimension)
+        return x + s_n + self.context_weight * c_n
 
     def bound_sequence(self, p: torch.Tensor) -> torch.Tensor:
         """Per-position bound vectors without recurrence. p: [B,T,D] -> [B,T,D]."""
@@ -165,13 +269,7 @@ class HDCBlock(nn.Module):
         if bound_overridden and not self.ablations["no_recurrence"]:
             # Honor a bound_hv intervention inside the recurrence: discount-bundle
             # the (possibly replaced) bound vectors instead of rebinding p.
-            g = self.gamma
-            s = torch.empty_like(bnd)
-            acc = torch.zeros(bnd.size(0), bnd.size(2),
-                              device=bnd.device, dtype=bnd.dtype)
-            for i in range(bnd.size(1)):
-                acc = g * acc + bnd[:, i, :]
-                s[:, i, :] = acc
+            s = self._recurrence_from_bound(bnd)
         elif bound_overridden:
             s = bnd
         else:
@@ -185,7 +283,7 @@ class HDCBlock(nn.Module):
         s_n = F.normalize(s, p=2, dim=-1, eps=1e-8) * math.sqrt(self.dimension)
         stages[f"{prefix}.trace"] = s.detach() if not s.requires_grad else s
         stages[f"{prefix}.trace_norm"] = s_n.detach() if not s_n.requires_grad else s_n
-        h = x + s_n
+        h = self._mix_context(x, s_n, bnd)
         mem_in = self.norm2(h)
         stages[f"{prefix}.memory_input"] = mem_in.detach() if not mem_in.requires_grad else mem_in
         mem_out = self.memory(mem_in)
@@ -204,7 +302,15 @@ class HDCBlock(nn.Module):
         s = self.causal_bundle_trace(p)
         # normalize bundle magnitude so depth is stable
         s = F.normalize(s, p=2, dim=-1, eps=1e-8) * math.sqrt(self.dimension)
-        h = x + s
+        if self.ablations["context_path"]:
+            # v0.4 E: accompany the decayed trace with a non-decayed
+            # causal-mean context (one scalar mix weight per layer).
+            bnd = self.bound_sequence(p)
+            c = self.causal_mean_context(bnd)
+            c = F.normalize(c, p=2, dim=-1, eps=1e-8) * math.sqrt(self.dimension)
+            h = x + s + self.context_weight * c
+        else:
+            h = x + s
         # 3. associative memory recall
         h = h + self.memory(self.norm2(h))
         return h

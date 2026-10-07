@@ -1,0 +1,29 @@
+{
+ "experiment": "v04_adaptive_decay",
+ "architecture": "hdc",
+ "ablation": "adaptive_decay",
+ "seed": 44,
+ "parameters": 147460,
+ "trainable_parameters": 147460,
+ "training_tokens": 819200,
+ "training_time": 140.4,
+ "tokens_per_second": 5833.0,
+ "validation_loss": 0.6206,
+ "perplexity": 1.86,
+ "accuracy": 0.1640625,
+ "seen_accuracy": 0.175,
+ "unseen_accuracy": 0.1575,
+ "one_hop_accuracy": 0.17586912065439672,
+ "two_hop_accuracy": 0.12,
+ "three_hop_accuracy": 0.057692307692307696,
+ "four_hop_accuracy": 0.20408163265306123,
+ "peak_memory": "n/a",
+ "device": "cpu",
+ "by_task": {
+  "compositional": 0.225,
+  "generalization": 0.13125,
+  "multihop": 0.10625,
+  "relational": 0.15833333333333333,
+  "sequence": 0.2625
+ }
+}

@@ -10,7 +10,9 @@ from utils import count_parameters
 ALL_VARIANTS = [{}, {"no_binding": True}, {"no_permutation": True},
                 {"no_recurrence": True}, {"fixed_decay": 0.5},
                 {"fixed_decay": 0.9}, {"fixed_decay": 0.99},
-                {"frozen_embeddings": True}, {"randomized_positions": True}]
+                {"frozen_embeddings": True}, {"randomized_positions": True},
+                {"constrained_decay": True}, {"adaptive_decay": True},
+                {"context_path": True}]
 
 
 def tiny(ab):
@@ -21,7 +23,8 @@ def tiny(ab):
 
 def test_all_ablation_configs_load_and_build():
     paths = sorted(glob.glob("configs/ablations/*.yaml"))
-    assert len(paths) == 9, f"expected 9 ablation configs, got {len(paths)}"
+    # 9 v0.2 configs + 3 v0.4 memory-horizon configs.
+    assert len(paths) == 12, f"expected 12 ablation configs, got {len(paths)}"
     for p in paths:
         cfg = yaml.safe_load(open(p, encoding="utf-8"))
         assert set(cfg["model"]["ablations"]) == set(ABLATION_DEFAULTS)
@@ -30,6 +33,9 @@ def test_all_ablation_configs_load_and_build():
             assert m.ablation_label() == "full"
         else:
             assert m.ablation_label() != "full"
+        if "v04_" in p:
+            total, trainable = count_parameters(m)
+            assert total == trainable  # no frozen params in v0.4 variants
 
 
 def test_full_label():
@@ -139,3 +145,10 @@ def test_param_count_differences_documented():
     assert fd_t == base_t and fd_tr == base_t - 1  # frozen decay param
     fr_t, fr_tr = count_parameters(tiny({"frozen_embeddings": True}))
     assert fr_t == base_t and fr_tr == base_t - 24 * 32
+    # v0.4 (single-layer tiny): constrained +0, adaptive/context +1 each.
+    c_t, c_tr = count_parameters(tiny({"constrained_decay": True}))
+    assert (c_t, c_tr) == (base_t, base_tr)
+    d_t, d_tr = count_parameters(tiny({"adaptive_decay": True}))
+    assert (d_t, d_tr) == (base_t + 1, base_tr + 1)
+    e_t, e_tr = count_parameters(tiny({"context_path": True}))
+    assert (e_t, e_tr) == (base_t + 1, base_tr + 1)

@@ -22,6 +22,9 @@ model:
     frozen_embeddings: false
     fixed_decay: null
     randomized_positions: true
+    constrained_decay: false
+    adaptive_decay: false
+    context_path: false
 
 training:
   batch_size: 16

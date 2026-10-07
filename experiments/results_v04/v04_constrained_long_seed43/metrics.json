@@ -1,0 +1,29 @@
+{
+ "experiment": "v04_constrained_long",
+ "architecture": "hdc",
+ "ablation": "constrained_long",
+ "seed": 43,
+ "parameters": 147458,
+ "trainable_parameters": 147458,
+ "training_tokens": 819200,
+ "training_time": 135.0,
+ "tokens_per_second": 6068.0,
+ "validation_loss": 1.0752,
+ "perplexity": 2.93,
+ "accuracy": 0.1703125,
+ "seen_accuracy": 0.1875,
+ "unseen_accuracy": 0.16,
+ "one_hop_accuracy": 0.15950920245398773,
+ "two_hop_accuracy": 0.28,
+ "three_hop_accuracy": 0.11538461538461539,
+ "four_hop_accuracy": 0.22448979591836735,
+ "peak_memory": "n/a",
+ "device": "cpu",
+ "by_task": {
+  "compositional": 0.24166666666666667,
+  "generalization": 0.14375,
+  "multihop": 0.15625,
+  "relational": 0.15,
+  "sequence": 0.175
+ }
+}
