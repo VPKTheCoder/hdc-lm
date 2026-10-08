@@ -1,0 +1,30 @@
+{
+ "experiment": "v07_C_dirbind_slotpos_exp",
+ "architecture": "hdc_v07",
+ "ablation": "v07_C",
+ "seed": 44,
+ "v07": "directional_binding+structured_position",
+ "parameters": 147458,
+ "trainable_parameters": 147456,
+ "training_tokens": 819200,
+ "training_time": 194.1,
+ "tokens_per_second": 4220.0,
+ "validation_loss": 1.9247,
+ "perplexity": 6.85,
+ "accuracy": 0.209375,
+ "seen_accuracy": 0.22083333333333333,
+ "unseen_accuracy": 0.2025,
+ "one_hop_accuracy": 0.2065439672801636,
+ "two_hop_accuracy": 0.32,
+ "three_hop_accuracy": 0.11538461538461539,
+ "four_hop_accuracy": 0.22448979591836735,
+ "peak_memory": "n/a",
+ "device": "cpu",
+ "by_task": {
+  "compositional": 0.24166666666666667,
+  "generalization": 0.15625,
+  "multihop": 0.2,
+  "relational": 0.18333333333333332,
+  "sequence": 0.325
+ }
+}

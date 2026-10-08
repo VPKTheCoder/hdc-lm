@@ -1,0 +1,30 @@
+{
+ "experiment": "v07_B_dirbind_exp",
+ "architecture": "hdc_v07",
+ "ablation": "v07_B",
+ "seed": 44,
+ "v07": "directional_binding",
+ "parameters": 147458,
+ "trainable_parameters": 147456,
+ "training_tokens": 819200,
+ "training_time": 168.0,
+ "tokens_per_second": 4875.0,
+ "validation_loss": 2.179,
+ "perplexity": 8.84,
+ "accuracy": 0.1546875,
+ "seen_accuracy": 0.19166666666666668,
+ "unseen_accuracy": 0.1325,
+ "one_hop_accuracy": 0.13701431492842536,
+ "two_hop_accuracy": 0.22,
+ "three_hop_accuracy": 0.1346153846153846,
+ "four_hop_accuracy": 0.2857142857142857,
+ "peak_memory": "n/a",
+ "device": "cpu",
+ "by_task": {
+  "compositional": 0.11666666666666667,
+  "generalization": 0.1125,
+  "multihop": 0.18125,
+  "relational": 0.2,
+  "sequence": 0.175
+ }
+}

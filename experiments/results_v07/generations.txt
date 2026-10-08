@@ -1,0 +1,92 @@
+===== E_seed42 =====
+--- p0_greedy prompt='Brin is connected to'
+Brin is connected to Tinks to Ninnnnks to to ls the roughe rin r.
+Fe s t t the s s s s t t s t s the brighe sthe swe sthe s swe swin bll bri
+
+--- p0_temp07 prompt='Brin is connected to'
+Brin is connected to Howinks to to Tint to lk ra l Ho b linn Co Bra coned teo Uls co cteo teco is is Od Ya.
+Fa.
+Ya cto cthed ctecoudes co in
+
+--- p1_greedy prompt='A links to'
+A links to Yararinks to Pelinks tob Ulfows Elf.
+Ulinks to Bralinks to to Uls fows Els Bralin lin the brallls lllllllb lb Alb Alink
+
+--- p1_temp07 prompt='A links to'
+A links to Yaralirals guguarirareriguineriveconectected to to the thtrinnnerarar.
+Ules ts to the t s s b tonness the ssthe s cone 
+
+--- p2_greedy prompt='Odessa links to Corda. Corda links to Fenn. Fenn links to Falk.\nDain weaves the '
+Odessa links to Corda. Corda links to Fenn. Fenn links to Falk.
+Dain weaves the s innn is connnnnnnnnnnn links to Co Co Co Co fows Quined ls to ton.
+Tinnnnned tectectonks tos to Co to links to Elinks 
+
+--- p2_temp07 prompt='Odessa links to Corda. Corda links to Fenn. Fenn links to Falk.\nDain weaves the '
+Odessa links to Corda. Corda links to Fenn. Fenn links to Falk.
+Dain weaves the is fows in links Tinks to to Nilinks to Dalinks to ted Bra.
+Xainnnned lss co ten. tedo Clinea.
+Dam lb teolfos llob. ls A
+
+===== A_seed42 =====
+--- p0_greedy prompt='Brin is connected to'
+Brin is connected to tectectected is ted tecteco cows ctected is is ten to to Quin lin linnks Fa.
+Fenks links to to Fen. Fenks llinnnks fes 
+
+--- p0_temp07 prompt='Brin is connected to'
+Brin is connected to Eleda Brarara.
+Elsa.
+Bram ils is is is toned isa. is is is is is cteconedara connned cted ted cted is cted ctos cto Til
+
+--- p1_greedy prompt='A links to'
+A links to Fa. links to Farararararalennnnnnecto to to Da. is is to to to to Falks lks thennnnenen.
+Tis is ca cals thennnnnnnnnnn.
+
+--- p1_temp07 prompt='A links to'
+A links to Penks Fen.
+Elilinerda.
+Quin. trderowin ll torenks Fenks fo Elen. Oden Alin to to to Aleo to to theosarara tos Tilen. th
+
+--- p2_greedy prompt='Odessa links to Corda. Corda links to Fenn. Fenn links to Falk.\nDain weaves the '
+Odessa links to Corda. Corda links to Fenn. Fenn links to Falk.
+Dain weaves the torararararararararara. Co Cora. Co Cora. Co Elinks inks lf to is teo lfonnks tenk to to lil is telilf inks co lilf.
+Tin
+
+--- p2_temp07 prompt='Odessa links to Corda. Corda links to Fenn. Fenn links to Falk.\nDain weaves the '
+Odessa links to Corda. Corda links to Fenn. Fenn links to Falk.
+Dain weaves the to tordenk to to toreo Ilirera. to Jorareorda. lel lo lf.
+Cle.
+Cldad lenks cora. leo Pes ld Alis inksa.
+Dam co lllils is
+
+===== B_seed42 =====
+--- p0_greedy prompt='Brin is connected to'
+Brin is connected to to Eva Evalllllifoned tecararararararararararararararararararararararararararararigararararararararararara tele ctennks
+
+--- p0_temp07 prompt='Brin is connected to'
+Brin is connected tows to tolinnnnnnned Co fo fows fonen.
+Qua Od Eva folllilo Eva Co is Co.
+Iled Eva to Ilils ted ton.
+Misara Da. lfo Evenks
+
+--- p1_greedy prompt='A links to'
+A links to links to Kinks Dalinks Ro Da Da links Ro Quinks Quinks Ro lin Ro links links Quinks lin to to Quinks Quinks to Quin Qui
+
+--- p1_temp07 prompt='A links to'
+A links to Alf. o lliralor. br.
+Elif toraidgaris bliford blilk.
+Odsm to ted Quis ilm ilolsm bldgedstht br.
+Jouar brarids br.
+Quil 
+
+--- p2_greedy prompt='Odessa links to Corda. Corda links to Fenn. Fenn links to Falk.\nDain weaves the '
+Odessa links to Corda. Corda links to Fenn. Fenn links to Falk.
+Dain weaves the the the the the the to t t t t t to thennnnnnnnnnks innks to to to links tellinks to to to to to tonnn tonnnnnnks to to 
+
+--- p2_temp07 prompt='Odessa links to Corda. Corda links to Fenn. Fenn links to Falk.\nDain weaves the '
+Odessa links to Corda. Corda links to Fenn. Fenn links to Falk.
+Dain weaves the Bre the tre rifthe the bliftr.
+Alin lks f lf to t lif tr.
+Eva.
+Ulived blillonks conks thes tes tob f.
+Evenn is f co t la
+

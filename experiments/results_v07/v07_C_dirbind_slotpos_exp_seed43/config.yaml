@@ -1,0 +1,53 @@
+data:
+  synthetic_dir: data/synthetic
+  synthetic_seed: 42
+  validation_split: 0.1
+evaluation:
+  batch_size: 32
+  multiple_seeds: 3
+  reasoning_depths:
+  - 1
+  - 2
+  - 3
+  - 4
+experiment:
+  ablation: v07_C
+  name: v07_C_dirbind_slotpos_exp
+  seed: 42
+model:
+  ablations:
+    adaptive_decay: false
+    constrained_decay: false
+    context_path: false
+    fixed_decay: 0.99
+    frozen_embeddings: false
+    no_binding: false
+    no_permutation: false
+    no_recurrence: false
+    randomized_positions: false
+  binding: elementwise
+  bundling: sum
+  context_length: 128
+  dimension: 128
+  dropout: 0.0
+  memory_size: 256
+  num_layers: 2
+  positional_encoding: permutation
+  reasoning_steps: 1
+  type: hdc_v07
+  v07:
+    directional_binding: true
+    structured_memory: false
+    structured_position: true
+system:
+  device: auto
+  precision: fp32
+training:
+  batch_size: 16
+  checkpoint_interval: 400
+  eval_interval: 100
+  learning_rate: 0.002
+  max_grad_norm: 1.0
+  max_steps: 400
+  seed: 42
+  weight_decay: 0.01

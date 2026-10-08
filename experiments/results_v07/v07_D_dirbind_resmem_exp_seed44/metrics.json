@@ -1,0 +1,30 @@
+{
+ "experiment": "v07_D_dirbind_resmem_exp",
+ "architecture": "hdc_v07",
+ "ablation": "v07_D",
+ "seed": 44,
+ "v07": "directional_binding+structured_memory",
+ "parameters": 147714,
+ "trainable_parameters": 147712,
+ "training_tokens": 819200,
+ "training_time": 177.3,
+ "tokens_per_second": 4620.0,
+ "validation_loss": 2.1851,
+ "perplexity": 8.89,
+ "accuracy": 0.1453125,
+ "seen_accuracy": 0.175,
+ "unseen_accuracy": 0.1275,
+ "one_hop_accuracy": 0.12269938650306748,
+ "two_hop_accuracy": 0.22,
+ "three_hop_accuracy": 0.1346153846153846,
+ "four_hop_accuracy": 0.30612244897959184,
+ "peak_memory": "n/a",
+ "device": "cpu",
+ "by_task": {
+  "compositional": 0.10833333333333334,
+  "generalization": 0.10625,
+  "multihop": 0.1875,
+  "relational": 0.175,
+  "sequence": 0.15
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "experiment": "v07_E_full_exp",
+ "architecture": "hdc_v07",
+ "ablation": "v07_E",
+ "seed": 43,
+ "v07": "directional_binding+structured_memory+structured_position",
+ "parameters": 147714,
+ "trainable_parameters": 147712,
+ "training_tokens": 819200,
+ "training_time": 178.3,
+ "tokens_per_second": 4594.0,
+ "validation_loss": 1.8606,
+ "perplexity": 6.43,
+ "accuracy": 0.1796875,
+ "seen_accuracy": 0.20833333333333334,
+ "unseen_accuracy": 0.1625,
+ "one_hop_accuracy": 0.17791411042944785,
+ "two_hop_accuracy": 0.28,
+ "three_hop_accuracy": 0.07692307692307693,
+ "four_hop_accuracy": 0.20408163265306123,
+ "peak_memory": "n/a",
+ "device": "cpu",
+ "by_task": {
+  "compositional": 0.075,
+  "generalization": 0.1375,
+  "multihop": 0.16875,
+  "relational": 0.26666666666666666,
+  "sequence": 0.3125
+ }
+}
