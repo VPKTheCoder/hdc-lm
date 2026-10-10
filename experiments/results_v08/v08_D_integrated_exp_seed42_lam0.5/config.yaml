@@ -1,0 +1,61 @@
+data:
+  synthetic_dir: data/synthetic
+  synthetic_seed: 42
+  validation_split: 0.1
+evaluation:
+  batch_size: 32
+experiment:
+  ablation: v08_D
+  name: v08_D_integrated_exp
+  seed: 42
+model:
+  ablations:
+    adaptive_decay: false
+    constrained_decay: false
+    context_path: false
+    fixed_decay: 0.99
+    frozen_embeddings: false
+    no_binding: false
+    no_permutation: false
+    no_recurrence: false
+    randomized_positions: false
+  binding: elementwise
+  bundling: sum
+  context_length: 128
+  dimension: 128
+  dropout: 0.0
+  memory_size: 256
+  num_layers: 2
+  positional_encoding: permutation
+  reasoning_steps: 1
+  type: hdc_v08
+  v07:
+    directional_binding: true
+    structured_memory: true
+    structured_position: true
+  v08:
+    integrate: true
+    utilization: true
+system:
+  device: auto
+  precision: fp32
+training:
+  batch_size: 16
+  checkpoint_interval: 400
+  eval_interval: 100
+  force_no_query: false
+  freeze_base: false
+  lambda_struct: 0.5
+  lambda_struct_effective: 0.5
+  learning_rate: 0.002
+  max_grad_norm: 1.0
+  max_steps: 400
+  pivot_init: true
+  pivot_word: to
+  seed: 42
+  shuffle_struct: false
+  struct_batch: 8
+  struct_loss_fn: headproj
+  struct_seed: 1234
+  warm_start: null
+  weight_decay: 0.01

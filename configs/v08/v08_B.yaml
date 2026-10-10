@@ -1,0 +1,60 @@
+# v0.8-B: utilization mechanism + ordinary LM loss only (lambda=0).
+# Tests whether architectural connectivity alone teaches utilization.
+experiment:
+  name: v08_B_util_only_exp
+  ablation: v08_B
+  seed: 42
+
+model:
+  type: hdc_v08
+  dimension: 128
+  context_length: 128
+  num_layers: 2
+  memory_size: 256
+  reasoning_steps: 1
+  binding: elementwise
+  bundling: sum
+  positional_encoding: permutation
+  dropout: 0.0
+  v07:
+    directional_binding: true
+    structured_position: true
+    structured_memory: true
+  v08:
+    utilization: true
+    integrate: true
+  ablations:
+    no_binding: false
+    no_permutation: false
+    no_recurrence: false
+    frozen_embeddings: false
+    fixed_decay: 0.99
+    randomized_positions: false
+    constrained_decay: false
+    adaptive_decay: false
+    context_path: false
+
+training:
+  batch_size: 16
+  learning_rate: 0.002
+  weight_decay: 0.01
+  max_steps: 400
+  eval_interval: 100
+  checkpoint_interval: 400
+  max_grad_norm: 1.0
+  seed: 42
+  lambda_struct: 0.0
+  struct_batch: 8
+  struct_seed: 1234
+
+data:
+  synthetic_dir: data/synthetic
+  synthetic_seed: 42
+  validation_split: 0.1
+
+evaluation:
+  batch_size: 32
+
+system:
+  device: auto
+  precision: fp32
