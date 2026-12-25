@@ -1,4 +1,4 @@
-# HDC-LM — Hyperdimensional Computing Language Model (research prototype)
+# HDC-LM - Hyperdimensional Computing Language Model (research prototype)
 
 We are testing whether an HDC-based language model can learn language and
 demonstrate competitive capability-per-parameter versus a conventional
@@ -14,7 +14,7 @@ is configurable, default 1024) and composes them with a small algebra:
 |----|---------|-------------------|
 | **Binding** `⊗` | associate two items (e.g. token × position) | `bind(a,b) = a * b` (element-wise, differentiable) |
 | **Bundling** `⊕` | superpose a set into a memory trace | `bundle(...) = Σ(...)` with optional L2 norm (differentiable) |
-| **Permutation** `P` | encode order/position | `permute(x) = roll(x, shift)` — deterministic, invertible, differentiable |
+| **Permutation** `P` | encode order/position | `permute(x) = roll(x, shift)` - deterministic, invertible, differentiable |
 | **Similarity** | query memory | cosine similarity / normalized dot product |
 
 Classical HDC uses binary/bipolar vectors with `sign()`; we deliberately use
@@ -28,7 +28,7 @@ To run fast, fair, small-scale experiments on the hypothesis:
 > "Can an HDC-based LM learn language and eventually demonstrate competitive
 > or superior reasoning/capability at the same parameter budget as a Transformer?"
 
-First milestone: a small, fully trainable HDC LM with short iteration cycles —
+First milestone: a small, fully trainable HDC LM with short iteration cycles -
 not a large model, not AGI.
 
 ## 3. What makes this model HDC-based?
@@ -91,7 +91,7 @@ python train.py --config configs/hdc_v0.yaml --data path\to\file.txt --device au
 Edit `config.yaml` (full defaults) or `configs/hdc_v0.yaml` (tiny smoke).
 Every key under `model:` (`dimension`, `context_length`, `num_layers`,
 `memory_size`, `reasoning_steps`, `binding`, `bundling`,
-`positional_encoding`) is read at runtime — nothing architectural is hardcoded.
+`positional_encoding`) is read at runtime - nothing architectural is hardcoded.
 
 ```powershell
 python evaluate.py --checkpoint experiments/checkpoints/step_300.pt --data data.txt
@@ -108,7 +108,7 @@ be deliberately advantaged.
 
 ## 8. Limitations
 
-- Character tokenizer (small vocab, longer sequences) — subword later.
+- Character tokenizer (small vocab, longer sequences) - subword later.
 - `O(T)` Python-loop recurrence per layer (fine at T ≤ 128; vectorize later).
 - Single discounted trace per layer is a simple memory; multi-scale / resonator
   memories are future experiments.
@@ -133,7 +133,7 @@ Seeded, reproducible (`random.Random(seed)` only; regression-tested across
 | relational | `X is connected to Y.` | fact retrieval |
 | compositional | `E verbs. The noun is adj.` → complete `E verbs the _` | novel combos of familiar parts |
 | sequence | `A follows B.` (+ reversed pairs) → `Who follows B?` | order sensitivity |
-| multihop | chains `N0 links to N1…` → k-hop target, depths 1–4 | combining relations |
+| multihop | chains `N0 links to N1…` → k-hop target, depths 1-4 | combining relations |
 | generalization | held-out combos + novel entities (never in train) | pure pattern application |
 
 Split methodology: `seen=True` items test combinations already present in
@@ -152,7 +152,7 @@ python synthetic_data.py --out data/synthetic --seed 42
 Closed candidate scoring: prompt (premises + query) is encoded once, each
 candidate completion is scored by teacher-forced NLL, prediction = argmin
 (exact match). Metrics are reported separately, never fused: val loss /
-perplexity; accuracy overall, by task, by depth (1–4), seen vs unseen.
+perplexity; accuracy overall, by task, by depth (1-4), seen vs unseen.
 
 ### Ablations (`model.py`, all default-off = full HDC)
 
@@ -196,7 +196,7 @@ metrics.json, evaluation.json, checkpoint.pt, history.json}` plus
 | frozen_embeddings | 1.091 ± 0.042 | 0.186 ± 0.021 | 0.176 / 0.193 |
 | randomized_positions | 0.381 ± 0.002 | 0.130 ± 0.025 | 0.163 / 0.111 |
 
-SDs are population SDs over 3 seeds — descriptive only, no significance claims.
+SDs are population SDs over 3 seeds - descriptive only, no significance claims.
 Full per-seed numbers: `experiments/results/ablation_report_v02_complete.md`
 (per-run details in each `<exp>_seed<seed>/{config.yaml, metrics.json,
 evaluation.json, checkpoint.pt, history.json}`); plots in
@@ -207,10 +207,10 @@ structured eval → ablations → plots) works; binding and recurrence strongly
 affect language-model fit (val loss 0.62 → 1.17 / 1.83 without them).
 
 Measured (with uncertainty): reasoning accuracy sits at chance for all
-nine variants with no depth degradation pattern — i.e. **no evidence of multi-hop
+nine variants with no depth degradation pattern - i.e. **no evidence of multi-hop
 or compositional reasoning at this scale**; seen > unseen shows a
 memorization signal only (exceptions: frozen-embedding and no_recurrence
-variants, where unseen ≥ seen — single-suite observations at n=3, not
+variants, where unseen ≥ seen - single-suite observations at n=3, not
 interpreted further). The `no_permutation` val-loss win extends to
 `randomized_positions` (0.38), while learned decay beats every fixed value
 (0.62 vs 0.69 / 0.86 / 1.99) and freezing embeddings hurts fit (1.09);
