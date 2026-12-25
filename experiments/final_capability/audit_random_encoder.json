@@ -1,0 +1,91 @@
+{
+  "seed": 20261017,
+  "untrained": {
+    "dir": {
+      "n": 608,
+      "n_scored": 592,
+      "accuracy": 0.972972972972973,
+      "by_level": {
+        "L10_direction": 1.0,
+        "L11_recombination": 1.0,
+        "L12_extrapolation": 1.0,
+        "L1_retrieval": 1.0,
+        "L2_binding": 1.0,
+        "L3_swap": 1.0,
+        "L4_two_hop": 1.0,
+        "L5_three_hop": 0.71875,
+        "L6_distractors": 1.0,
+        "L7_contrast": 1.0,
+        "L8_reassign": 1.0,
+        "L9_generalization": 1.0,
+        "NL_transfer": 0.78125
+      },
+      "by_split": {
+        "mixed": 1.0,
+        "seen": 0.975,
+        "unseen": 0.9695945945945946
+      },
+      "mean_margin": {
+        "L10_direction": 0.08223535073921084,
+        "L11_recombination": 0.08486659917980433,
+        "L12_extrapolation": 0.0933280202249686,
+        "L1_retrieval": 0.10497819818556309,
+        "L2_binding": 0.10646943561732769,
+        "L3_swap": 0.106027165427804,
+        "L4_two_hop": 0.09503370523452759,
+        "L5_three_hop": 0.05982618033885956,
+        "L6_distractors": 0.09544650216897328,
+        "L7_contrast": 0.0851419772952795,
+        "L8_reassign": 0.10410887002944946,
+        "L9_generalization": 0.1081765815615654,
+        "NL_transfer": 0.031992049887776375
+      }
+    },
+    "sym_accuracy": 0.3277027027027027,
+    "n_scored": 592
+  },
+  "real": {
+    "dir": {
+      "n": 608,
+      "n_scored": 592,
+      "accuracy": 0.964527027027027,
+      "by_level": {
+        "L10_direction": 1.0,
+        "L11_recombination": 1.0,
+        "L12_extrapolation": 1.0,
+        "L1_retrieval": 1.0,
+        "L2_binding": 1.0,
+        "L3_swap": 1.0,
+        "L4_two_hop": 1.0,
+        "L5_three_hop": 0.71875,
+        "L6_distractors": 1.0,
+        "L7_contrast": 1.0,
+        "L8_reassign": 1.0,
+        "L9_generalization": 1.0,
+        "NL_transfer": 0.625
+      },
+      "by_split": {
+        "mixed": 1.0,
+        "seen": 0.9678571428571429,
+        "unseen": 0.9594594594594594
+      },
+      "mean_margin": {
+        "L10_direction": 0.07712261937558651,
+        "L11_recombination": 0.07908539846539497,
+        "L12_extrapolation": 0.08576599570612113,
+        "L1_retrieval": 0.09461160376667976,
+        "L2_binding": 0.09708749875426292,
+        "L3_swap": 0.0947058703750372,
+        "L4_two_hop": 0.08630678988993168,
+        "L5_three_hop": 0.052792103961110115,
+        "L6_distractors": 0.0838581199447314,
+        "L7_contrast": 0.07955097407102585,
+        "L8_reassign": 0.09007629379630089,
+        "L9_generalization": 0.0975865088403225,
+        "NL_transfer": 0.02488342486321926
+      }
+    },
+    "sym_accuracy": 0.34628378378378377,
+    "n_scored": 592
+  }
+}

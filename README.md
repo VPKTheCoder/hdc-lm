@@ -222,3 +222,7 @@ and hypotheses for follow-up, not conclusions.
 Complete: the 9-variant × 3-seed matrix (27 runs) is finished; no missing
 ablations remain. Untested: any Transformer comparison; larger scales.
 
+## License
+
+This project is licensed under the [Apache License 2.0](LICENSE).
+

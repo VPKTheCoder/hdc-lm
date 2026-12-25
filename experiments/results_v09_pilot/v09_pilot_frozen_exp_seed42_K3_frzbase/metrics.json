@@ -1,0 +1,37 @@
+{
+ "experiment": "v09_pilot_frozen_exp",
+ "architecture": "hdc_v09",
+ "seed": 42,
+ "v07": "directional_binding+structured_memory+structured_position",
+ "lambdas": {
+  "retrieve": 0.5,
+  "compose": 0.5,
+  "ground": 0.5
+ },
+ "K": 3,
+ "mode": "headproj",
+ "shuffle_struct": false,
+ "freeze_base": true,
+ "force_no_query": false,
+ "parameters": 147970,
+ "trainable_parameters": 256,
+ "decoder_params": 256,
+ "training_tokens": 409600,
+ "training_time": 336.9,
+ "tokens_per_second": 1216.0,
+ "validation_loss": 1.796,
+ "perplexity": 6.03,
+ "struct_val": {
+  "ext": 0.0909,
+  "ret": 0.1818,
+  "inv": 0.1818,
+  "isthe": 0.0909,
+  "comp": 0.0909,
+  "comp3": 0.0,
+  "all": 0.0303
+ },
+ "accuracy": 0.1578125,
+ "seen_accuracy": 0.21666666666666667,
+ "unseen_accuracy": 0.1225,
+ "device": "cpu"
+}

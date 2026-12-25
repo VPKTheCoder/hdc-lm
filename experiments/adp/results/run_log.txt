@@ -1,0 +1,62 @@
+prep block0 train: streams=480 edges=28471
+prep block0 val: streams=120 edges=7659
+prep block0 test: streams=480 edges=29860
+prep block1 train: streams=480 edges=28471
+prep block1 val: streams=120 edges=7659
+prep block1 test: streams=480 edges=29860
+prep block0 train: streams=480 edges=28184
+prep block0 val: streams=120 edges=7334
+prep block0 test: streams=480 edges=29896
+prep block1 train: streams=480 edges=28184
+prep block1 val: streams=120 edges=7334
+prep block1 test: streams=480 edges=29896
+== SMOKE ==
+S2 (mask/label sanity) OK
+S1 one-hot control subset best val exact = 0.7933
+S3 determinism: OK
+SMOKE FAIL: {"S1_best_val_exact": 0.7933333516120911, "S1_pass": false, "S3_deterministic": true, "params": 58724, "wall_s": 3.07}
+== SMOKE ==
+S2 (mask/label sanity) OK
+S1 one-hot control (full pools, 3000 steps) best val exact = 1.0000 (steps=3000, 32.9s)
+S3 determinism: OK
+SMOKE PASS: {"S1_best_val_exact": 1.0, "S1_pass": true, "S1_steps_run": 3000, "S3_deterministic": true, "params": 58724, "wall_s": 32.94}
+block0 linear_edge seed42: steps=6000 val_exact=0.3945 test_exact=0.3867 test_heldout=0.0 perm_exact=0.016523949801921844 (10.5s train)
+block0 linear_edge seed43: steps=6000 val_exact=0.3926 test_exact=0.3862 test_heldout=0.0 perm_exact=0.017460530623793602 (13.8s train)
+block0 linear_edge seed44: steps=6000 val_exact=0.3931 test_exact=0.3870 test_heldout=0.0 perm_exact=0.01618945598602295 (15.8s train)
+block0 linear_edge_pos seed42: steps=6000 val_exact=0.4581 test_exact=0.4455 test_heldout=0.0 perm_exact=0.03579074144363403 (19.9s train)
+block0 linear_edge_pos seed43: steps=6000 val_exact=0.4575 test_exact=0.4440 test_heldout=0.0 perm_exact=0.03843323513865471 (24.2s train)
+block0 linear_edge_pos seed44: steps=6000 val_exact=0.4591 test_exact=0.4480 test_heldout=0.0 perm_exact=0.03890152648091316 (26.1s train)
+block0 mlp_edge_nopos seed42: steps=3800 val_exact=0.6673 test_exact=0.6557 test_heldout=0.0 perm_exact=0.018932297825813293 (27.7s train)
+block0 mlp_edge_nopos seed43: steps=3600 val_exact=0.6617 test_exact=0.6548 test_heldout=0.0 perm_exact=0.019735081121325493 (24.6s train)
+block0 mlp_edge_nopos seed44: steps=3800 val_exact=0.6672 test_exact=0.6589 test_heldout=0.0 perm_exact=0.019601283594965935 (21.9s train)
+block0 mlp_edge_pos seed42: steps=3200 val_exact=0.6714 test_exact=0.6635 test_heldout=0.0 perm_exact=0.02134064771234989 (21.6s train)
+block0 mlp_edge_pos seed43: steps=3600 val_exact=0.6783 test_exact=0.6659 test_heldout=0.0 perm_exact=0.023983141407370567 (37.7s train)
+block0 mlp_edge_pos seed44: steps=3200 val_exact=0.6708 test_exact=0.6600 test_heldout=0.0 perm_exact=0.0238827932626009 (28.0s train)
+block0 mlp_pos_only seed42: steps=3600 val_exact=0.1515 test_exact=0.1452 test_heldout=0.0 perm_exact=None (13.5s train)
+block0 mlp_pos_only seed43: steps=4200 val_exact=0.1474 test_exact=0.1397 test_heldout=0.0 perm_exact=None (40.8s train)
+block0 mlp_pos_only seed44: steps=4000 val_exact=0.1409 test_exact=0.1322 test_heldout=0.0 perm_exact=None (45.4s train)
+block0 control_onehot_pair seed42: steps=6000 val_exact=1.0000 test_exact=0.9985 test_heldout=0.9243420958518982 perm_exact=None (39.4s train)
+block0 control_onehot_pair seed43: steps=6000 val_exact=1.0000 test_exact=0.9983 test_heldout=0.9259868264198303 perm_exact=None (62.7s train)
+block0 control_onehot_pair seed44: steps=6000 val_exact=1.0000 test_exact=0.9993 test_heldout=0.9720394611358643 perm_exact=None (54.7s train)
+block0 control_shuffle seed42: steps=2200 val_exact=0.0085 test_exact=0.0085 test_heldout=0.0 perm_exact=0.011439657770097256 (12.2s train)
+block0 control_shuffle seed43: steps=2200 val_exact=0.0121 test_exact=0.0124 test_heldout=0.0 perm_exact=0.010001338087022305 (7.5s train)
+block0 control_shuffle seed44: steps=2200 val_exact=0.0151 test_exact=0.0167 test_heldout=0.0 perm_exact=0.009432700462639332 (7.2s train)
+full block0 total 576.3s
+block1 mlp_edge_pos seed42: steps=3400 val_exact=0.6723 test_exact=0.6617 test_heldout=0.0 perm_exact=0.022009633481502533 (15.8s train)
+block1 mlp_edge_pos seed43: steps=3400 val_exact=0.6726 test_exact=0.6655 test_heldout=0.0 perm_exact=0.02297966368496418 (23.4s train)
+block1 mlp_edge_pos seed44: steps=3400 val_exact=0.6715 test_exact=0.6621 test_heldout=0.0 perm_exact=0.023180358111858368 (33.6s train)
+block1 mlp_pos_only seed42: steps=3600 val_exact=0.1515 test_exact=0.1452 test_heldout=0.0 perm_exact=None (37.5s train)
+block1 mlp_pos_only seed43: steps=4200 val_exact=0.1474 test_exact=0.1397 test_heldout=0.0 perm_exact=None (25.1s train)
+block1 mlp_pos_only seed44: steps=4000 val_exact=0.1409 test_exact=0.1322 test_heldout=0.0 perm_exact=None (43.6s train)
+block1 control_onehot_pair seed42: steps=6000 val_exact=1.0000 test_exact=0.9985 test_heldout=0.9243420958518982 perm_exact=None (56.2s train)
+block1 control_onehot_pair seed43: steps=6000 val_exact=1.0000 test_exact=0.9983 test_heldout=0.9259868264198303 perm_exact=None (34.1s train)
+block1 control_onehot_pair seed44: steps=6000 val_exact=1.0000 test_exact=0.9993 test_heldout=0.9720394611358643 perm_exact=None (32.0s train)
+block1 control_shuffle seed42: steps=2200 val_exact=0.0110 test_exact=0.0114 test_heldout=0.0 perm_exact=0.005351886618882418 (10.3s train)
+block1 control_shuffle seed43: steps=2200 val_exact=0.0121 test_exact=0.0120 test_heldout=0.0 perm_exact=0.011473107151687145 (14.5s train)
+block1 control_shuffle seed44: steps=2200 val_exact=0.0169 test_exact=0.0173 test_heldout=0.0 perm_exact=0.008763713762164116 (8.6s train)
+full block1 total 347.1s
+wrote results/adp_results.json
+repeat(block0) mlp_edge_pos_h256 seed42: steps=2800 val_exact=0.7277 test_exact=0.7112 test_heldout=0.0 perm_exact=0.018831951543688774 (52.2s train)
+repeat(block0) mlp_edge_pos_h256 seed43: steps=2800 val_exact=0.7248 test_exact=0.7101 test_heldout=0.0 perm_exact=0.020537864416837692 (20.4s train)
+repeat(block0) mlp_edge_pos_h256 seed44: steps=2800 val_exact=0.7261 test_exact=0.7097 test_heldout=0.0 perm_exact=0.020169923081994057 (35.8s train)
+repeat results appended to results/adp_results.json

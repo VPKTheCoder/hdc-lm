@@ -1,0 +1,71 @@
+# v0.9 pilot: frozen E42 substrate, decoder-only training (P1, 256 params).
+# Decides whether iteration unlocks what the single shot cannot.
+experiment:
+  name: v09_pilot_frozen_exp
+  ablation: v09_pilot
+  seed: 42
+
+model:
+  type: hdc_v09
+  dimension: 128
+  context_length: 128
+  num_layers: 2
+  memory_size: 256
+  reasoning_steps: 1
+  binding: elementwise
+  bundling: sum
+  positional_encoding: permutation
+  dropout: 0.0
+  v07:
+    directional_binding: true
+    structured_position: true
+    structured_memory: true
+  v09:
+    iterative: true
+    integrate: true
+  decoder:
+    reflectors: 1
+    separate_init: false
+    gate: false
+    rank_init: 0
+    update: accumulate
+  ablations:
+    no_binding: false
+    no_permutation: false
+    no_recurrence: false
+    frozen_embeddings: false
+    fixed_decay: 0.99
+    randomized_positions: false
+    constrained_decay: false
+    adaptive_decay: false
+    context_path: false
+
+training:
+  batch_size: 16
+  learning_rate: 0.002
+  weight_decay: 0.01
+  max_steps: 400
+  eval_interval: 100
+  checkpoint_interval: 400
+  max_grad_norm: 1.0
+  seed: 42
+  K: 3
+  lambdas:
+    retrieve: 0.5
+    compose: 0.5
+    ground: 0.5
+  struct_loss_fn: headproj
+  struct_batch: 8
+  struct_seed: 1234
+
+data:
+  synthetic_dir: data/synthetic
+  synthetic_seed: 42
+  validation_split: 0.1
+
+evaluation:
+  batch_size: 32
+
+system:
+  device: auto
+  precision: fp32

@@ -1,0 +1,8 @@
+{
+ "S1_best_val_exact": 1.0,
+ "S1_pass": true,
+ "S1_steps_run": 3000,
+ "S3_deterministic": true,
+ "params": 58724,
+ "wall_s": 32.94
+}

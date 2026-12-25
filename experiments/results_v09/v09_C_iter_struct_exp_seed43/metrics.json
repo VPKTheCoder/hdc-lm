@@ -1,0 +1,38 @@
+{
+ "experiment": "v09_C_iter_struct_exp",
+ "architecture": "hdc_v09",
+ "seed": 43,
+ "v07": "directional_binding+structured_memory+structured_position",
+ "lambdas": {
+  "retrieve": 0.5,
+  "compose": 0.5,
+  "ground": 0.5
+ },
+ "K": 3,
+ "mode": "headproj",
+ "shuffle_struct": false,
+ "freeze_base": false,
+ "force_no_query": false,
+ "randomize_structure": false,
+ "parameters": 148226,
+ "trainable_parameters": 148224,
+ "decoder_params": 512,
+ "training_tokens": 819200,
+ "training_time": 749.7,
+ "tokens_per_second": 1093.0,
+ "validation_loss": 4.2622,
+ "perplexity": 70.97,
+ "struct_val": {
+  "ext": 0.1818,
+  "ret": 0.1818,
+  "inv": 0.2727,
+  "isthe": 0.0,
+  "comp": 0.0909,
+  "comp3": 0.0,
+  "all": 0.0303
+ },
+ "accuracy": 0.1546875,
+ "seen_accuracy": 0.17083333333333334,
+ "unseen_accuracy": 0.145,
+ "device": "cpu"
+}

@@ -1,0 +1,150 @@
+{
+ "gates": {
+  "G2_control": {
+   "best_val": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "test_exact": [
+    0.9984613060951233,
+    0.9982941150665283,
+    0.999264121055603
+   ],
+   "pass": true
+  },
+  "G2_smoke_S1": {
+   "S1_best_val_exact": 1.0,
+   "pass": true
+  },
+  "G3_shuffle": {
+   "shuffle": [
+    0.008462670259177685,
+    0.012376237660646439,
+    0.016691196709871292
+   ],
+   "pos_only": [
+    0.1452033668756485,
+    0.1397176831960678,
+    0.13219159841537476
+   ],
+   "pass": true
+  },
+  "G4_permutation": {
+   "mlp_edge_pos_drop": [
+    0.6421594824641943,
+    0.6419253144413233,
+    0.6361051928251982
+   ],
+   "linear_edge_pos_drop": [
+    0.40972036123275757,
+    0.40557264164090157,
+    0.4090513698756695
+   ],
+   "pass": true
+  },
+  "G5_matched_filter": {
+   "pass": true,
+   "note": "verified in prep: 1416/1416 top-1 on 20 test streams"
+  },
+  "G6_determinism": {
+   "S3_deterministic": true,
+   "pass": true
+  },
+  "G7_data_adequacy": {
+   "n_heldout": 608,
+   "pass": true
+  }
+ },
+ "primary": {
+  "test_exact_per_seed": [
+   0.6635001301765442,
+   0.6659084558486938,
+   0.6599879860877991
+  ],
+  "med": 0.6635001301765442,
+  "pos_only_med": 0.1397176831960678,
+  "spread": 0.005920469760894775,
+  "ge090_count": 0,
+  "verdict_no_repeat": "AMBIGUOUS",
+  "verdict_final": "INCONCLUSIVE",
+  "repeat": {
+   "test_exact_per_seed": [
+    0.7112322449684143,
+    0.7101284265518188,
+    0.7096936106681824
+   ],
+   "med": 0.7101284265518188,
+   "spread": 0.0015386343002319336
+  }
+ },
+ "gates_ok": true,
+ "compositional": "NO-TRANSFER (heldout per seed=[0.0, 0.0, 0.0], med=0.0000)",
+ "block1": {
+  "mlp_edge_pos": {
+   "test_exact": [
+    0.6616938710212708,
+    0.6655070781707764,
+    0.6620618104934692
+   ],
+   "heldout": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mlp_pos_only": {
+   "test_exact": [
+    0.1452033668756485,
+    0.1397176831960678,
+    0.13219159841537476
+   ],
+   "heldout": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "control_onehot_pair": {
+   "test_exact": [
+    0.9984613060951233,
+    0.9982941150665283,
+    0.999264121055603
+   ],
+   "heldout": [
+    0.9243420958518982,
+    0.9259868264198303,
+    0.9720394611358643
+   ]
+  },
+  "control_shuffle": {
+   "test_exact": [
+    0.011406208388507366,
+    0.011974846012890339,
+    0.017326733097434044
+   ],
+   "heldout": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "baselines": {
+  "majority_char": {
+   "test_exact": 0.0,
+   "heldout": 0.0
+  },
+  "freq_pair": {
+   "test_exact": 0.049471501260995865,
+   "heldout": 0.0
+  },
+  "pos_majority_pair": {
+   "test_exact": 0.19962537288665771,
+   "heldout": 0.0
+  }
+ },
+ "diagnostics_markov": {
+  "test_exact": 0.04769868776202202
+ }
+}
